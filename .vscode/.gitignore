@@ -1,0 +1,29 @@
+# ============================
+# Visual Studio / VS Code
+# ============================
+.vs/
+.vscode/*
+!.vscode/launch.json   # Keep launch.json if you want to share environment setup
+*.user
+*.suo
+
+# ============================
+# AL / Business Central
+# ============================
+.alpackages/           # Downloaded symbol packages
+bin/
+out/
+obj/
+*.app                  # Compiled AL app packages
+
+# ============================
+# OS-specific junk
+# ============================
+.DS_Store              # macOS
+Thumbs.db              # Windows
+
+# ============================
+# Logs / temp files
+# ============================
+*.log
+*.tmp

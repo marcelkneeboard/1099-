@@ -1,0 +1,144 @@
+tableextension 50505 "Lot No. Information Ext" extends "Lot No. Information"
+{
+    fields
+    {
+        field(50000; "Purchase Order"; Code[20])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50001; "Sales Order"; Code[20])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50002; "Shipment Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50003; "Brand Code"; Code[20])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50004; "Qty. on Sales Order"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50005; "Qty. on Purchase Order"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50006; "Qty. Available"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50106; "Customer Guar. Shelf Life"; DateFormula)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(50110; "Average Shelf Life"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002020; "Document No."; Code[20])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002021; "Document Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002022; "Expected Release Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002023; "Release Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002024; "Expiration Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002025; "Lot Strength Percent"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002026; "Supplier Lot No."; Code[20])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002027; "Source Type"; Option)
+        {
+            OptionMembers = ,Customer,Vendor,Item;
+            OptionCaption = ' ,Customer,Vendor,Item';
+            DataClassification = CustomerContent;
+        }
+        field(37002028; "Source No."; Code[20])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002029; "Lot Specifications"; Boolean)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002030; "Posted"; Boolean)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002031; "Committed"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002032; "Quantity to Use"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002033; "Creation Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002034; "Item Category Code"; Code[10])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002035; "Reserved Quantity"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002036; "Lot Status Code"; Code[10])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002050; "Quantity (Alt.)"; Decimal)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002540; "Quality Control"; Boolean)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002660; "Receiving Reason Code"; Code[10])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002661; "Farm"; Text[30])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002662; "Brand"; Text[30])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002663; "Created From Repack"; Boolean)
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002664; "Country/Region of Origin Code"; Code[10])
+        {
+            DataClassification = CustomerContent;
+        }
+        field(37002665; "Freshness Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+    }
+}

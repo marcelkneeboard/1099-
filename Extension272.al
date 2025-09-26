@@ -1,0 +1,10 @@
+tableextension 50272 "W01 Check Ledger Entry Ext" extends "Check Ledger Entry"
+{
+    fields
+    {
+        field(50000; "Bank Date"; Date)
+        {
+            DataClassification = CustomerContent;
+        }
+    }
+}

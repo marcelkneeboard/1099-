@@ -1,0 +1,23 @@
+﻿# --- Business Central / AL ---
+.alpackages/
+.vscode/.alcache/
+.vscode/.altemplates/
+.vscode/.snippets/
+app.publish/
+*.app
+*.zip
+
+# Build artifacts
+bin/
+obj/
+out/
+
+# VS / Editor junk
+.vs/
+*.user
+*.suo
+*.code-workspace
+
+# OS junk
+Thumbs.db
+.DS_Store
