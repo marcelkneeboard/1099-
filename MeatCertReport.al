@@ -4,8 +4,13 @@ report 50016 "Meat Certificate App"
     ApplicationArea = All;
     UsageCategory = ReportsAndAnalysis;
 
+    ProcessingOnly = false;
+    // If you want to ship an RDLC/Word layout in AL, add one of these:
+    // DefaultLayout = RDLC;
+    RDLCLayout = 'src/reports/MeatCertificate.rdlc';
+
     // No layout file required while you’re wiring things up
-    ProcessingOnly = true;
+
 
     dataset
     {

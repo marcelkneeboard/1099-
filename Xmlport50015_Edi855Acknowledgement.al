@@ -1,245 +1,115 @@
 xmlport 50015 "EDI 855 Acknowledgement"
 {
     Caption = 'EDI 855 Acknowledgement';
-    Direction = Export;
+    Direction = Import;
     Format = Xml;
     UseDefaultNamespace = true;
 
     schema
     {
-        // Root node must be exactly <POConfirmation>
         textelement(POConfirmation)
         {
-            // Optional constant/detail node as per your spec
-            textelement(Detail) { } // leave empty unless partner needs a literal
+            textelement(PONumber) { }
 
-            tableelement(PurchHdr; "Purchase Header")
+            textelement(Detail)
             {
-                SourceTableView = where("Document Type" = const(Order)); // 855 acknowledges POs
+                MinOccurs = Zero;
+                MaxOccurs = Unbounded;
 
-                // ---- Header node(s) ----
-                textelement(PONumber)
+                textelement(LineNo) { }
+                textelement(QtyAccepted) { }
+                textelement(UOMAccepted) { }
+                textelement(ETA) { }
+                textelement(EstimatedDeliverDate)
                 {
-                    trigger OnBeforePassVariable()
+                    trigger OnAfterAssignVariable()
                     begin
-                        // Most partners want our PO No.; change to External Document No. if required
-                        PONumber := PurchHdr."No.";
+                        ProcessLine();
                     end;
                 }
-
-                // ---- Lines ----
-                tableelement(PurchLine; "Purchase Line")
-                {
-                    LinkTable = PurchHdr;
-                    LinkFields = "Document Type" = FIELD("Document Type"),
-                                 "Document No." = FIELD("No.");
-                    SourceTableView = where(Type = const(Item));
-
-                    // Required / specified nodes
-                    textelement(LineNo)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            LineNo := Format(PurchLine."Line No.");
-                        end;
-                    }
-
-                    textelement(Qty)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            Qty := Format(PurchLine.Quantity);
-                        end;
-                    }
-
-                    textelement(UOM)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            if PurchLine."Unit of Measure Code" <> '' then
-                                UOM := PurchLine."Unit of Measure Code"
-                            else
-                                UOM := GetLineFieldText(PurchLine, 'Unit of Measure'); // fallback label
-                        end;
-                    }
-
-                    // InternalItem = our item no.
-                    textelement(InternalItem)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            InternalItem := PurchLine."No.";
-                        end;
-                    }
-
-                    // ItemNo = vendor item no. (if empty, export our item as fallback)
-                    textelement(ItemNo)
-                    {
-                        trigger OnBeforePassVariable()
-                        var
-                            v: Code[20];
-                        begin
-                            v := PurchLine."Vendor Item No.";
-                            if v <> '' then
-                                ItemNo := v
-                            else
-                                ItemNo := PurchLine."No.";
-                        end;
-                    }
-
-                    // Acknowledgement status & acceptance flags
-                    textelement(Ack)
-                    {
-                        trigger OnBeforePassVariable()
-                        var
-                            QtyAcceptedDec: Decimal;
-                        begin
-                            QtyAcceptedDec := GetQtyAccepted(PurchLine);
-                            if QtyAcceptedDec = 0 then
-                                Ack := 'RJ' // Rejected
-                            else if QtyAcceptedDec < PurchLine.Quantity then
-                                Ack := 'PR' // Partial
-                            else
-                                Ack := 'AC'; // Accepted
-                        end;
-                    }
-
-                    textelement(ItemAccepted)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            ItemAccepted := IIFDec(GetQtyAccepted(PurchLine) > 0, 'Yes', 'No');
-                        end;
-                    }
-
-                    textelement(QtyAccepted)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            QtyAccepted := Format(GetQtyAccepted(PurchLine));
-                        end;
-                    }
-
-                    textelement(UOMAccepted)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            if PurchLine."Unit of Measure Code" <> '' then
-                                UOMAccepted := PurchLine."Unit of Measure Code"
-                            else
-                                UOMAccepted := GetLineFieldText(PurchLine, 'Unit of Measure');
-                        end;
-                    }
-
-                    // ETA + EstimatedDeliverDate → use Expected Receipt Date
-                    textelement(ETA)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            ETA := Format(PurchLine."Expected Receipt Date");
-                        end;
-                    }
-
-                    textelement(EstimatedDeliverDate)
-                    {
-                        trigger OnBeforePassVariable()
-                        begin
-                            EstimatedDeliverDate := Format(PurchLine."Expected Receipt Date");
-                        end;
-                    }
-                }
             }
         }
     }
 
-    requestpage
-    {
-        layout
-        {
-            area(content)
-            {
-                group(Filters)
-                {
-                    field(VendorFilter; VendorFilter)
-                    {
-                        ApplicationArea = All;
-                        Caption = 'Buy-from Vendor No. filter';
-                    }
-                    field(POFilter; POFilter)
-                    {
-                        ApplicationArea = All;
-                        Caption = 'PO No. filter';
-                    }
-                    field(DateFrom; DateFrom)
-                    {
-                        ApplicationArea = All;
-                        Caption = 'Order Date from';
-                    }
-                    field(DateTo; DateTo)
-                    {
-                        ApplicationArea = All;
-                        Caption = 'Order Date to';
-                    }
-                }
-            }
-        }
-    }
-
-    trigger OnPreXmlPort()
-    begin
-        if VendorFilter <> '' then
-            PurchHdr.SetFilter("Buy-from Vendor No.", VendorFilter);
-        if POFilter <> '' then
-            PurchHdr.SetFilter("No.", POFilter);
-        if DateFrom <> 0D then
-            PurchHdr.SetRange("Order Date", DateFrom, SelectMaxDate(DateTo));
-    end;
+    requestpage { layout { } }
 
     var
-        VendorFilter: Code[20];
-        POFilter: Code[20];
-        DateFrom: Date;
-        DateTo: Date;
+        PurchHeaderCtx: Record "Purchase Header";
+        PurchLine: Record "Purchase Line";
 
-    // ================= Helpers =================
-    local procedure GetQtyAccepted(var L: Record "Purchase Line"): Decimal
-    var
-        Outstanding: Decimal;
+    procedure SetPurchaseHeader(var PurchHeader: Record "Purchase Header")
     begin
-        // Using Outstanding Quantity as the "accepted" (vendor-committed) qty
-        // Change to a custom confirmation field if you track acknowledgements explicitly.
-        Outstanding := L."Outstanding Quantity";
-        exit(Outstanding);
+        PurchHeaderCtx := PurchHeader;
     end;
 
-    local procedure IIFDec(Cond: Boolean; TrueTxt: Text; FalseTxt: Text): Text
-    begin
-        if Cond then
-            exit(TrueTxt);
-        exit(FalseTxt);
-    end;
-
-    local procedure GetLineFieldText(var L: Record "Purchase Line"; FieldName: Text): Text
+    local procedure ProcessLine()
     var
-        RRef: RecordRef;
-        FRef: FieldRef;
-        FMeta: Record Field;
+        LineNoInt: Integer;
+        QtyAcc: Decimal;
+        ExpectedDate: Date;
     begin
-        RRef.GetTable(L);
-        FMeta.Reset();
-        FMeta.SetRange(TableNo, Database::"Purchase Line");
-        FMeta.SetRange(FieldName, FieldName);
-        if FMeta.FindFirst() then begin
-            FRef := RRef.Field(FMeta."No.");
-            exit(Format(FRef.Value));
+        if PurchHeaderCtx."No." <> '' then
+            if PONumber <> PurchHeaderCtx."No." then
+                Error(
+                  'Purchase Order No. %1 in the file is different than current Purchase Order No. %2.',
+                  PONumber, PurchHeaderCtx."No.");
+
+        Evaluate(LineNoInt, LineNo);
+        Evaluate(QtyAcc, QtyAccepted);
+        ExpectedDate := ParseDate(EstimatedDeliverDate);
+
+        if PurchLine.Get(PurchLine."Document Type"::Order, PONumber, LineNoInt) then begin
+            // If you DON'T have this custom field on Purchase Line, comment the next line out.
+            if QtyAcc <> 0 then
+                PurchLine.Validate("EDI Qty Accepted", QtyAcc);
+
+            if ExpectedDate <> 0D then
+                PurchLine.Validate("Expected Receipt Date", ExpectedDate);
+            PurchLine.Modify(true);
+
+            if PurchHeaderCtx.Get(PurchLine."Document Type", PONumber) then begin
+                if ExpectedDate <> 0D then
+                    PurchHeaderCtx.Validate("Expected Receipt Date", ExpectedDate);
+
+                // If you added this field via tableextension, keep it; otherwise remove it.
+                if PurchLine.Quantity <> QtyAcc then
+                    PurchHeaderCtx."EDI Qty Change" := true;
+
+                PurchHeaderCtx."EDI Acknowledgement Date" := Today();
+                PurchHeaderCtx.Modify(true);
+            end;
         end;
-        exit('');
+
+        Clear(LineNo);
+        Clear(QtyAccepted);
+        Clear(UOMAccepted);
+        Clear(ETA);
+        Clear(EstimatedDeliverDate);
     end;
 
-    local procedure SelectMaxDate(Input: Date): Date
+    local procedure ParseDate(DateTxt: Text): Date
+    var
+        ParsedDate: Date;
+        YearInt: Integer;
+        MonthInt: Integer;
+        DayInt: Integer;
+        YearTxt: Text[4];
+        MonthTxt: Text[2];
+        DayTxt: Text[2];
     begin
-        if Input = 0D then
-            exit(DMY2Date(31, 12, 9999));
-        exit(Input);
+        // Try native evaluation first (handles 2025-10-07 etc.)
+        if Evaluate(ParsedDate, DateTxt) then
+            exit(ParsedDate);
+
+        // Try YYYYMMDD
+        if StrLen(DateTxt) >= 8 then begin
+            YearTxt := CopyStr(DateTxt, 1, 4);
+            MonthTxt := CopyStr(DateTxt, 5, 2);
+            DayTxt := CopyStr(DateTxt, 7, 2);
+            if Evaluate(YearInt, YearTxt) and Evaluate(MonthInt, MonthTxt) and Evaluate(DayInt, DayTxt) then
+                exit(DMY2Date(DayInt, MonthInt, YearInt));
+        end;
+
+        exit(0D);
     end;
 }

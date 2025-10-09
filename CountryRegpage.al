@@ -46,19 +46,17 @@ page 50005 "Country Registration"
                 {
                     ApplicationArea = All;
                     Caption = 'Items';
-                    SubPageLink = "Country Code" = FIELD("Country Code"),
-                                  "Registration No." = FIELD("Registration No."),
-                                  Type = CONST(Item);
+                    SubPageLink = "record id" = field("Record ID"),
+                    Type = CONST(item);
                 }
 
                 // IMPORTANT: reference the ListPart by ID 50007 (SourceTable = CR Country Reg. Detail)
-                part(Customers; 50975)
+                part(Customers; 50698)
                 {
                     ApplicationArea = All;
                     Caption = 'Customers';
-                    SubPageLink = "Country Code" = FIELD("Country Code"),
-                                  "Registration No." = FIELD("Registration No."),
-                                  Type = CONST(Customer);
+                    SubPageLink = "record id" = field("Record ID"),
+                    Type = CONST(customer);
                 }
             }
         }

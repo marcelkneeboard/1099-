@@ -1,4 +1,4 @@
-xmlport 50017 "EDI 855 Ack. v 1.01Y"
+xmlport 50117 "EDI 855 Ack. v 1.01Y"
 {
     Caption = 'EDI 855 Ack. v 1.01Y';
     Direction = Export;

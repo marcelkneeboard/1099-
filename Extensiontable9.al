@@ -10,6 +10,7 @@ tableextension 50009 "CountryRegion Ext" extends "Country/Region"
         field(50001; "Check Compliance"; Boolean)
         {
             DataClassification = ToBeClassified;
+            Editable = true;
         }
     }
 }

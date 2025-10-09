@@ -140,6 +140,7 @@ pageextension 50233 "Purchase Order Ext" extends "Purchase Order"
                     Promoted = true;
                     PromotedCategory = Process;
                     PromotedIsBig = true;
+                    Visible = true;
 
                     trigger OnAction()
                     var
@@ -164,6 +165,7 @@ pageextension 50233 "Purchase Order Ext" extends "Purchase Order"
                     Image = Import;
                     Promoted = true;
                     PromotedCategory = Process;
+                    Visible = true;
 
                     trigger OnAction()
                     var
@@ -198,6 +200,7 @@ pageextension 50233 "Purchase Order Ext" extends "Purchase Order"
                     Promoted = true;
                     PromotedCategory = Process;
                     RunObject = XmlPort "Import PO810";
+                    Visible = true;
                 }
 
                 action(Import810JF)
@@ -208,6 +211,7 @@ pageextension 50233 "Purchase Order Ext" extends "Purchase Order"
                     Promoted = true;
                     PromotedCategory = Process;
                     RunObject = XmlPort "Import PO810 W/ Allow. Per CS";
+                    Visible = true;
                 }
 
 

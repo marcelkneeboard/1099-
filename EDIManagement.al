@@ -1,27 +1,46 @@
-codeunit 54755 "EDI Management"
+codeunit 50020 "EDI Management"
 {
-    // Minimal stubs used by the Purchase Order page actions.
-    // No dependencies beyond standard "Purchase Header".
-
     procedure ImportEDI855Acknowledgement(DocumentNo: Code[20])
     var
         PurchHeader: Record "Purchase Header";
+        InS: InStream;
+        FileName: Text;
+        AckXml: XmlPort "EDI 855 Acknowledgement";
     begin
+        // Make sure the PO exists
         if not PurchHeader.Get(PurchHeader."Document Type"::Order, DocumentNo) then
             Error('Purchase Order %1 not found.', DocumentNo);
 
-        // TODO: replace with your 855 import logic (XMLports, parsing, etc.)
-        Message('Stub: would import EDI 855 for PO %1', DocumentNo);
+        // Ask user to pick the partner’s 855 XML file
+        UploadIntoStream('Select EDI 855 file', '', '', FileName, InS);
+
+        // Bind the PO context so the XMLport can validate PONumber and update header/lines
+        AckXml.SetPurchaseHeader(PurchHeader);
+
+        // Feed the stream and run the import
+        AckXml.SetSource(InS);
+        AckXml.Run();
+
+        Message('EDI 855 import completed for PO %1.', DocumentNo);
     end;
 
     procedure ImportEDI856ShipNoticeManifest(DocumentNo: Code[20])
     var
         PurchHeader: Record "Purchase Header";
+        InS: InStream;
+        FileName: Text;
+        x856: XmlPort "EDI 856 Ship Notice";
     begin
         if not PurchHeader.Get(PurchHeader."Document Type"::Order, DocumentNo) then
             Error('Purchase Order %1 not found.', DocumentNo);
 
-        // TODO: replace with your 856 import logic (XMLports, parsing, etc.)
-        Message('Stub: would import EDI 856 for PO %1', DocumentNo);
+        if not UploadIntoStream('Select EDI 856 (XML) to import', '', 'XML files (*.xml)|*.xml|All files (*.*)|*.*', FileName, InS) then
+            exit;
+
+        x856.SetExpectedPONo(DocumentNo);
+        x856.SetSource(InS);
+        x856.Import();
+
+        Message('EDI 856 import completed for PO %1.', DocumentNo);
     end;
 }

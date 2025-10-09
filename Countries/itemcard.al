@@ -2,12 +2,13 @@ pageextension 50820 "Item Card Ext (NAV Layout)" extends "Item Card"
 {
     layout
     {
-        // Add your custom fast tab as the very first one on the page
+        // Keep the big custom block but HIDE it
         addfirst(Content)
         {
             group(Ext_NAVLayout)
             {
                 Caption = 'NAV Layout (Custom)';
+                Visible = false;   // << hides this whole fast tab
 
                 // ===== General =====
                 group(Ext_General)
@@ -219,10 +220,11 @@ pageextension 50820 "Item Card Ext (NAV Layout)" extends "Item Card"
                     field(Ext_CommManifestUOM; Rec."Comm. Manifest UOM Code") { ApplicationArea = All; }
                 }
 
-                // ===== Specifications =====
+                // ===== Specifications (old location) — still hidden (redundant because parent is hidden)
                 group(Ext_Specifications)
                 {
                     Caption = 'Specifications';
+                    Visible = false;
 
                     field(Ext_WeightUOM; Rec."Weight UOM") { ApplicationArea = All; }
                     field(Ext_VolumeUOM; Rec."Volume UOM") { ApplicationArea = All; }
@@ -339,6 +341,88 @@ pageextension 50820 "Item Card Ext (NAV Layout)" extends "Item Card"
                     field(Ext_ShippingIdMarks; Rec."Shipping Identification Marks") { ApplicationArea = All; }
                     field(Ext_HazmatItems; Rec."Hazmat Items") { ApplicationArea = All; }
                     field(Ext_EstNoOnProduct; Rec."Est. No. on Product") { ApplicationArea = All; }
+                }
+            }
+        }
+
+        // New, visible fast tab for Specifications
+        addlast(Content)
+        {
+            group(Ext_SpecificationsFastTab)
+            {
+                Caption = 'Specifications';
+
+                group(Col1)
+                {
+                    ShowCaption = false;
+                    field(Ext_WeightUOM2; Rec."Weight UOM") { ApplicationArea = All; }
+                    field(Ext_VolumeUOM2; Rec."Volume UOM") { ApplicationArea = All; }
+                    field(Ext_Density2; Rec.Density) { ApplicationArea = All; Caption = 'Density'; }
+                    field(Ext_SpecificGravity2; Rec."Specific Gravity") { ApplicationArea = All; }
+                    field(Ext_ChemCompApproved2; Rec."Chemical Composition Approved") { ApplicationArea = All; }
+                    field(Ext_MSDSNo2; Rec."MSDS No.") { ApplicationArea = All; }
+                    field(Ext_AltUOM2; Rec."Alternate Unit of Measure") { ApplicationArea = All; }
+                    field(Ext_CostingUnit2; Rec."Costing Unit") { ApplicationArea = All; }
+                    field(Ext_PricingUnit2; Rec."Pricing Unit") { ApplicationArea = All; }
+                    field(Ext_CatchAltQtys2; Rec."Catch Alternate Qtys.") { ApplicationArea = All; }
+                    field(Ext_AltQtyTolerancePct2; Rec."Alternate Qty. Tolerance %") { ApplicationArea = All; }
+                    field(Ext_QtyOnHandAlt2; Rec."Quantity on Hand (Alt.)") { ApplicationArea = All; }
+                    field(Ext_NetInvoicedQtyAlt2; Rec."Net Invoiced Qty. (Alt.)") { ApplicationArea = All; }
+                    field(Ext_ProperShippingName2; Rec."Proper Shipping Name") { ApplicationArea = All; }
+                    field(Ext_PartNo2; Rec."Part No.") { ApplicationArea = All; }
+                    field(Ext_ESHA2; Rec."ESHA Code") { ApplicationArea = All; }
+                    field(Ext_IngredientWeight2; Rec."Ingredient Weight") { ApplicationArea = All; }
+                    field(Ext_IngredientMeasure2; Rec."Ingredient Measure") { ApplicationArea = All; }
+                    field(Ext_HasNutrition2; Rec."Has Nutritional Data") { ApplicationArea = All; }
+                    field(Ext_CommodityCostItem2; Rec."Commodity Cost Item") { ApplicationArea = All; }
+                    field(Ext_CommPaymentClass2; Rec."Comm. Payment Class Code") { ApplicationArea = All; }
+                    field(Ext_NearZeroQtyValue2; Rec."Near-Zero Qty. Value") { ApplicationArea = All; }
+                }
+
+                group(Col2)
+                {
+                    ShowCaption = false;
+                    field(Ext_CaseCountPack2; Rec."Case Count/Pack") { ApplicationArea = All; }
+                    field(Ext_CaseGrossWgt2; Rec."Case Gross Weight") { ApplicationArea = All; }
+                    field(Ext_CaseNetWgt2; Rec."Case Net Weight") { ApplicationArea = All; }
+                    field(Ext_CasesPerLayer2; Rec."Cases Per Layer") { ApplicationArea = All; }
+                    field(Ext_CasesPerPallet2; Rec."Cases Per Pallet") { ApplicationArea = All; }
+                    field(Ext_MaxCasesPerPallet2; Rec."Max Cases Per Pallet") { ApplicationArea = All; }
+                    field(Ext_Cubic2; Rec.Cubic) { ApplicationArea = All; }
+                    field(Ext_CaseDepth2; Rec."Case Depth") { ApplicationArea = All; }
+                    field(Ext_CaseWidth2; Rec."Case Width") { ApplicationArea = All; }
+                    field(Ext_CaseHeight2; Rec."Case Height") { ApplicationArea = All; }
+                    field(Ext_CaseNetWgtKG2; Rec."Case Net Weight KG") { ApplicationArea = All; }
+                    field(Ext_CaseGrossWgtKG2; Rec."Case Gross Weight KG") { ApplicationArea = All; }
+                    field(Ext_CaseCrushedWgt2; Rec."Case Crushed Weight") { ApplicationArea = All; }
+                    field(Ext_ItemDepth2; Rec."Item Depth") { ApplicationArea = All; }
+                    field(Ext_ItemWidth2; Rec."Item Width") { ApplicationArea = All; }
+                    field(Ext_ItemHeight2; Rec."Item Height") { ApplicationArea = All; }
+                    field(Ext_ItemCube2; Rec."Item Cube") { ApplicationArea = All; }
+                    field(Ext_CaseUPC2; Rec."Case UPC") { ApplicationArea = All; }
+                    field(Ext_CaseGTIN2; Rec."Case GTIN") { ApplicationArea = All; }
+                    field(Ext_RWItem2; Rec."RW Item") { ApplicationArea = All; }
+                    field(Ext_MeatCertRequired2; Rec."Meat Certificate Required") { ApplicationArea = All; }
+                    field(Ext_MeatEstablishment2; Rec."Meat Establishment") { ApplicationArea = All; }
+                    field(Ext_Manufacturer2; Rec.Manufacturer) { ApplicationArea = All; }
+                    field(Ext_ManufacturerAddress2; Rec."Manufacturer Address") { ApplicationArea = All; }
+                    field(Ext_ManufacturedShelfLife2; Rec."Manufactured Shelf Life") { ApplicationArea = All; }
+                    field(Ext_ManufacturerPlant2; Rec."Manufacturer Plant") { ApplicationArea = All; }
+                    field(Ext_ManufacturerTaxId2; Rec."Manufacturer Tax ID") { ApplicationArea = All; }
+                    field(Ext_AMSPlantNo2; Rec."AMS Plant Number") { ApplicationArea = All; }
+                    field(Ext_ASIAPlantNo2; Rec."ASIA Plant Number") { ApplicationArea = All; }
+                    field(Ext_CostaRicaPlantNo2; Rec."Costa Rica Plant Number") { ApplicationArea = All; }
+                    field(Ext_StatePlantNo2; Rec."State Plant Number") { ApplicationArea = All; }
+                    field(Ext_AMSCertificate2; Rec."AMS Certificate") { ApplicationArea = All; }
+                    field(Ext_VendorGuarShelfLife2; Rec."Vendor Guar. Shelf Life") { ApplicationArea = All; }
+                    field(Ext_CustomerGuarShelfLife2; Rec."Customer Guar. Shelf Life") { ApplicationArea = All; }
+                    field(Ext_BrandCategory2; Rec."Brand Category") { ApplicationArea = All; }
+                    field(Ext_MasterCategory2; Rec."Master Category") { ApplicationArea = All; }
+                    field(Ext_Category2; Rec.Category) { ApplicationArea = All; }
+                    field(Ext_SubCategory2; Rec."Sub Category") { ApplicationArea = All; }
+                    field(Ext_SalesChannel2; Rec."Sales Channel") { ApplicationArea = All; }
+                    field(Ext_FormatPackaging2; Rec."Format Packaging") { ApplicationArea = All; }
+                    field(Ext_HTSCode2; Rec."HTS Code") { ApplicationArea = All; }
                 }
             }
         }

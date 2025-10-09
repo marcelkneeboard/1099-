@@ -64,22 +64,23 @@ pageextension 50742 "Sales Order Ext" extends "Sales Order"
                 }
 
                 // 🔘 <AMS Certificate> (Report 50045)
-                action(SO_AMSCertExt)
+                action(AMSWordCert)
                 {
-                    Caption = '<AMS Certificate>';
+                    Caption = 'AMS Certificate (Word)';
                     ApplicationArea = All;
+                    Image = Word;
                     trigger OnAction()
                     var
-                        SOHandlers: Codeunit "SO Action Handlers";
+                        Handler: Codeunit "SO Action Handlers";
                     begin
-                        SOHandlers.RunAMSCertificate(Rec);
+                        Handler.RunAMSWordCert(Rec);
                     end;
                 }
 
                 // 🔘 <Meat Certificate> (Report 50016)
                 action(SO_MeatCertExt)
                 {
-                    Caption = '<Meat Certificate>';
+                    Caption = 'Meat Certificate';
                     ApplicationArea = All;
                     trigger OnAction()
                     var
@@ -90,15 +91,19 @@ pageextension 50742 "Sales Order Ext" extends "Sales Order"
                 }
 
                 // 🔘 <Cover Sheets> (Report 50035)
-                action(SO_CoverSheetsExt)
+                action(CoverSheetsExcel)
                 {
-                    Caption = '<Cover Sheets>';
+                    Caption = 'Cover Sheets (Excel)';
                     ApplicationArea = All;
+                    Image = Excel;
+                    Promoted = true;
+                    PromotedCategory = Process;
+
                     trigger OnAction()
                     var
                         SOHandlers: Codeunit "SO Action Handlers";
                     begin
-                        SOHandlers.RunCoverSheets(Rec);
+                        SOHandlers.RunCoverSheets_Tabs(Rec);
                     end;
                 }
             }
@@ -148,14 +153,14 @@ pageextension 50742 "Sales Order Ext" extends "Sales Order"
                 action(SO_ArchiveDocExt) { Caption = 'Archi&ve Document'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Archive Document'); end; }
                 action(SO_SendICConfExt) { Caption = 'Send IC Sales Order Cnfmn.'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Send IC Confirmation'); end; }
                 action(SO_SettlementExt) { Caption = 'Settlement'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Settlement'); end; }
-                action(SO_DeleteSOLinkExt) { Caption = '<Delete Special Order Link>'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Delete Special Order Link'); end; }
+                action(SO_DeleteSOLinkExt) { Caption = 'Delete Special Order Link'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Delete Special Order Link'); end; }
                 separator(SO_SeparatorFn1) { }
-                action(SO_CreatePOsExt) { Caption = '<Create Purchase Order(s)>'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Create POs'); end; }
+                action(SO_CreatePOsExt) { Caption = 'Create Purchase Order(s)'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Create POs'); end; }
 
                 // 🔘 <Auto Assign Lot No.>
                 action(SO_AutoAssignLotExt)
                 {
-                    Caption = '<Auto Assign Lot No.>';
+                    Caption = 'Auto Assign Lot No.';
                     ApplicationArea = All;
                     trigger OnAction()
                     var
@@ -170,7 +175,7 @@ pageextension 50742 "Sales Order Ext" extends "Sales Order"
                 // 🔘 <Verify Original Qty. Price>
                 action(SO_VerifyQtyPriceExt)
                 {
-                    Caption = '<Verify Original Qty. Price>';
+                    Caption = 'Verify Original Qty. Price';
                     ApplicationArea = All;
                     trigger OnAction()
                     var

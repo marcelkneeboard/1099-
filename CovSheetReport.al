@@ -3,9 +3,13 @@ report 50035 "Cover Sheets"
     Caption = 'Cover Sheets';
     ApplicationArea = All;
     UsageCategory = ReportsAndAnalysis;
+    ProcessingOnly = false;
+    // choose ONE layout you’ll actually provide:
+    // DefaultLayout = RDLC; 
+    RDLCLayout = 'src/reports/CoverSheets.rdlc';
 
     // ProcessingOnly keeps it compile-ready without needing a layout file yet.
-    ProcessingOnly = true;
+
 
     dataset
     {
