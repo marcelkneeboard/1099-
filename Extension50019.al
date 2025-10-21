@@ -1,4 +1,4 @@
-tableextension 50064 "Pickup Location Ext" extends "Pickup Location"
+tableextension 50064 "Pickup Location Ext" extends "Pickup Location" //50019
 {
     fields
     {

@@ -1,4 +1,4 @@
-pageextension 50743 "Sales Invoice Ext" extends "Sales Invoice"
+pageextension 50743 "Sales Invoice Ext" extends "Sales Invoice" //43
 {
     // No layout changes included to avoid duplicate-field conflicts.
 

@@ -1,4 +1,4 @@
-tableextension 50036 "Sales Header Ext" extends "Sales Header"
+tableextension 50036 "Sales Header Ext" extends "Sales Header" //36
 {
     fields
     {

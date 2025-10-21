@@ -1,4 +1,4 @@
-tableextension 50121 "Purch Rcpt Line Ext" extends "Purch. Rcpt. Line"
+tableextension 50121 "Purch Rcpt Line Ext" extends "Purch. Rcpt. Line" //121
 {
     fields
     {

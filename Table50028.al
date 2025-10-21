@@ -1,4 +1,4 @@
-table 50028 "Item Sales MOQ"
+table 50028 "Item Sales MOQ" //50028
 {
     DataClassification = ToBeClassified;
 

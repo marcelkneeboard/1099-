@@ -1,4 +1,4 @@
-table 50012 "Aged AP Part"
+table 50012 "Aged AP Part" //50012
 {
     DataClassification = ToBeClassified;
 

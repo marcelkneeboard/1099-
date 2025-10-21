@@ -1,4 +1,4 @@
-pageextension 50042 "SO Stats Caption Ext" extends "Sales Order Statistics"
+pageextension 50042 "SO Stats Caption Ext" extends "Sales Order Statistics" //402
 {
     layout
     {

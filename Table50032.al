@@ -1,4 +1,4 @@
-table 50032 "Promo Line Filter"
+table 50032 "Promo Line Filter" //50032
 {
     DataClassification = ToBeClassified;
 

@@ -1,4 +1,4 @@
-pageextension 50152 "CountryRegItemDetailExt" extends 50151
+pageextension 50152 "CountryRegItemDetailExt" extends 50151 //50151
 {
     layout
     {

@@ -1,4 +1,4 @@
-page 50000 "Consignee List"
+page 50000 "Consignee List" //50000
 {
     PageType = List;
     SourceTable = "Consignee";

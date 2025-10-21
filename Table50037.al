@@ -1,4 +1,4 @@
-table 50037 "EDI Transaction Header"
+table 50037 "EDI Transaction Header" //50037
 {
     DataClassification = ToBeClassified;
 

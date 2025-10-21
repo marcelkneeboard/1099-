@@ -1,4 +1,4 @@
-tableextension 50765 "Warehouse Request Ext" extends "Warehouse Request"
+tableextension 50765 "Warehouse Request Ext" extends "Warehouse Request" //5765
 {
     fields
     {

@@ -1,4 +1,4 @@
-pageextension 50143 "Posted Sales Invoices Ext" extends "Posted Sales Invoices"
+pageextension 50143 "Posted Sales Invoices Ext" extends "Posted Sales Invoices" //143
 {
     actions
     {

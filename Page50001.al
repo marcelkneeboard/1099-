@@ -1,4 +1,4 @@
-page 50069 "Brand Category List"
+page 50399 "Brand Category List" //50001
 {
     PageType = List;
     SourceTable = "Brand Category";

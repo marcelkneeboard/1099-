@@ -1,4 +1,4 @@
-pageextension 50171 "Sales Lines Ext" extends "Sales Lines"
+pageextension 50171 "Sales Lines Ext" extends "Sales Lines" //516
 {
     Caption = 'Sales Lines (Ext)';
 

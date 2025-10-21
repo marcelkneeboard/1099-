@@ -1,4 +1,4 @@
-page 50014 "Apply Promo"
+page 50014 "Apply Promo" //50014
 {
     PageType = List;
     SourceTable = "Sales Line";

@@ -1,4 +1,4 @@
-table 50030 "EDI 2-Stageing-Purchase Order"
+table 50030 "EDI 2-Stageing-Purchase Order" //50030
 {
     DataClassification = ToBeClassified;
 

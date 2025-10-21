@@ -1,4 +1,4 @@
-pageextension 50789 "Vendor Ledg. Entries Ext" extends "Vendor Ledger Entries"
+pageextension 50789 "Vendor Ledg. Entries Ext" extends "Vendor Ledger Entries" //29
 {
     layout
     {

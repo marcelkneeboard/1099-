@@ -1,4 +1,4 @@
-pageextension 50760 "CompInfo MSDS Ext" extends "Company Information"
+pageextension 50760 "CompInfo MSDS Ext" extends "Company Information" //1
 {
     layout
     {

@@ -1,4 +1,4 @@
-tableextension 50014 "Lot Availability Ext" extends "Lot Availability"
+tableextension 50014 "Lot Availability Ext" extends "Lot Availability" //50014
 {
     fields
     {

@@ -1,4 +1,4 @@
-table 50001 "Brand Category"
+table 50001 "Brand Category" //50001
 {
     DataClassification = ToBeClassified;
 

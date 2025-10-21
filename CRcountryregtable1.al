@@ -1,4 +1,4 @@
-table 50343 "CR Country Reg. Detail"
+table 50343 "CR Country Reg. Detail" //50005
 {
     DataClassification = CustomerContent;
 

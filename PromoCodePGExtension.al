@@ -1,4 +1,4 @@
-pageextension 50160 "Promo Code Ext" extends "Promo Code"
+pageextension 50160 "Promo Code Ext" extends "Promo Code" //50160
 {
     // If your base page name is different (e.g., 50160 "promo code"),
     // change the extends target string accordingly.

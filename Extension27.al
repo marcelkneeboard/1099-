@@ -1,4 +1,4 @@
-tableextension 50027 "Item Ext" extends Item
+tableextension 50027 "Item Ext" extends Item //27
 {
     fields
     {

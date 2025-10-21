@@ -1,4 +1,4 @@
-page 50006 "CR Items Part"
+page 50006 "CR Items Part" //30
 {
     Caption = 'Items';
     PageType = ListPart;

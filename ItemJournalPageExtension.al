@@ -1,4 +1,4 @@
-pageextension 50740 "Item Journal Ext" extends "Item Journal"
+pageextension 50740 "Item Journal Ext" extends "Item Journal" //40
 {
     layout
     {

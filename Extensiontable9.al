@@ -1,4 +1,4 @@
-tableextension 50009 "CountryRegion Ext" extends "Country/Region"
+tableextension 50009 "CountryRegion Ext" extends "Country/Region" //9
 {
     fields
     {

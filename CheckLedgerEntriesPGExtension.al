@@ -1,4 +1,4 @@
-pageextension 50194 "CheckLedgerEntries Ext" extends "Check Ledger Entries"
+pageextension 50194 "CheckLedgerEntries Ext" extends "Check Ledger Entries" //374
 {
     layout
     {

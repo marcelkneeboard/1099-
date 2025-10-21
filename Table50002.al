@@ -1,4 +1,4 @@
-table 50002 "Required Customer Resource"
+table 50002 "Required Customer Resource" //50002
 {
     DataClassification = ToBeClassified;
 

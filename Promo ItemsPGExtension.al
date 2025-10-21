@@ -1,4 +1,4 @@
-pageextension 50168 "Promo Items Ext" extends "Promo Items"
+pageextension 50168 "Promo Items Ext" extends "Promo Items" //50161
 {
     actions
     {

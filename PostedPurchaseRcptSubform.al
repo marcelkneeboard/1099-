@@ -1,4 +1,4 @@
-pageextension 50137 "Posted Purch Rcpt Sub Ext" extends "Posted Purchase Rcpt. Subform"
+pageextension 50137 "Posted Purch Rcpt Sub Ext" extends "Posted Purchase Rcpt. Subform" //137
 {
     actions
     {

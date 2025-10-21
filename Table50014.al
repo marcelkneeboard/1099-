@@ -1,4 +1,4 @@
-table 50014 "Lot Availability"
+table 50014 "Lot Availability" //50014
 {
     DataClassification = ToBeClassified;
 

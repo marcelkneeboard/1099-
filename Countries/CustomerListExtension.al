@@ -1,4 +1,4 @@
-pageextension 50772 "Customer List Ext" extends "Customer List"
+pageextension 50772 "Customer List Ext" extends "Customer List"  //22
 {
     layout
     {

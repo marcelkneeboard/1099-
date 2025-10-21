@@ -1,4 +1,4 @@
-pageextension 50181 "PstdSalesInvLines Ext" extends "Posted Sales Invoice Lines"
+pageextension 50181 "PstdSalesInvLines Ext" extends "Posted Sales Invoice Lines" //181
 {
     Caption = 'Posted Sales Invoice Lines (Ext)';
 

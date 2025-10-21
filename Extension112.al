@@ -1,4 +1,4 @@
-tableextension 50112 "Sales Invoice Header Ext" extends "Sales Invoice Header"
+tableextension 50112 "Sales Invoice Header Ext" extends "Sales Invoice Header" //112
 {
     fields
     {

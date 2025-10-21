@@ -1,4 +1,4 @@
-xmlport 50022 "Import Sales Order File"
+xmlport 50022 "Import Sales Order File" //50022
 {
     Caption = 'Import Sales Order File';
     Direction = Import;

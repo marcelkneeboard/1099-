@@ -1,4 +1,4 @@
-tableextension 50800 "Item Charge Ext" extends "Item Charge"
+tableextension 50800 "Item Charge Ext" extends "Item Charge" //5800
 {
     fields
     {

@@ -1,4 +1,4 @@
-pageextension 50131 "Posted Sales Shpt Subform Ext" extends "Posted Sales Shpt. Subform"
+pageextension 50131 "Posted Sales Shpt Subform Ext" extends "Posted Sales Shpt. Subform" //131
 {
     actions
     {

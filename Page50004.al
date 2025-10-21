@@ -1,4 +1,4 @@
-page 50070 "Required Customer Resources"
+page 50970 "Required Customer Resources" //50004
 {
     PageType = List;
     SourceTable = "Required Customer Resource";

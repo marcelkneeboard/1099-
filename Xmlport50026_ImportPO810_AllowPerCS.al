@@ -1,4 +1,4 @@
-xmlport 50026 "Import PO810 W/ Allow. Per CS"
+xmlport 50026 "Import PO810 W/ Allow. Per CS" //50026
 {
     Caption = 'Import PO810 W/ Allow. Per CS';
     Direction = Import;

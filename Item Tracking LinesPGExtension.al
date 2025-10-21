@@ -1,4 +1,4 @@
-pageextension 50253 "ItemTrackingLines Ext" extends "Item Tracking Lines"
+pageextension 50253 "ItemTrackingLines Ext" extends "Item Tracking Lines" //6510
 {
     Caption = 'Item Tracking Lines (Ext)';
 

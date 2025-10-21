@@ -1,4 +1,4 @@
-table 50449 "Consignee"
+table 50449 "Consignee" //50000
 {
     Caption = 'Consignee';
     DataClassification = CustomerContent;

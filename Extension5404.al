@@ -1,4 +1,4 @@
-tableextension 50404 "Item UOM Ext" extends "Item Unit of Measure"
+tableextension 50404 "Item UOM Ext" extends "Item Unit of Measure" //5404
 {
     fields
     {

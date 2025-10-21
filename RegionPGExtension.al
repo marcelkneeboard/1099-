@@ -1,4 +1,4 @@
-pageextension 50037 "RegionExt" extends 500
+pageextension 50037 "RegionExt" extends 500 //50036
 {
     // No layout changes — the base page already has:
     // Fields: Code, Description

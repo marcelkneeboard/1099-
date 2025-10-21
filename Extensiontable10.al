@@ -1,4 +1,4 @@
-tableextension 50010 "ShipmentMethod Ext" extends "Shipment Method"
+tableextension 50010 "ShipmentMethod Ext" extends "Shipment Method" //10
 {
     fields
     {

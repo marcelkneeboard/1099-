@@ -1,4 +1,4 @@
-table 50034 "Salesperson by Date"
+table 50034 "Salesperson by Date" //50034
 {
     DataClassification = ToBeClassified;
 

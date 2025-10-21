@@ -1,4 +1,4 @@
-xmlport 50004 "Purchase Export (Price Lists)"
+xmlport 50004 "Purchase Export (Price Lists)" //50004
 {
     Caption = 'Purchase Price Export (Price Lists)';
     Direction = Export;

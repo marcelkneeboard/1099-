@@ -1,4 +1,4 @@
-table 50033 "Arbiac Labels"
+table 50033 "Arbiac Labels" //50033
 {
     DataClassification = ToBeClassified;
 

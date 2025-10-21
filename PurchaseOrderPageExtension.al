@@ -1,4 +1,4 @@
-pageextension 50233 "Purchase Order Ext" extends "Purchase Order"
+pageextension 50233 "Purchase Order Ext" extends "Purchase Order" //50
 {
     layout
     {

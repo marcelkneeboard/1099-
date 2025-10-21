@@ -1,4 +1,4 @@
-pageextension 50192 "ShipToAddress Ext" extends "Ship-to Address"
+pageextension 50192 "ShipToAddress Ext" extends "Ship-to Address" //300
 {
     layout
     {

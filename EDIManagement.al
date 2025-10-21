@@ -1,4 +1,4 @@
-codeunit 50020 "EDI Management"
+codeunit 50020 "EDI Management" //50020
 {
     procedure ImportEDI855Acknowledgement(DocumentNo: Code[20])
     var

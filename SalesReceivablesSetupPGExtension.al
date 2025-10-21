@@ -1,4 +1,4 @@
-pageextension 50059 "S&R Setup Ext" extends "Sales & Receivables Setup"
+pageextension 50059 "S&R Setup Ext" extends "Sales & Receivables Setup" //459
 {
     layout
     {

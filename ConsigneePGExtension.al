@@ -1,4 +1,4 @@
-pageextension 50010 "Consignee List Ext" extends "Consignee List"
+pageextension 50010 "Consignee List Ext" extends "Consignee List" //50000
 {
     layout
     {

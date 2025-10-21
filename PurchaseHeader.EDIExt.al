@@ -1,4 +1,4 @@
-tableextension 50651 "Purchase Header EDI Ext" extends "Purchase Header"
+tableextension 50651 "Purchase Header EDI Ext" extends "Purchase Header" //50
 {
     fields
     {

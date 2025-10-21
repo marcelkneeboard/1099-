@@ -1,4 +1,4 @@
-table 50039 "Sales Line History"
+table 50039 "Sales Line History" //50039
 {
     DataClassification = ToBeClassified;
 

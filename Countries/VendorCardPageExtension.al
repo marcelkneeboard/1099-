@@ -1,4 +1,4 @@
-pageextension 50786 "Vendor Card Ext 1" extends "Vendor Card"
+pageextension 50786 "Vendor Card Ext 1" extends "Vendor Card" //26
 {
     layout
     {

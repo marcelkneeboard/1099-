@@ -1,4 +1,4 @@
-tableextension 50018 "Customer Ext" extends Customer
+tableextension 50018 "Customer Ext" extends Customer //18
 {
     fields
     {

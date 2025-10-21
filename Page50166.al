@@ -1,4 +1,4 @@
-page 50166 "Promo Code Lookup"
+page 50166 "Promo Code Lookup" //50166
 {
     PageType = List;
     SourceTable = "Promo Code"; // table 50035

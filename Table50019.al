@@ -1,4 +1,4 @@
-table 50019 "Item Cost Part"
+table 50019 "Item Cost Part" //50019
 {
     DataClassification = ToBeClassified;
 

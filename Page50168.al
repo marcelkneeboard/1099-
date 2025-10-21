@@ -1,4 +1,4 @@
-page 50168 "Promo Line Filters"
+page 50168 "Promo Line Filters" //50168
 {
     PageType = List;
     SourceTable = "Promo Line Filter"; // table 50032

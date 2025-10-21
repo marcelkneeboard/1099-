@@ -1,4 +1,4 @@
-pageextension 50161 "Inventory Setup Ext" extends "Inventory Setup"
+pageextension 50161 "Inventory Setup Ext" extends "Inventory Setup" //461
 {
     layout
     {

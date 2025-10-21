@@ -1,4 +1,4 @@
-tableextension 50050 "Contact Ext" extends Contact
+tableextension 50050 "Contact Ext" extends Contact //5050
 {
     fields
     {

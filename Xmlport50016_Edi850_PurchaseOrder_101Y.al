@@ -1,4 +1,4 @@
-xmlport 50016 "EDI 850 Purchase Order v 1.01Y"
+xmlport 50016 "EDI 850 Purchase Order v 1.01Y" //50016
 {
     Caption = 'EDI 850 Purchase Order v 1.01Y';
     Direction = Export;

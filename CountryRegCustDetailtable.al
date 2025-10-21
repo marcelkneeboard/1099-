@@ -1,4 +1,4 @@
-table 50152 "Country Reg. Customer Detail"
+table 50152 "Country Reg. Customer Detail" //50152
 {
     Caption = 'Country Reg. Customer Detail';
     DataClassification = ToBeClassified;

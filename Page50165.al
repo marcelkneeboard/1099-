@@ -1,4 +1,4 @@
-page 50165 "Promo Items SubPage"
+page 50165 "Promo Items SubPage" //50165
 {
     PageType = ListPart;
     SourceTable = "Promo Line";

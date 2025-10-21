@@ -1,4 +1,4 @@
-pageextension 50738 "Item Ledger Entries Ext" extends "Item Ledger Entries"
+pageextension 50738 "Item Ledger Entries Ext" extends "Item Ledger Entries" //38
 {
     layout
     {

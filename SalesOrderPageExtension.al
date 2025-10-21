@@ -1,4 +1,4 @@
-pageextension 50742 "Sales Order Ext" extends "Sales Order"
+pageextension 50742 "Sales Order Ext" extends "Sales Order" //42
 {
     // No layout changes included here.
 

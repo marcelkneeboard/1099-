@@ -1,4 +1,4 @@
-pageextension 50744 "Sales Credit Memo Ext" extends "Sales Credit Memo"
+pageextension 50744 "Sales Credit Memo Ext" extends "Sales Credit Memo" //44
 {
     layout
     {

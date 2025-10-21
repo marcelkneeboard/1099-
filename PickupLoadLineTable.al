@@ -1,4 +1,4 @@
-table 50444 "Pickup Load Line"
+table 50444 "Pickup Load Line" //37002066
 {
     Caption = 'Pickup Load Line';
     DataClassification = CustomerContent;

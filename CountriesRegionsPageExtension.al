@@ -1,4 +1,4 @@
-pageextension 50941 "Countries/Regions Ext.Check" extends "Countries/Regions"
+pageextension 50941 "Countries/Regions Ext.Check" extends "Countries/Regions" //10
 {
     layout
     {

@@ -1,4 +1,4 @@
-pageextension 50122 "SalesOrderSubformExt" extends "Sales Order Subform"
+pageextension 50122 "SalesOrderSubformExt" extends "Sales Order Subform" //46
 {
     layout
     {

@@ -1,4 +1,4 @@
-pageextension 50182 "PstdSalesCrMemoLines Ext" extends "Posted Sales Credit Memo Lines"
+pageextension 50182 "PstdSalesCrMemoLines Ext" extends "Posted Sales Credit Memo Lines" //182
 {
     Caption = 'Posted Sales Credit Memo Lines (Ext)';
 

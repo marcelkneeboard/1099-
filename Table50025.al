@@ -1,4 +1,4 @@
-table 50025 "Export Document Lines"
+table 50025 "Export Document Lines" //50025
 {
     DataClassification = ToBeClassified;
 

@@ -1,4 +1,4 @@
-report 50011 "Certificate Of Origin"
+report 50011 "Certificate Of Origin" //50010
 {
     Caption = 'Certificate Of Origin';
     ApplicationArea = All;

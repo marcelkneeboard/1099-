@@ -1,4 +1,4 @@
-codeunit 53745 "Send EDI PO"
+codeunit 53745 "Send EDI PO" //7030
 {
     // Minimal stub used by the Purchase Order page action.
     // No dependencies beyond standard "Purchase Header".

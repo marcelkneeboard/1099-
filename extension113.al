@@ -1,4 +1,4 @@
-tableextension 50113 "Sales Invoice Line Ext" extends "Sales Invoice Line"
+tableextension 50113 "Sales Invoice Line Ext" extends "Sales Invoice Line" //113
 {
     fields
     {

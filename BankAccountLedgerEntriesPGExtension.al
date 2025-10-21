@@ -1,4 +1,4 @@
-pageextension 50193 "BankAccLedgEntries Ext" extends "Bank Account Ledger Entries"
+pageextension 50193 "BankAccLedgEntries Ext" extends "Bank Account Ledger Entries" //372
 {
     layout
     {

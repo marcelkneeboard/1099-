@@ -1,4 +1,4 @@
-page 50071 "Region List"
+page 50371 "Region List" //50036
 {
     PageType = List;
     SourceTable = "Regions"; // table 50023

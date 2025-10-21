@@ -1,4 +1,4 @@
-table 50018 "Customer Sales Summary Buffer"
+table 50018 "Customer Sales Summary Buffer" //50018
 {
     DataClassification = ToBeClassified;
 

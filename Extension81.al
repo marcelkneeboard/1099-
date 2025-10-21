@@ -1,4 +1,4 @@
-tableextension 50081 "Gen. Journal Line Ext" extends "Gen. Journal Line"
+tableextension 50081 "Gen. Journal Line Ext" extends "Gen. Journal Line" //81
 {
     fields
     {

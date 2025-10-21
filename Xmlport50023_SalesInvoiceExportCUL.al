@@ -1,4 +1,4 @@
-xmlport 50023 "Sales Invoice Export CUL_"
+xmlport 50023 "Sales Invoice Export CUL_" //50023
 {
     Caption = 'Sales Invoice Export CUL_';
     Direction = Export;

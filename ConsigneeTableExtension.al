@@ -1,4 +1,4 @@
-tableextension 50333 "Consignee Ext" extends Consignee
+tableextension 50333 "Consignee Ext" extends Consignee //50000
 {
     fields
     {

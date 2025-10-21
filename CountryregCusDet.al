@@ -1,4 +1,4 @@
-page 50879 "Country Reg. Customer Detail 1"
+page 50879 "Country Reg. Customer Detail 1" //50152
 {
     Caption = 'Country Reg. Customer Detail';
     PageType = ListPart;

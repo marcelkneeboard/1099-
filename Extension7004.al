@@ -1,4 +1,4 @@
-tableextension 50704 "Price List Line Ext" extends "Price List Line"
+tableextension 50704 "Price List Line Ext" extends "Price List Line" //7004
 {
     fields
     {

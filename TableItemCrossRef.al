@@ -1,4 +1,4 @@
-table 50050 "Item Cross Reference (Custom)"
+table 50050 "Item Cross Reference (Custom)" //50050
 {
     Caption = 'Item Cross Reference (Custom)';
     DataClassification = CustomerContent;

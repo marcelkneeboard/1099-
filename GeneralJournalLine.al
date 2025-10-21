@@ -37,7 +37,7 @@ codeunit 50060 "Vendor GJ Line Creator"
             Error('Purchases & Payables Setup is missing in the current company.');
         TargetCompany := PurchSetup."POBO Corporate Company Name";
         if TargetCompany = '' then
-            Error('POBO Corporate Company Name is not set in Purchases & Payables Setup.');
+            Error('Pay on Behalf Of Corporate Company Name is not set in Purchases & Payables Setup.');
 
         // 2) Switch relevant records to the target company
         GenJnlLine.ChangeCompany(TargetCompany);

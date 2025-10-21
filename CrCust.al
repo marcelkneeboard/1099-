@@ -1,4 +1,4 @@
-page 50007 "CR Customers Part"
+page 50007 "CR Customers Part" //21
 {
     Caption = 'Customers';
     PageType = ListPart;

@@ -1,4 +1,4 @@
-tableextension 50311 "W01 Sales & Recv. Setup Ext" extends "Sales & Receivables Setup"
+tableextension 50311 "W01 Sales & Recv. Setup Ext" extends "Sales & Receivables Setup" //311
 {
     fields
     {

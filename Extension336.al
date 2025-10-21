@@ -1,4 +1,4 @@
-tableextension 50336 "Tracking Specification Ext" extends "Tracking Specification"
+tableextension 50336 "Tracking Specification Ext" extends "Tracking Specification" //336
 {
     fields
     {

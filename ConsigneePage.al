@@ -1,4 +1,4 @@
-page 50001 "Consignee Card"
+page 50001 "Consignee Card" //50000
 {
     PageType = Card;
     SourceTable = "Consignee";

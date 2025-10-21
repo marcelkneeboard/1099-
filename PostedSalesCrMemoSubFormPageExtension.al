@@ -1,4 +1,4 @@
-pageextension 50135 "Posted Sales CrMemo Sub Ext" extends "Posted Sales Cr. Memo Subform"
+pageextension 50135 "Posted Sales CrMemo Sub Ext" extends "Posted Sales Cr. Memo Subform" //135
 {
     actions
     {

@@ -1,4 +1,4 @@
-report 50970 "AMS Certificate (Word)"
+report 50970 "AMS Certificate (Word)" //50045
 {
     Caption = 'AMS Certificate';
     UsageCategory = ReportsAndAnalysis;

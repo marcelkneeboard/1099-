@@ -1,4 +1,4 @@
-table 50023 "Regions"
+table 50023 "Regions" //50023
 {
     DataClassification = ToBeClassified;
 

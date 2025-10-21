@@ -1,4 +1,4 @@
-table 50040 "Sales Line History Lot Enabled"
+table 50040 "Sales Line History Lot Enabled" //50040
 {
     DataClassification = ToBeClassified;
 

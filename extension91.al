@@ -1,4 +1,4 @@
-tableextension 50091 "User Setup Ext" extends "User Setup"
+tableextension 50091 "User Setup Ext" extends "User Setup" //91
 {
     fields
     {

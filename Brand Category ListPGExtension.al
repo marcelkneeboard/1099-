@@ -1,4 +1,4 @@
-pageextension 50011 "Brand Category List Ext" extends 50001
+pageextension 50011 "Brand Category List Ext" extends 50001 //50001
 {
     // If your base object is named (not ID), use: extends "Brand Category List"
 

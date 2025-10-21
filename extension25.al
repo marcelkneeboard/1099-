@@ -1,4 +1,4 @@
-tableextension 50025 "Vendor Ledger Entry Ext" extends "Vendor Ledger Entry"
+tableextension 50025 "Vendor Ledger Entry Ext" extends "Vendor Ledger Entry" //25
 {
     fields
     {

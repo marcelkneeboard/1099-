@@ -1,4 +1,4 @@
-table 50006 "Sales Shipment Part"
+table 50006 "Sales Shipment Part" //50006
 {
     DataClassification = ToBeClassified;
 

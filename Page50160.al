@@ -1,4 +1,4 @@
-page 50160 "Promo Code"
+page 50160 "Promo Code" //50160
 {
     PageType = Card;
     SourceTable = "Promo Code"; // Table 50035

@@ -1,4 +1,4 @@
-pageextension 50199 "Item Reclass. Journal Ext" extends "Item Reclass. Journal"
+pageextension 50199 "Item Reclass. Journal Ext" extends "Item Reclass. Journal" //393
 {
     layout
     {

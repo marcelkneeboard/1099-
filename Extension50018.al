@@ -1,4 +1,4 @@
-tableextension 50373 "Order Off Invoice Allowance" extends "Order Off Invoice Allowance"
+tableextension 50373 "Order Off Invoice Allowance" extends "Order Off Invoice Allowance" //50018
 {
     fields
     {

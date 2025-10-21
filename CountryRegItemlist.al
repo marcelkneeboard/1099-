@@ -1,4 +1,4 @@
-page 50560 "Country Reg. Item Detail 5"
+page 50560 "Country Reg. Item Detail 5" //50151
 {
     Caption = 'Country Reg. Item Detail';
     PageType = ListPart;

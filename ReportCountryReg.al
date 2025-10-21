@@ -1,4 +1,4 @@
-report 50007 "Create Country Registration"
+report 50007 "Create Country Registration" //50007
 {
     Caption = 'Create Country Registration';
     UsageCategory = Tasks;

@@ -1,4 +1,4 @@
-table 50021 "Case Sales by Customer Part"
+table 50021 "Case Sales by Customer Part" //50021
 {
     DataClassification = ToBeClassified;
 

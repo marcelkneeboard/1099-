@@ -1,4 +1,4 @@
-table 50009 "Aged AR Totals Enabled"
+table 50009 "Aged AR Totals Enabled" //50009
 {
     DataClassification = ToBeClassified;
 

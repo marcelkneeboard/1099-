@@ -1,4 +1,4 @@
-table 50013 "Aged AP Totals"
+table 50013 "Aged AP Totals" //50013
 {
     DataClassification = ToBeClassified;
 

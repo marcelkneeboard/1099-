@@ -1,4 +1,4 @@
-tableextension 50338 "Pickup Load Line Ext" extends "Pickup Load Line"
+tableextension 50338 "Pickup Load Line Ext" extends "Pickup Load Line" //50038
 {
     fields
     {

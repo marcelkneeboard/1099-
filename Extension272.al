@@ -1,4 +1,4 @@
-tableextension 50272 "W01 Check Ledger Entry Ext" extends "Check Ledger Entry"
+tableextension 50272 "W01 Check Ledger Entry Ext" extends "Check Ledger Entry" //272
 {
     fields
     {

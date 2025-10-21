@@ -1,4 +1,4 @@
-xmlport 50019 "Import EDI Sales Order NW"
+xmlport 50019 "Import EDI Sales Order NW" //50019
 {
     Caption = 'Import EDI Sales Order NW';
     Direction = Import;

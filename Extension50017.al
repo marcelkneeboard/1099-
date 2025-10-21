@@ -1,4 +1,4 @@
-tableextension 50343 "Off Invoice Allowance Line Ext" extends "Off Invoice Allowance Line"
+tableextension 50343 "Off Invoice Allowance Line Ext" extends "Off Invoice Allowance Line" //50017
 {
     fields
     {

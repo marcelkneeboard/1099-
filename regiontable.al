@@ -1,4 +1,4 @@
-table 50045 "Region"
+table 50045 "Region" //50023
 {
     Caption = 'Region';
     DataClassification = CustomerContent;

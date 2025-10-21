@@ -1,4 +1,4 @@
-pageextension 50748 "Customer Card Ext" extends "Customer Card"
+pageextension 50748 "Customer Card Ext" extends "Customer Card"  //21
 {
     layout
     {

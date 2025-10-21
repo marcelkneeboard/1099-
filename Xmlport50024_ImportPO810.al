@@ -1,4 +1,4 @@
-xmlport 50024 "Import PO810"
+xmlport 50024 "Import PO810" //50024
 {
     Caption = 'Import PO810';
     Direction = Import;

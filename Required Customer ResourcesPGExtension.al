@@ -1,4 +1,4 @@
-pageextension 50040 "Required CustomerResourcesExt" extends "Required Customer Resources"
+pageextension 50040 "Required CustomerResourcesExt" extends "Required Customer Resources" //50004
 {
     // No layout changes to avoid "control already defined" errors.
 

@@ -1,4 +1,4 @@
-table 50035 "Promo Code"
+table 50035 "Promo Code" //50035
 {
     DataClassification = ToBeClassified;
 

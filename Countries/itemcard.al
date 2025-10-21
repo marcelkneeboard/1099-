@@ -1,4 +1,4 @@
-pageextension 50820 "Item Card Ext (NAV Layout)" extends "Item Card"
+pageextension 50820 "Item Card Ext (NAV Layout)" extends "Item Card" //30
 {
     layout
     {

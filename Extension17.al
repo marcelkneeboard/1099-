@@ -1,4 +1,4 @@
-tableextension 50017 "GLEntry Ext" extends "G/L Entry"
+tableextension 50017 "GLEntry Ext" extends "G/L Entry" //17
 {
     fields
     {

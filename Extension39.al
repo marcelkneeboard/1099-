@@ -1,4 +1,4 @@
-tableextension 50139 "Purchase Line Ext" extends "Purchase Line"
+tableextension 50139 "Purchase Line Ext" extends "Purchase Line" //39
 {
     fields
     {

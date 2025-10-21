@@ -1,0 +1,3220 @@
+warning: in the working copy of 'app.json', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/.vscode/rad.json b/.vscode/rad.json[m
+[1mindex fb16318..ae0515a 100644[m
+[1m--- a/.vscode/rad.json[m
+[1m+++ b/.vscode/rad.json[m
+[36m@@ -1 +1 @@[m
+[31m-﻿{"Added":[],"Modified":[],"Removed":[]}[m
+\ No newline at end of file[m
+[32m+[m[32m﻿{"Added":[{"Id":50968,"Kind":17,"Name":"Case Sales Budget Ext.","Namespace":""},{"Id":50969,"Kind":17,"Name":"Case Sales Budget Pres Ext.","Namespace":""},{"Id":50969,"Kind":16,"Name":"Case Sales$ Budget Ext.","Namespace":""},{"Id":50970,"Kind":16,"Name":"Case Sales$ Budget Pres Ext.","Namespace":""},{"Id":50970,"Kind":17,"Name":"Customer Ordering Frqu 2 Ext.","Namespace":""},{"Id":50970,"Kind":12,"Name":"Required Customer Resources","Namespace":""},{"Id":50971,"Kind":17,"Name":"Brand Sales By Cust Part2 Ext.","Namespace":""},{"Id":50971,"Kind":16,"Name":"Customer Ordering Frqu 2 Ext.","Namespace":""},{"Id":50972,"Kind":16,"Name":"Brand Sales By Cust Part2 Ext.","Namespace":""},{"Id":50973,"Kind":17,"Name":"Sales Shipment TotMonth Ext.","Namespace":""},{"Id":50974,"Kind":16,"Name":"Sales Line Drilldown Ext.","Namespace":""},{"Id":50975,"Kind":16,"Name":"Sales Shipment TotMonth Ext.","Namespace":""},{"Id":50399,"Kind":12,"Name":"Brand Category List","Namespace":""},{"Id":50052,"Kind":10,"Name":"Export Document Header","Namespace":""},{"Id":50872,"Kind":12,"Name":"Purchase Order Allocation List","Namespace":""},{"Id":50054,"Kind":12,"Name":"Export Document Lines","Namespace":""},{"Id":50054,"Kind":10,"Name":"Export Document Line","Namespace":""},{"Id":50874,"Kind":12,"Name":"Off Invoice Allowance Lines","Namespace":""},{"Id":50055,"Kind":12,"Name":"Country Registration Detail","Namespace":""},{"Id":50821,"Kind":17,"Name":"Purchase Header ED Ext","Namespace":""},{"Id":50005,"Kind":15,"Name":"Update Max Pallets","Namespace":""},{"Id":50123,"Kind":10,"Name":"Sales Shipment Totals / Month","Namespace":""},{"Id":50124,"Kind":12,"Name":"Sales Shipment Totals / Month","Namespace":""},{"Id":50007,"Kind":11,"Name":"FTP Management (SaaS)","Namespace":""},{"Id":50008,"Kind":11,"Name":"Send EDI Sales Invoice","Namespace":""},{"Id":50009,"Kind":11,"Name":"Import EDI Order","Namespace":""},{"Id":50010,"Kind":11,"Name":"Send EDI Purchase Order","Namespace":""},{"Id":50068,"Kind":10,"Name":"Case Sales Budget","Namespace":""},{"Id":50011,"Kind":11,"Name":"FTP Management Purchase (SaaS)","Namespace":""},{"Id":50069,"Kind":10,"Name":"Case Sales Budget President","Namespace":""},{"Id":50011,"Kind":15,"Name":"EDI Staging Table Import","Namespace":""},{"Id":50070,"Kind":10,"Name":"Customer Ordering Frquency 2","Namespace":""},{"Id":50012,"Kind":15,"Name":"Export EDI Purchase Order-1","Namespace":""},{"Id":50012,"Kind":11,"Name":"Import EDI Order Ded (SaaS)","Namespace":""},{"Id":50890,"Kind":12,"Name":"Acc. Schedule Role Part","Namespace":""},{"Id":50071,"Kind":10,"Name":"Brand Sales By Cust Part2","Namespace":""},{"Id":50013,"Kind":15,"Name":"EDI Staging Table Import-New","Namespace":""},{"Id":50013,"Kind":11,"Name":"Process ASN Files (SaaS)","Namespace":""},{"Id":50891,"Kind":12,"Name":"Aged AR Totals","Namespace":""},{"Id":50014,"Kind":11,"Name":"Execute Codeunit","Namespace":""},{"Id":50892,"Kind":12,"Name":"Sales Returns","Namespace":""},{"Id":50015,"Kind":11,"Name":"Auto-Purchase Order Receiving","Namespace":""},{"Id":50893,"Kind":12,"Name":"Aged AP Totals","Namespace":""},{"Id":50894,"Kind":12,"Name":"Sales AVG","Namespace":""},{"Id":50952,"Kind":17,"Name":"Export Document Header Ext.","Namespace":""},{"Id":50075,"Kind":15,"Name":"Temp - Fix Salesperson Code","Namespace":""},{"Id":50016,"Kind":11,"Name":"TF Utility","Namespace":""},{"Id":50895,"Kind":12,"Name":"Sales Summary Totals","Namespace":""},{"Id":50953,"Kind":16,"Name":"Export Document Header Ext.","Namespace":""},{"Id":50017,"Kind":11,"Name":"Read File Proc EDI","Namespace":""},{"Id":50954,"Kind":17,"Name":"Export Document Line Ext.","Namespace":""},{"Id":50896,"Kind":12,"Name":"Sales Summary","Namespace":""},{"Id":50955,"Kind":16,"Name":"Export Document Lines Ext.","Namespace":""},{"Id":50897,"Kind":12,"Name":"Sales Shipment Totals","Namespace":""},{"Id":50020,"Kind":15,"Name":"Import RW Sales Prices","Namespace":""},{"Id":50371,"Kind":12,"Name":"Region List","Namespace":""},{"Id":50898,"Kind":12,"Name":"Sales Shipments","Namespace":""},{"Id":50899,"Kind":12,"Name":"Brand Shipment Part","Namespace":""},{"Id":50900,"Kind":12,"Name":"Dollar Sales by Customer Goal","Namespace":""},{"Id":50901,"Kind":12,"Name":"Customer Goal By Salesperson","Namespace":""},{"Id":50670,"Kind":13,"Name":"Order Confirm NAV205","Namespace":""},{"Id":50027,"Kind":15,"Name":"Import Sales Order Grupo Ramos","Namespace":""},{"Id":50380,"Kind":12,"Name":"TF President Role Center 2","Namespace":""}],"Modified":[{"Id":50147,"Kind":16,"Name":"Posted Purch CrMemos Ext","Namespace":""},{"Id":50031,"Kind":10,"Name":"Purchase & Sales Order","Namespace":""},{"Id":50032,"Kind":17,"Name":"Item Ledger Entry Ext","Namespace":""},{"Id":50032,"Kind":10,"Name":"Promo Line Filter","Namespace":""},{"Id":50091,"Kind":17,"Name":"User Setup Ext","Namespace":""},{"Id":50033,"Kind":10,"Name":"Arbiac Labels","Namespace":""},{"Id":50970,"Kind":13,"Name":"AMS Certificate (Word)","Namespace":""},{"Id":50560,"Kind":12,"Name":"Country Reg. Item Detail 5","Namespace":""},{"Id":50151,"Kind":12,"Name":"Country Reg. Item Detail","Namespace":""},{"Id":50034,"Kind":10,"Name":"Salesperson by Date","Namespace":""},{"Id":50444,"Kind":10,"Name":"Pickup Load Line","Namespace":""},{"Id":50152,"Kind":10,"Name":"Country Reg. Customer Detail","Namespace":""},{"Id":50152,"Kind":12,"Name":"Country Reg. Customer Detail","Namespace":""},{"Id":50035,"Kind":10,"Name":"Promo Code","Namespace":""},{"Id":50738,"Kind":16,"Name":"Item Ledger Entries Ext","Namespace":""},{"Id":50035,"Kind":13,"Name":"Cover Sheets","Namespace":""},{"Id":50152,"Kind":16,"Name":"CountryRegItemDetailExt","Namespace":""},{"Id":50036,"Kind":17,"Name":"Sales Header Ext","Namespace":""},{"Id":50036,"Kind":10,"Name":"Promo Line","Namespace":""},{"Id":50271,"Kind":17,"Name":"W01 Bank Acc. Ledg. Entry Ext","Namespace":""},{"Id":50153,"Kind":16,"Name":"CountryRegCustDetailExt","Namespace":""},{"Id":50037,"Kind":17,"Name":"Sales Line Ext","Namespace":""},{"Id":50037,"Kind":16,"Name":"RegionExt","Namespace":""},{"Id":50037,"Kind":12,"Name":"Region Card","Namespace":""},{"Id":50037,"Kind":10,"Name":"EDI Transaction Header","Namespace":""},{"Id":50740,"Kind":16,"Name":"Item Journal Ext","Namespace":""},{"Id":50038,"Kind":10,"Name":"EDI Transaction Line","Namespace":""},{"Id":50975,"Kind":12,"Name":"Country Reg. Customer Detail 2","Namespace":""},{"Id":50272,"Kind":17,"Name":"W01 Check Ledger Entry Ext","Namespace":""},{"Id":50565,"Kind":10,"Name":"CR Country Registration","Namespace":""},{"Id":50800,"Kind":17,"Name":"Item Charge Ext","Namespace":""},{"Id":50039,"Kind":10,"Name":"Sales Line History","Namespace":""},{"Id":50742,"Kind":16,"Name":"Sales Order Ext","Namespace":""},{"Id":50156,"Kind":16,"Name":"Country Reg. Item List Ext","Namespace":""},{"Id":50040,"Kind":16,"Name":"Required CustomerResourcesExt","Namespace":""},{"Id":50449,"Kind":10,"Name":"Consignee","Namespace":""},{"Id":50040,"Kind":10,"Name":"Sales Line History Lot Enabled","Namespace":""},{"Id":50333,"Kind":17,"Name":"Consignee Ext","Namespace":""},{"Id":50743,"Kind":16,"Name":"Sales Invoice Ext","Namespace":""},{"Id":50802,"Kind":17,"Name":"Value Entry Ext","Namespace":""},{"Id":50100,"Kind":17,"Name":"Purchase Header Ext","Namespace":""},{"Id":50744,"Kind":16,"Name":"Sales Credit Memo Ext","Namespace":""},{"Id":50042,"Kind":16,"Name":"SO Stats Caption Ext","Namespace":""},{"Id":50101,"Kind":16,"Name":"Purchase List Ext","Namespace":""},{"Id":50160,"Kind":16,"Name":"Promo Code Ext","Namespace":""},{"Id":50102,"Kind":16,"Name":"Purchase Order Subform Ext","Namespace":""},{"Id":50160,"Kind":12,"Name":"Promo Code","Namespace":""},{"Id":50161,"Kind":16,"Name":"Inventory Setup Ext","Namespace":""},{"Id":50336,"Kind":17,"Name":"Tracking Specification Ext","Namespace":""},{"Id":50161,"Kind":12,"Name":"Promo Items","Namespace":""},{"Id":50162,"Kind":16,"Name":"Promo Codes Ext","Namespace":""},{"Id":50045,"Kind":13,"Name":"Sales Order AMS Certificate","Namespace":""},{"Id":50045,"Kind":10,"Name":"Region","Namespace":""},{"Id":50337,"Kind":17,"Name":"Reservation Entry Ext","Namespace":""},{"Id":50104,"Kind":16,"Name":"Sales CrMemo Subform Ext","Namespace":""},{"Id":50748,"Kind":16,"Name":"Customer Card Ext","Namespace":""},{"Id":50162,"Kind":12,"Name":"Promo Codes","Namespace":""},{"Id":50338,"Kind":17,"Name":"Pickup Load Line Ext","Namespace":""},{"Id":50105,"Kind":16,"Name":"Acc. Sched. Names Ext","Namespace":""},{"Id":50222,"Kind":17,"Name":"W01 Ship-to Address Ext","Namespace":""},{"Id":50165,"Kind":16,"Name":"Promo Items SubPage Ext","Namespace":""},{"Id":50165,"Kind":12,"Name":"Promo Items SubPage","Namespace":""},{"Id":50048,"Kind":13,"Name":"Create PO From Req Wks","Namespace":""},{"Id":50166,"Kind":16,"Name":"Promo Code Lookup Ext","Namespace":""},{"Id":50810,"Kind":16,"Name":"Vendor Card Ext","Namespace":""},{"Id":50341,"Kind":17,"Name":"Item Discount Group Ext","Namespace":""},{"Id":50166,"Kind":12,"Name":"Promo Code Lookup","Namespace":""},{"Id":50049,"Kind":13,"Name":"Create PO From Req Wks by Cust","Namespace":""},{"Id":50167,"Kind":12,"Name":"Promo Code Line Filters","Namespace":""},{"Id":50050,"Kind":10,"Name":"Item Cross Reference (Custom)","Namespace":""},{"Id":50870,"Kind":16,"Name":"OrderProcRC EDI Actions","Namespace":""},{"Id":50168,"Kind":16,"Name":"Promo Items Ext","Namespace":""},{"Id":50050,"Kind":17,"Name":"Contact Ext","Namespace":""},{"Id":50343,"Kind":10,"Name":"CR Country Reg. Detail","Namespace":""},{"Id":50168,"Kind":12,"Name":"Promo Line Filters","Namespace":""},{"Id":50343,"Kind":17,"Name":"Off Invoice Allowance Line Ext","Namespace":""},{"Id":50110,"Kind":17,"Name":"Sales Shipment Header Ext","Namespace":""},{"Id":50051,"Kind":17,"Name":"Item Reference Ext","Namespace":""},{"Id":50111,"Kind":17,"Name":"Sales Shipment Line Ext","Namespace":""},{"Id":50170,"Kind":16,"Name":"Reservation Entries Ext","Namespace":""},{"Id":50346,"Kind":10,"Name":"Pickup Location","Namespace":""},{"Id":50404,"Kind":17,"Name":"Item UOM Ext","Namespace":""},{"Id":50171,"Kind":16,"Name":"Sales Lines Ext","Namespace":""},{"Id":50112,"Kind":17,"Name":"Sales Invoice Header Ext","Namespace":""},{"Id":50172,"Kind":16,"Name":"Purchase Lines Ext","Namespace":""},{"Id":50113,"Kind":12,"Name":"Sales Line History","Namespace":""},{"Id":50113,"Kind":17,"Name":"Sales Invoice Line Ext","Namespace":""},{"Id":50991,"Kind":16,"Name":"ReqWorksheet Ext_50991","Namespace":""},{"Id":50114,"Kind":16,"Name":"Sales Line History Ext","Namespace":""},{"Id":50114,"Kind":17,"Name":"Sales Cr. Memo Header Ext","Namespace":""},{"Id":50525,"Kind":17,"Name":"Export Document Lines Ext","Namespace":""},{"Id":50349,"Kind":17,"Name":"Dimension Value Ext","Namespace":""},{"Id":50115,"Kind":17,"Name":"Sales Cr. Memo Line Ext","Namespace":""},{"Id":50233,"Kind":16,"Name":"Purchase Order Ext","Namespace":""},{"Id":50760,"Kind":16,"Name":"CompInfo MSDS Ext","Namespace":""},{"Id":50117,"Kind":15,"Name":"EDI 855 Ack. v 1.01Y","Namespace":""},{"Id":53745,"Kind":11,"Name":"Send EDI PO","Namespace":""},{"Id":50000,"Kind":12,"Name":"Consignee List","Namespace":""},{"Id":50117,"Kind":16,"Name":"Item Registers Ext","Namespace":""},{"Id":50761,"Kind":16,"Name":"Payment Terms Ext","Namespace":""},{"Id":50879,"Kind":12,"Name":"Country Reg. Customer Detail 1","Namespace":""},{"Id":50059,"Kind":16,"Name":"S&R Setup Ext","Namespace":""},{"Id":50118,"Kind":15,"Name":"EDI 856 Ship Not./Man. v.1.01Y","Namespace":""},{"Id":50820,"Kind":16,"Name":"Item Card Ext (NAV Layout)","Namespace":""},{"Id":50001,"Kind":10,"Name":"Brand Category","Namespace":""},{"Id":50060,"Kind":11,"Name":"Vendor GJ Line Creator","Namespace":""},{"Id":50704,"Kind":17,"Name":"Price List Line Ext","Namespace":""},{"Id":50001,"Kind":12,"Name":"Consignee Card","Namespace":""},{"Id":50762,"Kind":16,"Name":"Countries/Regions Ext","Namespace":""},{"Id":50060,"Kind":16,"Name":"Purch&Payables Setup Ext","Namespace":""},{"Id":50002,"Kind":10,"Name":"Required Customer Resource","Namespace":""},{"Id":50002,"Kind":15,"Name":"Import EDI Sales Order ALC","Namespace":""},{"Id":50119,"Kind":16,"Name":"User Setup Ext","Namespace":""},{"Id":50003,"Kind":17,"Name":"Payment Terms Ext","Namespace":""},{"Id":50763,"Kind":16,"Name":"Shipment Methods Ext","Namespace":""},{"Id":50061,"Kind":17,"Name":"Purch & Payables Setup Ext","Namespace":""},{"Id":50003,"Kind":10,"Name":"Country Registration","Namespace":""},{"Id":50003,"Kind":15,"Name":"Purchase Price  (Price Lists)","Namespace":""},{"Id":50120,"Kind":17,"Name":"Purch Rcpt Header Ext","Namespace":""},{"Id":50121,"Kind":12,"Name":"Country Reg. Item List","Namespace":""},{"Id":50004,"Kind":15,"Name":"Purchase Export (Price Lists)","Namespace":""},{"Id":50941,"Kind":16,"Name":"Countries/Regions Ext.Check","Namespace":""},{"Id":50004,"Kind":10,"Name":"Sales Line Brand Factbox","Namespace":""},{"Id":50121,"Kind":17,"Name":"Purch Rcpt Line Ext","Namespace":""},{"Id":50765,"Kind":17,"Name":"Warehouse Request Ext","Namespace":""},{"Id":50180,"Kind":16,"Name":"PstdSalesShptLines Ext","Namespace":""},{"Id":50064,"Kind":17,"Name":"Pickup Location Ext","Namespace":""},{"Id":50005,"Kind":12,"Name":"Country Registration","Namespace":""},{"Id":50005,"Kind":10,"Name":"Sales Invoice Brand FactBox","Namespace":""},{"Id":50122,"Kind":16,"Name":"SalesOrderSubformExt","Namespace":""},{"Id":50122,"Kind":17,"Name":"PurchInvHeader Ext","Namespace":""},{"Id":50181,"Kind":16,"Name":"PstdSalesInvLines Ext","Namespace":""},{"Id":50006,"Kind":15,"Name":"Import EDI Sales Order PST","Namespace":""},{"Id":50006,"Kind":12,"Name":"CR Items Part","Namespace":""},{"Id":50006,"Kind":10,"Name":"Sales Shipment Part","Namespace":""},{"Id":50123,"Kind":17,"Name":"W01 Purch Inv Line Ext","Namespace":""},{"Id":50240,"Kind":16,"Name":"ItemUOM Ext","Namespace":""},{"Id":50767,"Kind":17,"Name":"Warehouse Activity Line Ext","Namespace":""},{"Id":50651,"Kind":17,"Name":"Purchase Header EDI Ext","Namespace":""},{"Id":50182,"Kind":16,"Name":"PstdSalesCrMemoLines Ext","Namespace":""},{"Id":50007,"Kind":15,"Name":"EDI 850 Purchase Order","Namespace":""},{"Id":50007,"Kind":13,"Name":"Create Country Registration","Namespace":""},{"Id":50007,"Kind":12,"Name":"CR Customers Part","Namespace":""},{"Id":50007,"Kind":10,"Name":"Sales Shipment Totals","Namespace":""},{"Id":50124,"Kind":17,"Name":"W01 Purch Cr Memo Hdr Ext","Namespace":""},{"Id":50008,"Kind":10,"Name":"Aged AR Part","Namespace":""},{"Id":50008,"Kind":15,"Name":"Sales Invoice Export","Namespace":""},{"Id":50711,"Kind":17,"Name":"Item Spec Fields Ext","Namespace":""},{"Id":50125,"Kind":17,"Name":"W01 Purch Cr Memo Line Ext","Namespace":""},{"Id":50009,"Kind":17,"Name":"CountryRegion Ext","Namespace":""},{"Id":50009,"Kind":10,"Name":"Aged AR Totals Enabled","Namespace":""},{"Id":50770,"Kind":16,"Name":"G/L Entries Ext","Namespace":""},{"Id":50009,"Kind":15,"Name":"Import EDI Sales Order","Namespace":""},{"Id":50010,"Kind":16,"Name":"Consignee List Ext","Namespace":""},{"Id":50010,"Kind":17,"Name":"ShipmentMethod Ext","Namespace":""},{"Id":50010,"Kind":10,"Name":"Brand Shipment Part","Namespace":""},{"Id":50010,"Kind":15,"Name":"Import EDI Sales Order Ded","Namespace":""},{"Id":50011,"Kind":16,"Name":"Brand Category List Ext","Namespace":""},{"Id":50011,"Kind":10,"Name":"Brand Shipment Totals Part","Namespace":""},{"Id":50772,"Kind":16,"Name":"Customer List Ext","Namespace":""},{"Id":50011,"Kind":13,"Name":"Certificate Of Origin","Namespace":""},{"Id":50714,"Kind":17,"Name":"Responsibility Center Ext","Namespace":""},{"Kind":106,"Name":"RequestOptionsPage","Namespace":""},{"Id":50012,"Kind":10,"Name":"Aged AP Part","Namespace":""},{"Id":50246,"Kind":17,"Name":"W01 Requisition Line Ext","Namespace":""},{"Id":50130,"Kind":16,"Name":"Posted Sales Shipment Ext","Namespace":""},{"Id":50013,"Kind":10,"Name":"Aged AP Totals","Namespace":""},{"Id":50539,"Kind":17,"Name":"Sales Line History Ext","Namespace":""},{"Id":50131,"Kind":16,"Name":"Posted Sales Shpt Subform Ext","Namespace":""},{"Id":50014,"Kind":17,"Name":"Lot Availability Ext","Namespace":""},{"Id":50014,"Kind":15,"Name":"EDI 856 Ship Notice/Manifest","Namespace":""},{"Id":50014,"Kind":12,"Name":"Apply Promo","Namespace":""},{"Id":50014,"Kind":10,"Name":"Lot Availability","Namespace":""},{"Id":50132,"Kind":16,"Name":"Posted Sales Invoice Ext","Namespace":""},{"Id":50015,"Kind":16,"Name":"Apply Promo Ext","Namespace":""},{"Id":50015,"Kind":15,"Name":"EDI 855 Acknowledgement","Namespace":""},{"Id":50015,"Kind":10,"Name":"Credit Returns Part","Namespace":""},{"Id":50074,"Kind":12,"Name":"Off Invoice Allowance Lines","Namespace":""},{"Id":50133,"Kind":16,"Name":"Posted Sales Inv Subform Ext","Namespace":""},{"Id":50192,"Kind":16,"Name":"ShipToAddress Ext","Namespace":""},{"Id":50016,"Kind":10,"Name":"Customer Statistics Part","Namespace":""},{"Id":50016,"Kind":13,"Name":"Meat Certificate App","Namespace":""},{"Id":50016,"Kind":15,"Name":"EDI 850 Purchase Order v 1.01Y","Namespace":""},{"Id":50134,"Kind":16,"Name":"Posted Sales CrMemo Ext","Namespace":""},{"Id":50193,"Kind":16,"Name":"BankAccLedgEntries Ext","Namespace":""},{"Id":50017,"Kind":10,"Name":"Customer Sales Part","Namespace":""},{"Id":50251,"Kind":16,"Name":"LotNoInfoCard Ext","Namespace":""},{"Id":50017,"Kind":17,"Name":"GLEntry Ext","Namespace":""},{"Id":50135,"Kind":16,"Name":"Posted Sales CrMemo Sub Ext","Namespace":""},{"Id":50194,"Kind":16,"Name":"CheckLedgerEntries Ext","Namespace":""},{"Id":50018,"Kind":10,"Name":"Customer Sales Summary Buffer","Namespace":""},{"Id":50018,"Kind":15,"Name":"EDI 856 Ship Notice","Namespace":""},{"Id":50252,"Kind":16,"Name":"LotNoInfoList Ext","Namespace":""},{"Id":50136,"Kind":16,"Name":"Posted Purch Rcpt Ext","Namespace":""},{"Id":50018,"Kind":17,"Name":"Customer Ext","Namespace":""},{"Id":50311,"Kind":17,"Name":"W01 Sales & Recv. Setup Ext","Namespace":""},{"Id":50019,"Kind":11,"Name":"Upload EDI File SaaS","Namespace":""},{"Id":50019,"Kind":10,"Name":"Item Cost Part","Namespace":""},{"Id":50019,"Kind":15,"Name":"Import EDI Sales Order NW","Namespace":""},{"Id":50253,"Kind":16,"Name":"ItemTrackingLines Ext","Namespace":""},{"Id":50137,"Kind":16,"Name":"Posted Purch Rcpt Sub Ext","Namespace":""},{"Id":50312,"Kind":17,"Name":"Purchases & Payables Setup Ext","Namespace":""},{"Id":50079,"Kind":17,"Name":"Company Information Ext","Namespace":""},{"Id":50020,"Kind":10,"Name":"Brand by SO","Namespace":""},{"Id":50020,"Kind":11,"Name":"EDI Management","Namespace":""},{"Id":50138,"Kind":16,"Name":"Posted Purch Inv Ext","Namespace":""},{"Id":50489,"Kind":11,"Name":"Item Sales Price Mgmt.","Namespace":""},{"Id":50313,"Kind":17,"Name":"Inventory Setup Ext","Namespace":""},{"Id":50021,"Kind":15,"Name":"Import EDI Sales Order OFU","Namespace":""},{"Id":50021,"Kind":10,"Name":"Case Sales by Customer Part","Namespace":""},{"Id":50139,"Kind":17,"Name":"Purchase Line Ext","Namespace":""},{"Id":50021,"Kind":17,"Name":"Cust. Ledger Entry Ext","Namespace":""},{"Id":50139,"Kind":16,"Name":"Posted Purch Inv Subf Ext","Namespace":""},{"Id":50080,"Kind":12,"Name":"Promo Code List","Namespace":""},{"Id":50022,"Kind":15,"Name":"Import Sales Order File","Namespace":""},{"Id":50022,"Kind":10,"Name":"Brand Case Sales by Cust Part","Namespace":""},{"Id":50373,"Kind":17,"Name":"Order Off Invoice Allowance","Namespace":""},{"Id":50081,"Kind":17,"Name":"Gen. Journal Line Ext","Namespace":""},{"Id":50199,"Kind":16,"Name":"Item Reclass. Journal Ext","Namespace":""},{"Id":50023,"Kind":15,"Name":"Sales Invoice Export CUL_","Namespace":""},{"Id":50374,"Kind":10,"Name":"Order Off Invoice Allowance","Namespace":""},{"Id":50023,"Kind":10,"Name":"Regions","Namespace":""},{"Id":50023,"Kind":17,"Name":"Vendor Ext","Namespace":""},{"Id":50141,"Kind":16,"Name":"Posted Purch CrMemo Subf Ext","Namespace":""},{"Id":50024,"Kind":10,"Name":"Export Document Header Enabled","Namespace":""},{"Id":50024,"Kind":15,"Name":"Import PO810","Namespace":""},{"Id":50961,"Kind":16,"Name":"Sales Order Ext.CoverSheets","Namespace":""},{"Id":50142,"Kind":16,"Name":"Posted Sales Shipments Ext","Namespace":""},{"Id":50376,"Kind":12,"Name":"Order Off-Invoice Allowances","Namespace":""},{"Id":50025,"Kind":10,"Name":"Export Document Lines","Namespace":""},{"Id":50025,"Kind":15,"Name":"Micro Steps Import","Namespace":""},{"Id":50083,"Kind":17,"Name":"Item Journal Line Ext","Namespace":""},{"Id":50025,"Kind":17,"Name":"Vendor Ledger Entry Ext","Namespace":""},{"Id":50143,"Kind":16,"Name":"Posted Sales Invoices Ext","Namespace":""},{"Id":50026,"Kind":10,"Name":"Brand Item Part","Namespace":""},{"Id":50786,"Kind":16,"Name":"Vendor Card Ext 1","Namespace":""},{"Id":50026,"Kind":15,"Name":"Import PO810 W/ Allow. Per CS","Namespace":""},{"Id":50261,"Kind":16,"Name":"SalesOrderList Ext","Namespace":""},{"Id":50027,"Kind":10,"Name":"Case Sales by Cust Part Totals","Namespace":""},{"Id":50787,"Kind":16,"Name":"Vendor List Ext","Namespace":""},{"Id":50027,"Kind":17,"Name":"Item Ext","Namespace":""},{"Id":50144,"Kind":16,"Name":"Posted Sales Cr. Memos Ext","Namespace":""},{"Id":50262,"Kind":16,"Name":"PurchaseOrderList Ext","Namespace":""},{"Id":50028,"Kind":10,"Name":"Item Sales MOQ","Namespace":""},{"Id":50379,"Kind":17,"Name":"Detailed Cust. Ledg. Entry Ext","Namespace":""},{"Id":50145,"Kind":16,"Name":"Posted Purch Receipts Ext","Namespace":""},{"Id":50789,"Kind":16,"Name":"Vendor Ledg. Entries Ext","Namespace":""},{"Id":50029,"Kind":10,"Name":"Country Registration Detail","Namespace":""},{"Id":50380,"Kind":17,"Name":"Detailed Vendor Ledg. Entry","Namespace":""},{"Id":50146,"Kind":16,"Name":"Posted Purch Invoices Ext","Namespace":""},{"Id":50030,"Kind":10,"Name":"EDI 2-Stageing-Purchase Order","Namespace":""},{"Id":50732,"Kind":16,"Name":"Item List Custom Ext","Namespace":""},{"Id":50732,"Kind":17,"Name":"Item Budget Name Ext","Namespace":""}],"Removed":[]}[m
+\ No newline at end of file[m
+[1mdiff --git a/50030.al b/50030.al[m
+[1mindex 0cea783..27e9dd3 100644[m
+[1m--- a/50030.al[m
+[1m+++ b/50030.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50030 "EDI 2-Stageing-Purchase Order"[m
+[32m+[m[32mtable 50030 "EDI 2-Stageing-Purchase Order" //50030[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/AccountScheduleNamesPageExtension.al b/AccountScheduleNamesPageExtension.al[m
+[1mindex aba606b..f2711ab 100644[m
+[1m--- a/AccountScheduleNamesPageExtension.al[m
+[1m+++ b/AccountScheduleNamesPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50105 "Acc. Sched. Names Ext" extends "Account Schedule Names"[m
+[32m+[m[32mpageextension 50105 "Acc. Sched. Names Ext" extends "Account Schedule Names" //103[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/Apply PromoPGExtension.al b/Apply PromoPGExtension.al[m
+[1mindex 0e24f1d..2cb9c0b 100644[m
+[1m--- a/Apply PromoPGExtension.al[m	
+[1m+++ b/Apply PromoPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50015 "Apply Promo Ext" extends "Apply Promo"[m
+[32m+[m[32mpageextension 50015 "Apply Promo Ext" extends "Apply Promo" //50014[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/ApplyPromoPage.al b/ApplyPromoPage.al[m
+[1mindex b75738a..936ae5f 100644[m
+[1m--- a/ApplyPromoPage.al[m
+[1m+++ b/ApplyPromoPage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50014 "Apply Promo"[m
+[32m+[m[32mpage 50014 "Apply Promo" //50014[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Sales Line";[m
+[1mdiff --git a/BankAccountLedgerEntriesPGExtension.al b/BankAccountLedgerEntriesPGExtension.al[m
+[1mindex f7bbca0..0a76c1d 100644[m
+[1m--- a/BankAccountLedgerEntriesPGExtension.al[m
+[1m+++ b/BankAccountLedgerEntriesPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50193 "BankAccLedgEntries Ext" extends "Bank Account Ledger Entries"[m
+[32m+[m[32mpageextension 50193 "BankAccLedgEntries Ext" extends "Bank Account Ledger Entries" //372[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Brand Category ListPGExtension.al b/Brand Category ListPGExtension.al[m
+[1mindex fbbadd1..28a1f88 100644[m
+[1m--- a/Brand Category ListPGExtension.al[m	
+[1m+++ b/Brand Category ListPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50011 "Brand Category List Ext" extends 50001[m
+[32m+[m[32mpageextension 50011 "Brand Category List Ext" extends 50001 //50001[m
+ {[m
+     // If your base object is named (not ID), use: extends "Brand Category List"[m
+ [m
+[1mdiff --git a/CRCountryregtable.al b/CRCountryregtable.al[m
+[1mindex 7d2c75e..ad798a1 100644[m
+[1m--- a/CRCountryregtable.al[m
+[1m+++ b/CRCountryregtable.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50565 "CR Country Registration"[m
+[32m+[m[32mtable 50565 "CR Country Registration" //50005[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/CRcountryregtable1.al b/CRcountryregtable1.al[m
+[1mindex e6232fb..66056e9 100644[m
+[1m--- a/CRcountryregtable1.al[m
+[1m+++ b/CRcountryregtable1.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50343 "CR Country Reg. Detail"[m
+[32m+[m[32mtable 50343 "CR Country Reg. Detail" //50005[m
+ {[m
+     DataClassification = CustomerContent;[m
+ [m
+[1mdiff --git a/CertificateofOriginReport.al b/CertificateofOriginReport.al[m
+[1mindex 1ce586e..891fe5b 100644[m
+[1m--- a/CertificateofOriginReport.al[m
+[1m+++ b/CertificateofOriginReport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50011 "Certificate Of Origin"[m
+[32m+[m[32mreport 50011 "Certificate Of Origin" //50010[m
+ {[m
+     Caption = 'Certificate Of Origin';[m
+     ApplicationArea = All;[m
+[1mdiff --git a/CheckLedgerEntriesPGExtension.al b/CheckLedgerEntriesPGExtension.al[m
+[1mindex add845e..83b829e 100644[m
+[1m--- a/CheckLedgerEntriesPGExtension.al[m
+[1m+++ b/CheckLedgerEntriesPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50194 "CheckLedgerEntries Ext" extends "Check Ledger Entries"[m
+[32m+[m[32mpageextension 50194 "CheckLedgerEntries Ext" extends "Check Ledger Entries" //374[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/CompanyInfoPageExtension.al b/CompanyInfoPageExtension.al[m
+[1mindex 1df89db..bcdff7d 100644[m
+[1m--- a/CompanyInfoPageExtension.al[m
+[1m+++ b/CompanyInfoPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50760 "CompInfo MSDS Ext" extends "Company Information"[m
+[32m+[m[32mpageextension 50760 "CompInfo MSDS Ext" extends "Company Information" //1[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/ConsigneeList.al b/ConsigneeList.al[m
+[1mindex 7bd3b78..709650b 100644[m
+[1m--- a/ConsigneeList.al[m
+[1m+++ b/ConsigneeList.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50000 "Consignee List"[m
+[32m+[m[32mpage 50000 "Consignee List" //50000[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Consignee";[m
+[1mdiff --git a/ConsigneePGExtension.al b/ConsigneePGExtension.al[m
+[1mindex 7d8dfef..e9c1aab 100644[m
+[1m--- a/ConsigneePGExtension.al[m
+[1m+++ b/ConsigneePGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50010 "Consignee List Ext" extends "Consignee List"[m
+[32m+[m[32mpageextension 50010 "Consignee List Ext" extends "Consignee List" //50000[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/ConsigneePage.al b/ConsigneePage.al[m
+[1mindex 91bf19a..cc57b2b 100644[m
+[1m--- a/ConsigneePage.al[m
+[1m+++ b/ConsigneePage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50001 "Consignee Card"[m
+[32m+[m[32mpage 50001 "Consignee Card" //50000[m
+ {[m
+     PageType = Card;[m
+     SourceTable = "Consignee";[m
+[1mdiff --git a/ConsigneeTableExtension.al b/ConsigneeTableExtension.al[m
+[1mindex f51f881..6b6fd7b 100644[m
+[1m--- a/ConsigneeTableExtension.al[m
+[1m+++ b/ConsigneeTableExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50333 "Consignee Ext" extends Consignee[m
+[32m+[m[32mtableextension 50333 "Consignee Ext" extends Consignee //50000[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Consigneetable.al b/Consigneetable.al[m
+[1mindex c317470..86299fe 100644[m
+[1m--- a/Consigneetable.al[m
+[1m+++ b/Consigneetable.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50449 "Consignee"[m
+[32m+[m[32mtable 50449 "Consignee" //50000[m
+ {[m
+     Caption = 'Consignee';[m
+     DataClassification = CustomerContent;[m
+[1mdiff --git a/Countries/CustomerCardPageExtension.al b/Countries/CustomerCardPageExtension.al[m
+[1mindex f6efa71..11d2746 100644[m
+[1m--- a/Countries/CustomerCardPageExtension.al[m
+[1m+++ b/Countries/CustomerCardPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50748 "Customer Card Ext" extends "Customer Card"[m
+[32m+[m[32mpageextension 50748 "Customer Card Ext" extends "Customer Card"  //21[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/CustomerListExtension.al b/Countries/CustomerListExtension.al[m
+[1mindex c4de69a..2878490 100644[m
+[1m--- a/Countries/CustomerListExtension.al[m
+[1m+++ b/Countries/CustomerListExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50772 "Customer List Ext" extends "Customer List"[m
+[32m+[m[32mpageextension 50772 "Customer List Ext" extends "Customer List"  //22[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/GleExtension.al b/Countries/GleExtension.al[m
+[1mindex 1567778..a5f4fce 100644[m
+[1m--- a/Countries/GleExtension.al[m
+[1m+++ b/Countries/GleExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50770 "G/L Entries Ext" extends "General Ledger Entries"[m
+[32m+[m[32mpageextension 50770 "G/L Entries Ext" extends "General Ledger Entries" //20[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/RegionsPageExtension.al b/Countries/RegionsPageExtension.al[m
+[1mindex e3648d5..db11ed3 100644[m
+[1m--- a/Countries/RegionsPageExtension.al[m
+[1m+++ b/Countries/RegionsPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50762 "Countries/Regions Ext" extends "Countries/Regions"[m
+[32m+[m[32mpageextension 50762 "Countries/Regions Ext" extends "Countries/Regions" //10[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/ShipmentMethodExtension.al b/Countries/ShipmentMethodExtension.al[m
+[1mindex 891e083..eac789a 100644[m
+[1m--- a/Countries/ShipmentMethodExtension.al[m
+[1m+++ b/Countries/ShipmentMethodExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50763 "Shipment Methods Ext" extends "Shipment Methods"[m
+[32m+[m[32mpageextension 50763 "Shipment Methods Ext" extends "Shipment Methods" //11[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/VendorCardPageExtension.al b/Countries/VendorCardPageExtension.al[m
+[1mindex e92223f..3966c57 100644[m
+[1m--- a/Countries/VendorCardPageExtension.al[m
+[1m+++ b/Countries/VendorCardPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50786 "Vendor Card Ext 1" extends "Vendor Card"[m
+[32m+[m[32mpageextension 50786 "Vendor Card Ext 1" extends "Vendor Card" //26[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/VendorLedgEntryPageExtension.al b/Countries/VendorLedgEntryPageExtension.al[m
+[1mindex 4523e70..38bf16c 100644[m
+[1m--- a/Countries/VendorLedgEntryPageExtension.al[m
+[1m+++ b/Countries/VendorLedgEntryPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50789 "Vendor Ledg. Entries Ext" extends "Vendor Ledger Entries"[m
+[32m+[m[32mpageextension 50789 "Vendor Ledg. Entries Ext" extends "Vendor Ledger Entries" //29[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/VendorListPageExtension.al b/Countries/VendorListPageExtension.al[m
+[1mindex 77da165..72d62ad 100644[m
+[1m--- a/Countries/VendorListPageExtension.al[m
+[1m+++ b/Countries/VendorListPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50787 "Vendor List Ext" extends "Vendor List"[m
+[32m+[m[32mpageextension 50787 "Vendor List Ext" extends "Vendor List" //27[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/codeunit37002006_ItemSalesPriceMgmt.al b/Countries/codeunit37002006_ItemSalesPriceMgmt.al[m
+[1mindex 740d1a5..a93b9b8 100644[m
+[1m--- a/Countries/codeunit37002006_ItemSalesPriceMgmt.al[m
+[1m+++ b/Countries/codeunit37002006_ItemSalesPriceMgmt.al[m
+[36m@@ -1,4 +1,9 @@[m
+[31m-codeunit 50489 "Item Sales Price Mgmt."[m
+[32m+[m[32mcodeunit 50489[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m[32m "Item Sales Price Mgmt." //37002006[m
+ {[m
+     procedure SetCustItemPriceGroup(var CustomerPriceGroup: Code[10]; CustomerNo: Code[20]; ItemCategoryCode: Code[10]; ProductGroupCode: Code[10])[m
+     var[m
+[1mdiff --git a/Countries/itemcard.al b/Countries/itemcard.al[m
+[1mindex c5da7ff..eb6429c 100644[m
+[1m--- a/Countries/itemcard.al[m
+[1m+++ b/Countries/itemcard.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50820 "Item Card Ext (NAV Layout)" extends "Item Card"[m
+[32m+[m[32mpageextension 50820 "Item Card Ext (NAV Layout)" extends "Item Card" //30[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Countries/vendorcard.al b/Countries/vendorcard.al[m
+[1mindex d794f2e..119a8b9 100644[m
+[1m--- a/Countries/vendorcard.al[m
+[1m+++ b/Countries/vendorcard.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50810 "Vendor Card Ext" extends "Vendor Card"[m
+[32m+[m[32mpageextension 50810 "Vendor Card Ext" extends "Vendor Card" //26[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/CountriesRegionsPageExtension.al b/CountriesRegionsPageExtension.al[m
+[1mindex 53d5b94..850fd06 100644[m
+[1m--- a/CountriesRegionsPageExtension.al[m
+[1m+++ b/CountriesRegionsPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50941 "Countries/Regions Ext.Check" extends "Countries/Regions"[m
+[32m+[m[32mpageextension 50941 "Countries/Regions Ext.Check" extends "Countries/Regions" //10[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Country Reg. Customer DetailPGExtension.al b/Country Reg. Customer DetailPGExtension.al[m
+[1mindex 6981b9c..86e0fc0 100644[m
+[1m--- a/Country Reg. Customer DetailPGExtension.al[m	
+[1m+++ b/Country Reg. Customer DetailPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50153 "CountryRegCustDetailExt" extends 50152[m
+[32m+[m[32mpageextension 50153 "CountryRegCustDetailExt" extends 50152 //50152[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/Country Reg. Item DetailPGExtension.al b/Country Reg. Item DetailPGExtension.al[m
+[1mindex 93b9a75..3970e7f 100644[m
+[1m--- a/Country Reg. Item DetailPGExtension.al[m	
+[1m+++ b/Country Reg. Item DetailPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50152 "CountryRegItemDetailExt" extends 50151[m
+[32m+[m[32mpageextension 50152 "CountryRegItemDetailExt" extends 50151 //50151[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Country Reg. Item ListPGExtension.al b/Country Reg. Item ListPGExtension.al[m
+[1mindex a59e956..736b073 100644[m
+[1m--- a/Country Reg. Item ListPGExtension.al[m	
+[1m+++ b/Country Reg. Item ListPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50156 "Country Reg. Item List Ext" extends "Country Reg. Item List"[m
+[32m+[m[32mpageextension 50156 "Country Reg. Item List Ext" extends "Country Reg. Item List" //50151[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/CountryCsRegList.al b/CountryCsRegList.al[m
+[1mindex 29e0861..d95dc88 100644[m
+[1m--- a/CountryCsRegList.al[m
+[1m+++ b/CountryCsRegList.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50975 "Country Reg. Customer Detail 2"[m
+[32m+[m[32mpage 50975 "Country Reg. Customer Detail 2" //50152[m
+ {[m
+     Caption = 'Country Reg. Customer Detail';[m
+     PageType = ListPart;[m
+[1mdiff --git a/CountryRegCustDetailPage.al b/CountryRegCustDetailPage.al[m
+[1mindex 3296935..1f3a498 100644[m
+[1m--- a/CountryRegCustDetailPage.al[m
+[1m+++ b/CountryRegCustDetailPage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50152 "Country Reg. Customer Detail"[m
+[32m+[m[32mpage 50152 "Country Reg. Customer Detail" //50152[m
+ {[m
+     PageType = ListPart;[m
+     SourceTable = "Country Reg. Customer Detail";[m
+[1mdiff --git a/CountryRegCustDetailtable.al b/CountryRegCustDetailtable.al[m
+[1mindex 438b91d..bf31f42 100644[m
+[1m--- a/CountryRegCustDetailtable.al[m
+[1m+++ b/CountryRegCustDetailtable.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50152 "Country Reg. Customer Detail"[m
+[32m+[m[32mtable 50152 "Country Reg. Customer Detail" //50152[m
+ {[m
+     Caption = 'Country Reg. Customer Detail';[m
+     DataClassification = ToBeClassified;[m
+[1mdiff --git a/CountryRegItemDEtailPage.al b/CountryRegItemDEtailPage.al[m
+[1mindex ca39b80..c137402 100644[m
+[1m--- a/CountryRegItemDEtailPage.al[m
+[1m+++ b/CountryRegItemDEtailPage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50151 "Country Reg. Item Detail"[m
+[32m+[m[32mpage 50151 "Country Reg. Item Detail" //50151[m
+ {[m
+     PageType = ListPart;[m
+     ApplicationArea = All;[m
+[1mdiff --git a/CountryRegItemListpage.al b/CountryRegItemListpage.al[m
+[1mindex ef08a3e..1a2a77b 100644[m
+[1m--- a/CountryRegItemListpage.al[m
+[1m+++ b/CountryRegItemListpage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50121 "Country Reg. Item List"[m
+[32m+[m[32mpage 50121 "Country Reg. Item List" //50151[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Country Registration"; // point to your table[m
+[1mdiff --git a/CountryRegItemlist.al b/CountryRegItemlist.al[m
+[1mindex c0d761c..4766517 100644[m
+[1m--- a/CountryRegItemlist.al[m
+[1m+++ b/CountryRegItemlist.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50560 "Country Reg. Item Detail 5"[m
+[32m+[m[32mpage 50560 "Country Reg. Item Detail 5" //50151[m
+ {[m
+     Caption = 'Country Reg. Item Detail';[m
+     PageType = ListPart;[m
+[1mdiff --git a/CountryRegpage.al b/CountryRegpage.al[m
+[1mindex 04393c1..3f03a64 100644[m
+[1m--- a/CountryRegpage.al[m
+[1m+++ b/CountryRegpage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50005 "Country Registration"[m
+[32m+[m[32mpage 50005 "Country Registration" //50005[m
+ {[m
+     PageType = List;[m
+     SourceTable = "CR Country Registration";[m
+[1mdiff --git a/CountryregCusDet.al b/CountryregCusDet.al[m
+[1mindex 8523b4b..0ab0be7 100644[m
+[1m--- a/CountryregCusDet.al[m
+[1m+++ b/CountryregCusDet.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50879 "Country Reg. Customer Detail 1"[m
+[32m+[m[32mpage 50879 "Country Reg. Customer Detail 1" //50152[m
+ {[m
+     Caption = 'Country Reg. Customer Detail';[m
+     PageType = ListPart;[m
+[1mdiff --git a/CovSheetReport.al b/CovSheetReport.al[m
+[1mindex 99379c5..28f7670 100644[m
+[1m--- a/CovSheetReport.al[m
+[1m+++ b/CovSheetReport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50035 "Cover Sheets"[m
+[32m+[m[32mreport 50035 "Cover Sheets" //50035[m
+ {[m
+     Caption = 'Cover Sheets';[m
+     ApplicationArea = All;[m
+[1mdiff --git a/CovShtButtonExtension.al b/CovShtButtonExtension.al[m
+[1mindex 06614d6..a9506a5 100644[m
+[1m--- a/CovShtButtonExtension.al[m
+[1m+++ b/CovShtButtonExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50961 "Sales Order Ext.CoverSheets" extends "Sales Order"[m
+[32m+[m[32mpageextension 50961 "Sales Order Ext.CoverSheets" extends "Sales Order" //42[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/CrCust.al b/CrCust.al[m
+[1mindex c3b04b5..bff90ee 100644[m
+[1m--- a/CrCust.al[m
+[1m+++ b/CrCust.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50007 "CR Customers Part"[m
+[32m+[m[32mpage 50007 "CR Customers Part" //21[m
+ {[m
+     Caption = 'Customers';[m
+     PageType = ListPart;[m
+[1mdiff --git a/CrItem.al b/CrItem.al[m
+[1mindex 327c6e6..b9ab240 100644[m
+[1m--- a/CrItem.al[m
+[1m+++ b/CrItem.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50006 "CR Items Part"[m
+[32m+[m[32mpage 50006 "CR Items Part" //30[m
+ {[m
+     Caption = 'Items';[m
+     PageType = ListPart;[m
+[1mdiff --git a/Create PO From Req Wks by CustReport.al b/Create PO From Req Wks by CustReport.al[m
+[1mindex 017e11d..83225d6 100644[m
+[1m--- a/Create PO From Req Wks by CustReport.al[m	
+[1m+++ b/Create PO From Req Wks by CustReport.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50049 "Create PO From Req Wks by Cust"[m
+[32m+[m[32mreport 50049 "Create PO From Req Wks by Cust" //50049[m
+ {[m
+     Caption = 'Create PO From Req Wks by Cust';[m
+     UsageCategory = Tasks;[m
+[1mdiff --git a/CreatePOfromReqWrkshtReport.al b/CreatePOfromReqWrkshtReport.al[m
+[1mindex e26901e..909aa4c 100644[m
+[1m--- a/CreatePOfromReqWrkshtReport.al[m
+[1m+++ b/CreatePOfromReqWrkshtReport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50048 "Create PO From Req Wks"[m
+[32m+[m[32mreport 50048 "Create PO From Req Wks" //50048[m
+ {[m
+     Caption = 'Create PO From Req Wks';[m
+     UsageCategory = Tasks;[m
+[1mdiff --git a/EDIManagement.al b/EDIManagement.al[m
+[1mindex 58c24d0..56a364c 100644[m
+[1m--- a/EDIManagement.al[m
+[1m+++ b/EDIManagement.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-codeunit 50020 "EDI Management"[m
+[32m+[m[32mcodeunit 50020 "EDI Management" //50020[m
+ {[m
+     procedure ImportEDI855Acknowledgement(DocumentNo: Code[20])[m
+     var[m
+[1mdiff --git a/Extension112.al b/Extension112.al[m
+[1mindex 325a769..12ff0ba 100644[m
+[1m--- a/Extension112.al[m
+[1m+++ b/Extension112.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50112 "Sales Invoice Header Ext" extends "Sales Invoice Header"[m
+[32m+[m[32mtableextension 50112 "Sales Invoice Header Ext" extends "Sales Invoice Header" //112[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension114.al b/Extension114.al[m
+[1mindex 4848190..4c2252e 100644[m
+[1m--- a/Extension114.al[m
+[1m+++ b/Extension114.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50114 "Sales Cr. Memo Header Ext" extends "Sales Cr.Memo Header"[m
+[32m+[m[32mtableextension 50114 "Sales Cr. Memo Header Ext" extends "Sales Cr.Memo Header" //114[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension115.al b/Extension115.al[m
+[1mindex d59771b..4a54a22 100644[m
+[1m--- a/Extension115.al[m
+[1m+++ b/Extension115.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50115 "Sales Cr. Memo Line Ext" extends "Sales Cr.Memo Line"[m
+[32m+[m[32mtableextension 50115 "Sales Cr. Memo Line Ext" extends "Sales Cr.Memo Line" //115[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension120.al b/Extension120.al[m
+[1mindex 7e7358a..c2ea392 100644[m
+[1m--- a/Extension120.al[m
+[1m+++ b/Extension120.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50120 "Purch Rcpt Header Ext" extends "Purch. Rcpt. Header"[m
+[32m+[m[32mtableextension 50120 "Purch Rcpt Header Ext" extends "Purch. Rcpt. Header" //120[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension121.al b/Extension121.al[m
+[1mindex 6715b26..cfef31c 100644[m
+[1m--- a/Extension121.al[m
+[1m+++ b/Extension121.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50121 "Purch Rcpt Line Ext" extends "Purch. Rcpt. Line"[m
+[32m+[m[32mtableextension 50121 "Purch Rcpt Line Ext" extends "Purch. Rcpt. Line" //121[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension122.al b/Extension122.al[m
+[1mindex c8cff98..7a0522d 100644[m
+[1m--- a/Extension122.al[m
+[1m+++ b/Extension122.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50122 "PurchInvHeader Ext" extends "Purch. Inv. Header"[m
+[32m+[m[32mtableextension 50122 "PurchInvHeader Ext" extends "Purch. Inv. Header" //122[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension123.al b/Extension123.al[m
+[1mindex 7d84ff7..ca630ed 100644[m
+[1m--- a/Extension123.al[m
+[1m+++ b/Extension123.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50123 "W01 Purch Inv Line Ext" extends "Purch. Inv. Line"[m
+[32m+[m[32mtableextension 50123 "W01 Purch Inv Line Ext" extends "Purch. Inv. Line" //123[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension124.al b/Extension124.al[m
+[1mindex a0e36c8..fdb81db 100644[m
+[1m--- a/Extension124.al[m
+[1m+++ b/Extension124.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50124 "W01 Purch Cr Memo Hdr Ext" extends "Purch. Cr. Memo Hdr."[m
+[32m+[m[32mtableextension 50124 "W01 Purch Cr Memo Hdr Ext" extends "Purch. Cr. Memo Hdr." //124[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension125.al b/Extension125.al[m
+[1mindex dce8bcd..7d81baa 100644[m
+[1m--- a/Extension125.al[m
+[1m+++ b/Extension125.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50125 "W01 Purch Cr Memo Line Ext" extends "Purch. Cr. Memo Line"[m
+[32m+[m[32mtableextension 50125 "W01 Purch Cr Memo Line Ext" extends "Purch. Cr. Memo Line" //125[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension17.al b/Extension17.al[m
+[1mindex 6e014c4..63e8224 100644[m
+[1m--- a/Extension17.al[m
+[1m+++ b/Extension17.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50017 "GLEntry Ext" extends "G/L Entry"[m
+[32m+[m[32mtableextension 50017 "GLEntry Ext" extends "G/L Entry" //17[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension21.al b/Extension21.al[m
+[1mindex 54ce1a4..16264c6 100644[m
+[1m--- a/Extension21.al[m
+[1m+++ b/Extension21.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50021 "Cust. Ledger Entry Ext" extends "Cust. Ledger Entry"[m
+[32m+[m[32mtableextension 50021 "Cust. Ledger Entry Ext" extends "Cust. Ledger Entry" //21[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension222.al b/Extension222.al[m
+[1mindex df62a23..48d3274 100644[m
+[1m--- a/Extension222.al[m
+[1m+++ b/Extension222.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50222 "W01 Ship-to Address Ext" extends "Ship-to Address"[m
+[32m+[m[32mtableextension 50222 "W01 Ship-to Address Ext" extends "Ship-to Address" //222[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension23.al b/Extension23.al[m
+[1mindex 86837d3..f5dbb5e 100644[m
+[1m--- a/Extension23.al[m
+[1m+++ b/Extension23.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50023 "Vendor Ext" extends Vendor[m
+[32m+[m[32mtableextension 50023 "Vendor Ext" extends Vendor //23[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension246.al b/Extension246.al[m
+[1mindex e7bdc12..c5b43e7 100644[m
+[1m--- a/Extension246.al[m
+[1m+++ b/Extension246.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50246 "W01 Requisition Line Ext" extends "Requisition Line"[m
+[32m+[m[32mtableextension 50246 "W01 Requisition Line Ext" extends "Requisition Line" //Requisition Line[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension27.al b/Extension27.al[m
+[1mindex 3d61a43..1f2f33f 100644[m
+[1m--- a/Extension27.al[m
+[1m+++ b/Extension27.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50027 "Item Ext" extends Item[m
+[32m+[m[32mtableextension 50027 "Item Ext" extends Item //27[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension271.al b/Extension271.al[m
+[1mindex 705652f..7f2534c 100644[m
+[1m--- a/Extension271.al[m
+[1m+++ b/Extension271.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50271 "W01 Bank Acc. Ledg. Entry Ext" extends "Bank Account Ledger Entry"[m
+[32m+[m[32mtableextension 50271 "W01 Bank Acc. Ledg. Entry Ext" extends "Bank Account Ledger Entry" //Bank Account Ledger Entry[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension272.al b/Extension272.al[m
+[1mindex 77f0d8c..6ec39c9 100644[m
+[1m--- a/Extension272.al[m
+[1m+++ b/Extension272.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50272 "W01 Check Ledger Entry Ext" extends "Check Ledger Entry"[m
+[32m+[m[32mtableextension 50272 "W01 Check Ledger Entry Ext" extends "Check Ledger Entry" //272[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension311.al b/Extension311.al[m
+[1mindex 20c979e..962e12a 100644[m
+[1m--- a/Extension311.al[m
+[1m+++ b/Extension311.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50311 "W01 Sales & Recv. Setup Ext" extends "Sales & Receivables Setup"[m
+[32m+[m[32mtableextension 50311 "W01 Sales & Recv. Setup Ext" extends "Sales & Receivables Setup" //311[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension312.al b/Extension312.al[m
+[1mindex 9966e33..b4e2b57 100644[m
+[1m--- a/Extension312.al[m
+[1m+++ b/Extension312.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50312 "Purchases & Payables Setup Ext" extends "Purchases & Payables Setup"[m
+[32m+[m[32mtableextension 50312 "Purchases & Payables Setup Ext" extends "Purchases & Payables Setup" //312[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension313.al b/Extension313.al[m
+[1mindex 191162b..af84d61 100644[m
+[1m--- a/Extension313.al[m
+[1m+++ b/Extension313.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50313 "Inventory Setup Ext" extends "Inventory Setup"[m
+[32m+[m[32mtableextension 50313 "Inventory Setup Ext" extends "Inventory Setup" //313[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension32.al b/Extension32.al[m
+[1mindex ead8ba3..78d4574 100644[m
+[1m--- a/Extension32.al[m
+[1m+++ b/Extension32.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50032 "Item Ledger Entry Ext" extends "Item Ledger Entry"[m
+[32m+[m[32mtableextension 50032 "Item Ledger Entry Ext" extends "Item Ledger Entry" //32[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension336.al b/Extension336.al[m
+[1mindex 4c192e4..095c189 100644[m
+[1m--- a/Extension336.al[m
+[1m+++ b/Extension336.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50336 "Tracking Specification Ext" extends "Tracking Specification"[m
+[32m+[m[32mtableextension 50336 "Tracking Specification Ext" extends "Tracking Specification" //336[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension337.al b/Extension337.al[m
+[1mindex 95ae8c1..7ccd4e4 100644[m
+[1m--- a/Extension337.al[m
+[1m+++ b/Extension337.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50337 "Reservation Entry Ext" extends "Reservation Entry"[m
+[32m+[m[32mtableextension 50337 "Reservation Entry Ext" extends "Reservation Entry" //337[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension341.al b/Extension341.al[m
+[1mindex 9c3dc41..a8734a6 100644[m
+[1m--- a/Extension341.al[m
+[1m+++ b/Extension341.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50341 "Item Discount Group Ext" extends "Item Discount Group"[m
+[32m+[m[32mtableextension 50341 "Item Discount Group Ext" extends "Item Discount Group" //341[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension349.al b/Extension349.al[m
+[1mindex 7f4accd..62a6fe4 100644[m
+[1m--- a/Extension349.al[m
+[1m+++ b/Extension349.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50349 "Dimension Value Ext" extends "Dimension Value"[m
+[32m+[m[32mtableextension 50349 "Dimension Value Ext" extends "Dimension Value" //349[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension36.al b/Extension36.al[m
+[1mindex 42b1afc..0ef2744 100644[m
+[1m--- a/Extension36.al[m
+[1m+++ b/Extension36.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50036 "Sales Header Ext" extends "Sales Header"[m
+[32m+[m[32mtableextension 50036 "Sales Header Ext" extends "Sales Header" //36[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension379.al b/Extension379.al[m
+[1mindex b14d2e7..bf4caab 100644[m
+[1m--- a/Extension379.al[m
+[1m+++ b/Extension379.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50379 "Detailed Cust. Ledg. Entry Ext" extends "Detailed Cust. Ledg. Entry"[m
+[32m+[m[32mtableextension 50379 "Detailed Cust. Ledg. Entry Ext" extends "Detailed Cust. Ledg. Entry" //379[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension38.al b/Extension38.al[m
+[1mindex 40c1422..cea8ac3 100644[m
+[1m--- a/Extension38.al[m
+[1m+++ b/Extension38.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50100 "Purchase Header Ext" extends "Purchase Header"[m
+[32m+[m[32mtableextension 50100 "Purchase Header Ext" extends "Purchase Header" //38[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension380.al b/Extension380.al[m
+[1mindex 65a36af..555ea3c 100644[m
+[1m--- a/Extension380.al[m
+[1m+++ b/Extension380.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50380 "Detailed Vendor Ledg. Entry" extends "Detailed Vendor Ledg. Entry"[m
+[32m+[m[32mtableextension 50380 "Detailed Vendor Ledg. Entry" extends "Detailed Vendor Ledg. Entry" //380[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension39.al b/Extension39.al[m
+[1mindex 7098e80..33e3957 100644[m
+[1m--- a/Extension39.al[m
+[1m+++ b/Extension39.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50139 "Purchase Line Ext" extends "Purchase Line"[m
+[32m+[m[32mtableextension 50139 "Purchase Line Ext" extends "Purchase Line" //39[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension50014.al b/Extension50014.al[m
+[1mindex bbe9202..73e3e98 100644[m
+[1m--- a/Extension50014.al[m
+[1m+++ b/Extension50014.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50014 "Lot Availability Ext" extends "Lot Availability"[m
+[32m+[m[32mtableextension 50014 "Lot Availability Ext" extends "Lot Availability" //50014[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension50015.al b/Extension50015.al[m
+[1mindex 43eed6d..42512a0 100644[m
+[1m--- a/Extension50015.al[m
+[1m+++ b/Extension50015.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50525 "Export Document Lines Ext" extends "Export Document Lines"[m
+[32m+[m[32mtableextension 50525 "Export Document Lines Ext" extends "Export Document Lines" //50015[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension50016.al b/Extension50016.al[m
+[1mindex e5a2b00..ac74b05 100644[m
+[1m--- a/Extension50016.al[m
+[1m+++ b/Extension50016.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50539 "Sales Line History Ext" extends "Sales Line History"[m
+[32m+[m[32mtableextension 50539 "Sales Line History Ext" extends "Sales Line History" //50016[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension50017.al b/Extension50017.al[m
+[1mindex 36c9276..ba64f12 100644[m
+[1m--- a/Extension50017.al[m
+[1m+++ b/Extension50017.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50343 "Off Invoice Allowance Line Ext" extends "Off Invoice Allowance Line"[m
+[32m+[m[32mtableextension 50343 "Off Invoice Allowance Line Ext" extends "Off Invoice Allowance Line" //50017[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension50018.al b/Extension50018.al[m
+[1mindex 0390778..80f5937 100644[m
+[1m--- a/Extension50018.al[m
+[1m+++ b/Extension50018.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50373 "Order Off Invoice Allowance" extends "Order Off Invoice Allowance"[m
+[32m+[m[32mtableextension 50373 "Order Off Invoice Allowance" extends "Order Off Invoice Allowance" //50018[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension50019.al b/Extension50019.al[m
+[1mindex 805bf01..e3f0f1c 100644[m
+[1m--- a/Extension50019.al[m
+[1m+++ b/Extension50019.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50064 "Pickup Location Ext" extends "Pickup Location"[m
+[32m+[m[32mtableextension 50064 "Pickup Location Ext" extends "Pickup Location" //50019[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension50038.al b/Extension50038.al[m
+[1mindex b53251e..4d569dc 100644[m
+[1m--- a/Extension50038.al[m
+[1m+++ b/Extension50038.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50338 "Pickup Load Line Ext" extends "Pickup Load Line"[m
+[32m+[m[32mtableextension 50338 "Pickup Load Line Ext" extends "Pickup Load Line" //50038[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5050.al b/Extension5050.al[m
+[1mindex 7287d9a..5cbf02e 100644[m
+[1m--- a/Extension5050.al[m
+[1m+++ b/Extension5050.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50050 "Contact Ext" extends Contact[m
+[32m+[m[32mtableextension 50050 "Contact Ext" extends Contact //5050[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5404.al b/Extension5404.al[m
+[1mindex 1230c33..bcb8c87 100644[m
+[1m--- a/Extension5404.al[m
+[1m+++ b/Extension5404.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50404 "Item UOM Ext" extends "Item Unit of Measure"[m
+[32m+[m[32mtableextension 50404 "Item UOM Ext" extends "Item Unit of Measure" //5404[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5714.al b/Extension5714.al[m
+[1mindex 6bbd9e8..9434c04 100644[m
+[1m--- a/Extension5714.al[m
+[1m+++ b/Extension5714.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50714 "Responsibility Center Ext" extends "Responsibility Center"[m
+[32m+[m[32mtableextension 50714 "Responsibility Center Ext" extends "Responsibility Center" //5714[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5717.al b/Extension5717.al[m
+[1mindex 044e20a..d36a192 100644[m
+[1m--- a/Extension5717.al[m
+[1m+++ b/Extension5717.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50051 "Item Reference Ext" extends "Item Reference"[m
+[32m+[m[32mtableextension 50051 "Item Reference Ext" extends "Item Reference" //5717[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5765.al b/Extension5765.al[m
+[1mindex 0d9135d..32c5c34 100644[m
+[1m--- a/Extension5765.al[m
+[1m+++ b/Extension5765.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50765 "Warehouse Request Ext" extends "Warehouse Request"[m
+[32m+[m[32mtableextension 50765 "Warehouse Request Ext" extends "Warehouse Request" //5765[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5767.al b/Extension5767.al[m
+[1mindex 05ffbde..9843c83 100644[m
+[1m--- a/Extension5767.al[m
+[1m+++ b/Extension5767.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50767 "Warehouse Activity Line Ext" extends "Warehouse Activity Line"[m
+[32m+[m[32mtableextension 50767 "Warehouse Activity Line Ext" extends "Warehouse Activity Line" //5767[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5800.al b/Extension5800.al[m
+[1mindex 971d694..85be6d4 100644[m
+[1m--- a/Extension5800.al[m
+[1m+++ b/Extension5800.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50800 "Item Charge Ext" extends "Item Charge"[m
+[32m+[m[32mtableextension 50800 "Item Charge Ext" extends "Item Charge" //5800[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension5802.al b/Extension5802.al[m
+[1mindex ec3d646..bb406ed 100644[m
+[1m--- a/Extension5802.al[m
+[1m+++ b/Extension5802.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50802 "Value Entry Ext" extends "Value Entry"[m
+[32m+[m[32mtableextension 50802 "Value Entry Ext" extends "Value Entry" //5802[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension7004.al b/Extension7004.al[m
+[1mindex 760522f..f719768 100644[m
+[1m--- a/Extension7004.al[m
+[1m+++ b/Extension7004.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50704 "Price List Line Ext" extends "Price List Line"[m
+[32m+[m[32mtableextension 50704 "Price List Line Ext" extends "Price List Line" //7004[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension7132.al b/Extension7132.al[m
+[1mindex 0f3343e..14080fa 100644[m
+[1m--- a/Extension7132.al[m
+[1m+++ b/Extension7132.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50732 "Item Budget Name Ext" extends "Item Budget Name"[m
+[32m+[m[32mtableextension 50732 "Item Budget Name Ext" extends "Item Budget Name" //7132[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension81.al b/Extension81.al[m
+[1mindex 839622b..906e72a 100644[m
+[1m--- a/Extension81.al[m
+[1m+++ b/Extension81.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50081 "Gen. Journal Line Ext" extends "Gen. Journal Line"[m
+[32m+[m[32mtableextension 50081 "Gen. Journal Line Ext" extends "Gen. Journal Line" //81[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extension83.al b/Extension83.al[m
+[1mindex 42c2322..b72da9c 100644[m
+[1m--- a/Extension83.al[m
+[1m+++ b/Extension83.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50083 "Item Journal Line Ext" extends "Item Journal Line"[m
+[32m+[m[32mtableextension 50083 "Item Journal Line Ext" extends "Item Journal Line" //83[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extensiontable10.al b/Extensiontable10.al[m
+[1mindex eb281c9..b278aa1 100644[m
+[1m--- a/Extensiontable10.al[m
+[1m+++ b/Extensiontable10.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50010 "ShipmentMethod Ext" extends "Shipment Method"[m
+[32m+[m[32mtableextension 50010 "ShipmentMethod Ext" extends "Shipment Method" //10[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extensiontable3.al b/Extensiontable3.al[m
+[1mindex 6fc7a44..3500494 100644[m
+[1m--- a/Extensiontable3.al[m
+[1m+++ b/Extensiontable3.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50003 "Payment Terms Ext" extends "Payment Terms"[m
+[32m+[m[32mtableextension 50003 "Payment Terms Ext" extends "Payment Terms" //3[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/Extensiontable9.al b/Extensiontable9.al[m
+[1mindex 3325172..ce92448 100644[m
+[1m--- a/Extensiontable9.al[m
+[1m+++ b/Extensiontable9.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50009 "CountryRegion Ext" extends "Country/Region"[m
+[32m+[m[32mtableextension 50009 "CountryRegion Ext" extends "Country/Region" //9[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/GeneralJournalLine.al b/GeneralJournalLine.al[m
+[1mindex 220367d..311542b 100644[m
+[1m--- a/GeneralJournalLine.al[m
+[1m+++ b/GeneralJournalLine.al[m
+[36m@@ -37,7 +37,7 @@[m [mcodeunit 50060 "Vendor GJ Line Creator"[m
+             Error('Purchases & Payables Setup is missing in the current company.');[m
+         TargetCompany := PurchSetup."POBO Corporate Company Name";[m
+         if TargetCompany = '' then[m
+[31m-            Error('POBO Corporate Company Name is not set in Purchases & Payables Setup.');[m
+[32m+[m[32m            Error('Pay on Behalf Of Corporate Company Name is not set in Purchases & Payables Setup.');[m
+ [m
+         // 2) Switch relevant records to the target company[m
+         GenJnlLine.ChangeCompany(TargetCompany);[m
+[1mdiff --git a/Import EDI Sales Order ALCXMLPort.al b/Import EDI Sales Order ALCXMLPort.al[m
+[1mindex b93ff94..a625606 100644[m
+[1m--- a/Import EDI Sales Order ALCXMLPort.al[m	
+[1m+++ b/Import EDI Sales Order ALCXMLPort.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50002 "Import EDI Sales Order ALC"[m
+[32m+[m[32mxmlport 50002 "Import EDI Sales Order ALC" //50002[m
+ {[m
+     Caption = 'Import EDI Sales Order ALC';[m
+     Direction = Import;[m
+[1mdiff --git a/InventorySetupPGExtension.al b/InventorySetupPGExtension.al[m
+[1mindex 8aef5d7..4810c2f 100644[m
+[1m--- a/InventorySetupPGExtension.al[m
+[1m+++ b/InventorySetupPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50161 "Inventory Setup Ext" extends "Inventory Setup"[m
+[32m+[m[32mpageextension 50161 "Inventory Setup Ext" extends "Inventory Setup" //461[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Item Tracking LinesPGExtension.al b/Item Tracking LinesPGExtension.al[m
+[1mindex f05e8ba..c335579 100644[m
+[1m--- a/Item Tracking LinesPGExtension.al[m	
+[1m+++ b/Item Tracking LinesPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50253 "ItemTrackingLines Ext" extends "Item Tracking Lines"[m
+[32m+[m[32mpageextension 50253 "ItemTrackingLines Ext" extends "Item Tracking Lines" //6510[m
+ {[m
+     Caption = 'Item Tracking Lines (Ext)';[m
+ [m
+[1mdiff --git a/ItemCardTableExtension.al b/ItemCardTableExtension.al[m
+[1mindex b21fa06..5f36f78 100644[m
+[1m--- a/ItemCardTableExtension.al[m
+[1m+++ b/ItemCardTableExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50711 "Item Spec Fields Ext" extends Item[m
+[32m+[m[32mtableextension 50711 "Item Spec Fields Ext" extends Item //27[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/ItemJournalPageExtension.al b/ItemJournalPageExtension.al[m
+[1mindex ca61dc2..741bf85 100644[m
+[1m--- a/ItemJournalPageExtension.al[m
+[1m+++ b/ItemJournalPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50740 "Item Journal Ext" extends "Item Journal"[m
+[32m+[m[32mpageextension 50740 "Item Journal Ext" extends "Item Journal" //40[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/ItemLedgeEntryPageExtension.al b/ItemLedgeEntryPageExtension.al[m
+[1mindex afc3431..63a14ee 100644[m
+[1m--- a/ItemLedgeEntryPageExtension.al[m
+[1m+++ b/ItemLedgeEntryPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50738 "Item Ledger Entries Ext" extends "Item Ledger Entries"[m
+[32m+[m[32mpageextension 50738 "Item Ledger Entries Ext" extends "Item Ledger Entries" //38[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/ItemListPageExtension.al b/ItemListPageExtension.al[m
+[1mindex 75d15fa..b009bda 100644[m
+[1m--- a/ItemListPageExtension.al[m
+[1m+++ b/ItemListPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50732 "Item List Custom Ext" extends "Item List"[m
+[32m+[m[32mpageextension 50732 "Item List Custom Ext" extends "Item List" //31[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/ItemReclassJournalPGExtension.al b/ItemReclassJournalPGExtension.al[m
+[1mindex 5336975..caa4fb4 100644[m
+[1m--- a/ItemReclassJournalPGExtension.al[m
+[1m+++ b/ItemReclassJournalPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50199 "Item Reclass. Journal Ext" extends "Item Reclass. Journal"[m
+[32m+[m[32mpageextension 50199 "Item Reclass. Journal Ext" extends "Item Reclass. Journal" //393[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/ItemRegistersPageExtension.al b/ItemRegistersPageExtension.al[m
+[1mindex e18a11c..2732bea 100644[m
+[1m--- a/ItemRegistersPageExtension.al[m
+[1m+++ b/ItemRegistersPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50117 "Item Registers Ext" extends "Item Registers"[m
+[32m+[m[32mpageextension 50117 "Item Registers Ext" extends "Item Registers" //117[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/ItemUnitsOfMeasurePGExtension.al b/ItemUnitsOfMeasurePGExtension.al[m
+[1mindex c914279..712ffe5 100644[m
+[1m--- a/ItemUnitsOfMeasurePGExtension.al[m
+[1m+++ b/ItemUnitsOfMeasurePGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50240 "ItemUOM Ext" extends "Item Units of Measure"[m
+[32m+[m[32mpageextension 50240 "ItemUOM Ext" extends "Item Units of Measure" //5404[m
+ {[m
+     Caption = 'Item Units of Measure (Ext)';[m
+ [m
+[1mdiff --git a/Lot No. Information CardPGExtension.al b/Lot No. Information CardPGExtension.al[m
+[1mindex be6a3b9..8277983 100644[m
+[1m--- a/Lot No. Information CardPGExtension.al[m	
+[1m+++ b/Lot No. Information CardPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50251 "LotNoInfoCard Ext" extends "Lot No. Information Card"[m
+[32m+[m[32mpageextension 50251 "LotNoInfoCard Ext" extends "Lot No. Information Card" //6505[m
+ {[m
+     Caption = 'Lot No. Information Card (Ext)';[m
+ [m
+[1mdiff --git a/Lot No. Information ListPGExtension.al b/Lot No. Information ListPGExtension.al[m
+[1mindex f5ea6cb..2e5c941 100644[m
+[1m--- a/Lot No. Information ListPGExtension.al[m	
+[1m+++ b/Lot No. Information ListPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50252 "LotNoInfoList Ext" extends "Lot No. Information List"[m
+[32m+[m[32mpageextension 50252 "LotNoInfoList Ext" extends "Lot No. Information List" //6508[m
+ {[m
+     Caption = 'Lot No. Information List (Ext)';[m
+ [m
+[1mdiff --git a/MeatCertReport.al b/MeatCertReport.al[m
+[1mindex 699973f..affc90f 100644[m
+[1m--- a/MeatCertReport.al[m
+[1m+++ b/MeatCertReport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50016 "Meat Certificate App"[m
+[32m+[m[32mreport 50016 "Meat Certificate App" //50016[m
+ {[m
+     Caption = 'Meat Certificate App';[m
+     ApplicationArea = All;[m
+[1mdiff --git a/OffInvoiceAllowance.al b/OffInvoiceAllowance.al[m
+[1mindex 2ff63c3..7e22942 100644[m
+[1m--- a/OffInvoiceAllowance.al[m
+[1m+++ b/OffInvoiceAllowance.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50376 "Order Off-Invoice Allowances"[m
+[32m+[m[32mpage 50376 "Order Off-Invoice Allowances" //37002052[m
+ {[m
+     PageType = List;[m
+     ApplicationArea = All;[m
+[1mdiff --git a/Page50001.al b/Page50001.al[m
+[1mindex b8129fc..a2a7b96 100644[m
+[1m--- a/Page50001.al[m
+[1m+++ b/Page50001.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50069 "Brand Category List"[m
+[32m+[m[32mpage 50399 "Brand Category List" //50001[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Brand Category";[m
+[1mdiff --git a/Page50004.al b/Page50004.al[m
+[1mindex 320f28a..acf8065 100644[m
+[1m--- a/Page50004.al[m
+[1m+++ b/Page50004.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50070 "Required Customer Resources"[m
+[32m+[m[32mpage 50970 "Required Customer Resources" //50004[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Required Customer Resource";[m
+[1mdiff --git a/Page50021.al b/Page50021.al[m
+[1mindex 22b3d69..6ee09aa 100644[m
+[1m--- a/Page50021.al[m
+[1m+++ b/Page50021.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50053 "Country Registration Detail"[m
+[32m+[m[32mpage 50055 "Country Registration Detail" //50021[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Country Registration Detail";[m
+[1mdiff --git a/Page50031.al b/Page50031.al[m
+[1mindex 222bb8e..c1ae3fd 100644[m
+[1m--- a/Page50031.al[m
+[1m+++ b/Page50031.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50074 "Off Invoice Allowance Lines"[m
+[32m+[m[32mpage 50874 "Off Invoice Allowance Lines" //50031[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Off Invoice Allowance Line";[m
+[1mdiff --git a/Page50080_TFPresidentRoleCenter2.al b/Page50080_TFPresidentRoleCenter2.al[m
+[1mindex e69de29..f5d5785 100644[m
+[1m--- a/Page50080_TFPresidentRoleCenter2.al[m
+[1m+++ b/Page50080_TFPresidentRoleCenter2.al[m
+[36m@@ -0,0 +1,75 @@[m
+[32m+[m[32mpage 50380 "TF President Role Center 2" //50080[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = RoleCenter;[m
+[32m+[m[32m    Caption = 'TF President Role Center 2';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(rolecenter)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            // ======= Group 1 =======[m
+[32m+[m[32m            group(Group1)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                part(AccScheduleRolePart; "Acc. Schedule Role Part")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(AgedARTotals; "Aged AR Totals")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(SalesReturns; "Sales Returns")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(AgedAPTotals; "Aged AP Totals")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(SalesAVG; "Sales AVG")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m            }[m
+[32m+[m
+[32m+[m[32m            // ======= Group 2 =======[m
+[32m+[m[32m            group(Group2)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                part(SalesSummaryTotals; "Sales Summary Totals")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(SalesSummary; "Sales Summary")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(SalesShipmentTotalsMonth; "Sales Shipment Totals / Month")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All; // <- your Page 50124 from earlier[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(SalesShipmentTotals; "Sales Shipment Totals")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(SalesShipments; "Sales Shipments")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(BrandShipmentPart; "Brand Shipment Part")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Brand Shipment'; // optional caption override[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(DollarSalesByCustomerGoal; "Dollar Sales by Customer Goal")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m                part(CustomerGoalBySalesperson; "Customer Goal By Salesperson")[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m}[m
+\ No newline at end of file[m
+[1mdiff --git a/Page50115.al b/Page50115.al[m
+[1mindex 2dda239..f2493b6 100644[m
+[1m--- a/Page50115.al[m
+[1m+++ b/Page50115.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50072 "Purchase Order Allocation List"[m
+[32m+[m[32mpage 50872 "Purchase Order Allocation List" //50115[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Sales Line History"; // table 50039[m
+[1mdiff --git a/Page50124_SalesShipmentTotalsMonth.al b/Page50124_SalesShipmentTotalsMonth.al[m
+[1mindex e69de29..0607905 100644[m
+[1m--- a/Page50124_SalesShipmentTotalsMonth.al[m
+[1m+++ b/Page50124_SalesShipmentTotalsMonth.al[m
+[36m@@ -0,0 +1,190 @@[m
+[32m+[m[32mpage 50124 "Sales Shipment Totals / Month" //50124[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = ListPart;[m
+[32m+[m[32m    SourceTable = Integer;[m
+[32m+[m[32m    SourceTableTemporary = true;[m
+[32m+[m[32m    Caption = 'Sales Shipment Totals / Month';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    Editable = false;[m
+[32m+[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            repeater(Group)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(TotalsLbl; TotalsLbl)[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Totals';[m
+[32m+[m[32m                    ToolTip = 'Label for the totals row.';[m
+[32m+[m[32m                }[m
+[32m+[m[32m                field(CurrentMonth; CurrentMonth)[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Month''s Subtotal';[m
+[32m+[m[32m                    ToolTip = 'Total quantity shipped in the current month.';[m
+[32m+[m[32m                }[m
+[32m+[m[32m                field(CurrentWeek; CurrentWeek)[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Current Week';[m
+[32m+[m[32m                    ToolTip = 'Total quantity shipped in the next 7 days starting today.';[m
+[32m+[m[32m                }[m
+[32m+[m[32m                field(NextWeek; NextWeek)[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Week 2';[m
+[32m+[m[32m                    ToolTip = 'Total quantity shipped in days 8–14 from today.';[m
+[32m+[m[32m                }[m
+[32m+[m[32m                field(TwoWeeks; TwoWeeks)[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Week 3';[m
+[32m+[m[32m                    ToolTip = 'Total quantity shipped in days 15–21 from today.';[m
+[32m+[m[32m                }[m
+[32m+[m[32m                field(ThreeWeeks; ThreeWeeks)[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Week 4';[m
+[32m+[m[32m                    ToolTip = 'Total quantity shipped in days 22–28 from today.';[m
+[32m+[m[32m                }[m
+[32m+[m[32m                field(FourPlusWeeks; FourPlusWeeks)[m
+[32m+[m[32m                {[m
+[32m+[m[32m                    ApplicationArea = All;[m
+[32m+[m[32m                    Caption = 'Week 5+';[m
+[32m+[m[32m                    ToolTip = 'Total quantity shipped 29+ days from today.';[m
+[32m+[m[32m                }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m
+[32m+[m[32m    trigger OnOpenPage()[m
+[32m+[m[32m    begin[m
+[32m+[m[32m        // Ensure our single display row exists[m
+[32m+[m[32m        if not Rec.FindFirst() then begin[m
+[32m+[m[32m            Rec.Number := 1;[m
+[32m+[m[32m            Rec.Insert();[m
+[32m+[m[32m        end;[m
+[32m+[m
+[32m+[m[32m        TotalsLbl := 'Totals';[m
+[32m+[m[32m        CalcTotals();[m
+[32m+[m[32m    end;[m
+[32m+[m
+[32m+[m[32m    trigger OnAfterGetRecord()[m
+[32m+[m[32m    begin[m
+[32m+[m[32m        // Keep values up-to-date (single row)[m
+[32m+[m[32m        CalcTotals();[m
+[32m+[m[32m    end;[m
+[32m+[m
+[32m+[m[32m    local procedure CalcTotals()[m
+[32m+[m[32m    var[m
+[32m+[m[32m        todayD: Date;[m
+[32m+[m[32m        // Month boundaries[m
+[32m+[m[32m        firstOfMonth: Date;[m
+[32m+[m[32m        firstOfNextMonth: Date;[m
+[32m+[m[32m        lastOfMonth: Date;[m
+[32m+[m[32m        // Week windows (simple 7-day buckets from today)[m
+[32m+[m[32m        w1Start: Date;[m
+[32m+[m[32m        w1End: Date;[m
+[32m+[m[32m        w2Start: Date;[m
+[32m+[m[32m        w2End: Date;[m
+[32m+[m[32m        w3Start: Date;[m
+[32m+[m[32m        w3End: Date;[m
+[32m+[m[32m        w4Start: Date; // 4+ starts here[m
+[32m+[m[32m    begin[m
+[32m+[m[32m        Clear(CurrentMonth);[m
+[32m+[m[32m        Clear(CurrentWeek);[m
+[32m+[m[32m        Clear(NextWeek);[m
+[32m+[m[32m        Clear(TwoWeeks);[m
+[32m+[m[32m        Clear(ThreeWeeks);[m
+[32m+[m[32m        Clear(FourPlusWeeks);[m
+[32m+[m
+[32m+[m[32m        todayD := Today;[m
+[32m+[m
+[32m+[m[32m        // Month math[m
+[32m+[m[32m        firstOfMonth := DMY2Date(1, Date2DMY(todayD, 2), Date2DMY(todayD, 3));[m
+[32m+[m[32m        if Date2DMY(todayD, 2) = 12 then[m
+[32m+[m[32m            firstOfNextMonth := DMY2Date(1, 1, Date2DMY(todayD, 3) + 1)[m
+[32m+[m[32m        else[m
+[32m+[m[32m            firstOfNextMonth := DMY2Date(1, Date2DMY(todayD, 2) + 1, Date2DMY(todayD, 3));[m
+[32m+[m[32m        lastOfMonth := firstOfNextMonth - 1;[m
+[32m+[m
+[32m+[m[32m        // Simple “weeks” as 7-day buckets forward from today[m
+[32m+[m[32m        w1Start := todayD;[m
+[32m+[m[32m        w1End := todayD + 6;[m
+[32m+[m[32m        w2Start := todayD + 7;[m
+[32m+[m[32m        w2End := todayD + 13;[m
+[32m+[m[32m        w3Start := todayD + 14;[m
+[32m+[m[32m        w3End := todayD + 20;[m
+[32m+[m[32m        w4Start := todayD + 21;      // 21+ to 27 is “Week 4”; 28+ is “Week 5+”[m
+[32m+[m
+[32m+[m[32m        // Fill values (change Sum* calls to sum Amount instead of Quantity if desired)[m
+[32m+[m[32m        CurrentMonth := SumShippedQtyBetween(firstOfMonth, lastOfMonth);[m
+[32m+[m[32m        CurrentWeek := SumShippedQtyBetween(w1Start, w1End);[m
+[32m+[m[32m        NextWeek := SumShippedQtyBetween(w2Start, w2End);[m
+[32m+[m[32m        TwoWeeks := SumShippedQtyBetween(w3Start, w3End);[m
+[32m+[m[32m        ThreeWeeks := SumShippedQtyBetween(w4Start, w4Start + 6);[m
+[32m+[m[32m        FourPlusWeeks := SumShippedQtyFrom(w4Start + 7);[m
+[32m+[m[32m    end;[m
+[32m+[m
+[32m+[m[32m    local procedure SumShippedQtyBetween(FromDate: Date; ToDate: Date): Decimal[m
+[32m+[m[32m    var[m
+[32m+[m[32m        ShipHdr: Record "Sales Shipment Header";[m
+[32m+[m[32m        ShipLine: Record "Sales Shipment Line";[m
+[32m+[m[32m        totalQty: Decimal;[m
+[32m+[m[32m    begin[m
+[32m+[m[32m        if (FromDate = 0D) or (ToDate = 0D) then[m
+[32m+[m[32m            exit(0);[m
+[32m+[m
+[32m+[m[32m        ShipHdr.Reset();[m
+[32m+[m[32m        ShipHdr.SetRange("Posting Date", FromDate, ToDate);[m
+[32m+[m[32m        if ShipHdr.FindSet() then[m
+[32m+[m[32m            repeat[m
+[32m+[m[32m                ShipLine.Reset();[m
+[32m+[m[32m                ShipLine.SetRange("Document No.", ShipHdr."No.");[m
+[32m+[m[32m                ShipLine.SetRange(Type, ShipLine.Type::Item); // count only item lines[m
+[32m+[m[32m                if ShipLine.FindSet() then[m
+[32m+[m[32m                    repeat[m
+[32m+[m[32m                        totalQty += ShipLine.Quantity; // swap to "Quantity (Base)" if you prefer[m
+[32m+[m[32m                    until ShipLine.Next() = 0;[m
+[32m+[m[32m            until ShipHdr.Next() = 0;[m
+[32m+[m
+[32m+[m[32m        exit(totalQty);[m
+[32m+[m[32m    end;[m
+[32m+[m
+[32m+[m[32m    local procedure SumShippedQtyFrom(FromDate: Date): Decimal[m
+[32m+[m[32m    var[m
+[32m+[m[32m        ShipHdr: Record "Sales Shipment Header";[m
+[32m+[m[32m        ShipLine: Record "Sales Shipment Line";[m
+[32m+[m[32m        totalQty: Decimal;[m
+[32m+[m[32m    begin[m
+[32m+[m[32m        if FromDate = 0D then[m
+[32m+[m[32m            exit(0);[m
+[32m+[m
+[32m+[m[32m        ShipHdr.Reset();[m
+[32m+[m[32m        ShipHdr.SetFilter("Posting Date", '>=%1', FromDate);[m
+[32m+[m[32m        if ShipHdr.FindSet() then[m
+[32m+[m[32m            repeat[m
+[32m+[m[32m                ShipLine.Reset();[m
+[32m+[m[32m                ShipLine.SetRange("Document No.", ShipHdr."No.");[m
+[32m+[m[32m                ShipLine.SetRange(Type, ShipLine.Type::Item);[m
+[32m+[m[32m                if ShipLine.FindSet() then[m
+[32m+[m[32m                    repeat[m
+[32m+[m[32m                        totalQty += ShipLine.Quantity;[m
+[32m+[m[32m                    until ShipLine.Next() = 0;[m
+[32m+[m[32m            until ShipHdr.Next() = 0;[m
+[32m+[m
+[32m+[m[32m        exit(totalQty);[m
+[32m+[m[32m    end;[m
+[32m+[m
+[32m+[m[32m    var[m
+[32m+[m[32m        TotalsLbl: Text[30];[m
+[32m+[m
+[32m+[m[32m        CurrentMonth: Decimal;[m
+[32m+[m[32m        CurrentWeek: Decimal;[m
+[32m+[m[32m        NextWeek: Decimal;[m
+[32m+[m[32m        TwoWeeks: Decimal;[m
+[32m+[m[32m        ThreeWeeks: Decimal;[m
+[32m+[m[32m        FourPlusWeeks: Decimal;[m
+[32m+[m[32m}[m
+\ No newline at end of file[m
+[1mdiff --git a/Page50160.al b/Page50160.al[m
+[1mindex 84ab8a6..6c60938 100644[m
+[1m--- a/Page50160.al[m
+[1m+++ b/Page50160.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50160 "Promo Code"[m
+[32m+[m[32mpage 50160 "Promo Code" //50160[m
+ {[m
+     PageType = Card;[m
+     SourceTable = "Promo Code"; // Table 50035[m
+[1mdiff --git a/Page50161.al b/Page50161.al[m
+[1mindex f7c2a42..5e1a951 100644[m
+[1m--- a/Page50161.al[m
+[1m+++ b/Page50161.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50161 "Promo Items"[m
+[32m+[m[32mpage 50161 "Promo Items" //50161[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Promo Line";[m
+[1mdiff --git a/Page50162.al b/Page50162.al[m
+[1mindex 9c3080a..c062339 100644[m
+[1m--- a/Page50162.al[m
+[1m+++ b/Page50162.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50162 "Promo Codes"[m
+[32m+[m[32mpage 50162 "Promo Codes" //50162[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Promo Code";[m
+[1mdiff --git a/Page50165.al b/Page50165.al[m
+[1mindex 1ce92a2..a2ca3b8 100644[m
+[1m--- a/Page50165.al[m
+[1m+++ b/Page50165.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50165 "Promo Items SubPage"[m
+[32m+[m[32mpage 50165 "Promo Items SubPage" //50165[m
+ {[m
+     PageType = ListPart;[m
+     SourceTable = "Promo Line";[m
+[1mdiff --git a/Page50166.al b/Page50166.al[m
+[1mindex 68b98f0..ab311b2 100644[m
+[1m--- a/Page50166.al[m
+[1m+++ b/Page50166.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50166 "Promo Code Lookup"[m
+[32m+[m[32mpage 50166 "Promo Code Lookup" //50166[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Promo Code"; // table 50035[m
+[1mdiff --git a/Page50167.al b/Page50167.al[m
+[1mindex d4a1cc7..02cea19 100644[m
+[1m--- a/Page50167.al[m
+[1m+++ b/Page50167.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50167 "Promo Code Line Filters"[m
+[32m+[m[32mpage 50167 "Promo Code Line Filters" //50167[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Promo Line Filter";[m
+[1mdiff --git a/Page50168.al b/Page50168.al[m
+[1mindex 0481a36..cfc2e4d 100644[m
+[1m--- a/Page50168.al[m
+[1m+++ b/Page50168.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50168 "Promo Line Filters"[m
+[32m+[m[32mpage 50168 "Promo Line Filters" //50168[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Promo Line Filter"; // table 50032[m
+[1mdiff --git a/Page50890_PlaceholderParts.al b/Page50890_PlaceholderParts.al[m
+[1mindex e69de29..4ff7736 100644[m
+[1m--- a/Page50890_PlaceholderParts.al[m
+[1m+++ b/Page50890_PlaceholderParts.al[m
+[36m@@ -0,0 +1,227 @@[m
+[32m+[m[32mpage 50890 "Acc. Schedule Role Part" //50890[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Acc. Schedule Role Part';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_AccSched; Note_AccSched) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_AccSched: Label 'Placeholder for Acc. Schedule Role Part. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50891 "Aged AR Totals"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Aged AR Totals';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_AgedAR; Note_AgedAR) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_AgedAR: Label 'Placeholder for Aged AR Totals. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50892 "Sales Returns"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Sales Returns';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_SalesReturns; Note_SalesReturns) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_SalesReturns: Label 'Placeholder for Sales Returns. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50893 "Aged AP Totals"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Aged AP Totals';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_AgedAP; Note_AgedAP) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_AgedAP: Label 'Placeholder for Aged AP Totals. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50894 "Sales AVG"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Sales AVG';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_SalesAVG; Note_SalesAVG) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_SalesAVG: Label 'Placeholder for Sales AVG. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50895 "Sales Summary Totals"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Sales Summary Totals';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_SST; Note_SST) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_SST: Label 'Placeholder for Sales Summary Totals. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50896 "Sales Summary"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Sales Summary';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_SS; Note_SS) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_SS: Label 'Placeholder for Sales Summary. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50897 "Sales Shipment Totals"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Sales Shipment Totals';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_ShipTotals; Note_ShipTotals) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_ShipTotals: Label 'Placeholder for Sales Shipment Totals. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50898 "Sales Shipments"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Sales Shipments';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_SalesShip; Note_SalesShip) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_SalesShip: Label 'Placeholder for Sales Shipments. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50899 "Brand Shipment Part"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Brand Shipment Part';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_BrandShip; Note_BrandShip) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_BrandShip: Label 'Placeholder for Brand Shipment Part. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50900 "Dollar Sales by Customer Goal"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Dollar Sales by Customer Goal';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_DSCG; Note_DSCG) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_DSCG: Label 'Placeholder for Dollar Sales by Customer Goal. Replace with real page when available.';[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mpage 50901 "Customer Goal By Salesperson"[m
+[32m+[m[32m{[m
+[32m+[m[32m    PageType = CardPart;[m
+[32m+[m[32m    Caption = 'Customer Goal By Salesperson';[m
+[32m+[m[32m    ApplicationArea = All;[m
+[32m+[m[32m    layout[m
+[32m+[m[32m    {[m
+[32m+[m[32m        area(content)[m
+[32m+[m[32m        {[m
+[32m+[m[32m            group(Info)[m
+[32m+[m[32m            {[m
+[32m+[m[32m                field(Note_CGBS; Note_CGBS) { ApplicationArea = All; Editable = false; Caption = 'Placeholder'; }[m
+[32m+[m[32m            }[m
+[32m+[m[32m        }[m
+[32m+[m[32m    }[m
+[32m+[m[32m    var[m
+[32m+[m[32m        Note_CGBS: Label 'Placeholder for Customer Goal By Salesperson. Replace with real page when available.';[m
+[32m+[m[32m}[m
+\ No newline at end of file[m
+[1mdiff --git a/PageExt50060_PurchPayablesSetup.al b/PageExt50060_PurchPayablesSetup.al[m
+[1mindex 478cadc..c5b62dd 100644[m
+[1m--- a/PageExt50060_PurchPayablesSetup.al[m
+[1m+++ b/PageExt50060_PurchPayablesSetup.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50060 "Purch&Payables Setup Ext" extends "Purchases & Payables Setup"[m
+[32m+[m[32mpageextension 50060 "Purch&Payables Setup Ext" extends "Purchases & Payables Setup" //460[m
+ {[m
+     layout[m
+     {[m
+[36m@@ -15,7 +15,7 @@[m [mpageextension 50060 "Purch&Payables Setup Ext" extends "Purchases & Payables Set[m
+         {[m
+             group(POBOFastTab)[m
+             {[m
+[31m-                Caption = 'POBO';[m
+[32m+[m[32m                Caption = 'Pay on Behalf Of';[m
+                 ShowCaption = true; // makes it a FastTab[m
+ [m
+                 field(POBOCompany; Rec."POBO Company")[m
+[36m@@ -26,35 +26,35 @@[m [mpageextension 50060 "Purch&Payables Setup Ext" extends "Purchases & Payables Set[m
+                 field(POBOCorporateCompanyName; Rec."POBO Corporate Company Name")[m
+                 {[m
+                     ApplicationArea = All;[m
+[31m-                    ToolTip = 'Corporate entity name used for POBO processing (from Company list).';[m
+[32m+[m[32m                    ToolTip = 'Corporate entity name used for Pay on Behalf Of processing (from Company list).';[m
+                 }[m
+ [m
+                 field(POBOPurchJnlTemplate; Rec."POBO Purchase Journal Template")[m
+                 {[m
+                     ApplicationArea = All;[m
+[31m-                    ToolTip = 'General Journal Template (Type = Purchases) used for POBO postings.';[m
+[32m+[m[32m                    ToolTip = 'General Journal Template (Type = Purchases) used for Pay on Behalf Of postings.';[m
+                 }[m
+                 field(POBOPurchJnlBatch; Rec."POBO Purchase Journal Batch")[m
+                 {[m
+                     ApplicationArea = All;[m
+[31m-                    ToolTip = 'General Journal Batch tied to the POBO Purchase Journal Template.';[m
+[32m+[m[32m                    ToolTip = 'General Journal Batch tied to the Pay on Behalf Of Purchase Journal Template.';[m
+                 }[m
+ [m
+                 field(POBOPayJnlTemplate; Rec."POBO Payment Journal Template")[m
+                 {[m
+                     ApplicationArea = All;[m
+[31m-                    ToolTip = 'General Journal Template (Type = Payments) used for POBO payments.';[m
+[32m+[m[32m                    ToolTip = 'General Journal Template (Type = Payments) used for Pay on Behalf Of payments.';[m
+                 }[m
+                 field(POBOPayJnlBatch; Rec."POBO Payment Journal Batch")[m
+                 {[m
+                     ApplicationArea = All;[m
+[31m-                    ToolTip = 'General Journal Batch tied to the POBO Payment Journal Template.';[m
+[32m+[m[32m                    ToolTip = 'General Journal Batch tied to the Pay on Behalf Of Payment Journal Template.';[m
+                 }[m
+ [m
+                 field(POBODueToFromGL; Rec."POBO Due To/From G/L Account")[m
+                 {[m
+                     ApplicationArea = All;[m
+[31m-                    ToolTip = 'Default G/L account used for POBO due to/from entries.';[m
+[32m+[m[32m                    ToolTip = 'Default G/L account used for Pay on Behalf Of due to/from entries.';[m
+                 }[m
+             }[m
+         }[m
+[1mdiff --git a/PageExtension50870_OrderProcEdiSales.al b/PageExtension50870_OrderProcEdiSales.al[m
+[1mindex 2d517fc..f4496d2 100644[m
+[1m--- a/PageExtension50870_OrderProcEdiSales.al[m
+[1m+++ b/PageExtension50870_OrderProcEdiSales.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50870 "OrderProcRC EDI Actions" extends "Order Processor Role Center"[m
+[32m+[m[32mpageextension 50870 "OrderProcRC EDI Actions" extends "Order Processor Role Center" //9006[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PaymentTermsPageExtension.al b/PaymentTermsPageExtension.al[m
+[1mindex 81d2f47..eda6417 100644[m
+[1m--- a/PaymentTermsPageExtension.al[m
+[1m+++ b/PaymentTermsPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50761 "Payment Terms Ext" extends "Payment Terms"[m
+[32m+[m[32mpageextension 50761 "Payment Terms Ext" extends "Payment Terms" //4[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/PickupLoadLineTable.al b/PickupLoadLineTable.al[m
+[1mindex c0ac5a9..68913a8 100644[m
+[1m--- a/PickupLoadLineTable.al[m
+[1m+++ b/PickupLoadLineTable.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50444 "Pickup Load Line"[m
+[32m+[m[32mtable 50444 "Pickup Load Line" //37002066[m
+ {[m
+     Caption = 'Pickup Load Line';[m
+     DataClassification = CustomerContent;[m
+[1mdiff --git a/PickupLocationTable.al b/PickupLocationTable.al[m
+[1mindex c725b5a..56aa2e1 100644[m
+[1m--- a/PickupLocationTable.al[m
+[1m+++ b/PickupLocationTable.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50346 "Pickup Location"[m
+[32m+[m[32mtable 50346 "Pickup Location" //37002064[m
+ {[m
+     Caption = 'Pickup Location';[m
+     DataClassification = CustomerContent;[m
+[1mdiff --git a/PostedPurchCrMemoSubformPGExt.al b/PostedPurchCrMemoSubformPGExt.al[m
+[1mindex ca1d54f..ad55492 100644[m
+[1m--- a/PostedPurchCrMemoSubformPGExt.al[m
+[1m+++ b/PostedPurchCrMemoSubformPGExt.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50141 "Posted Purch CrMemo Subf Ext" extends "Posted Purch. Cr. Memo Subform"[m
+[32m+[m[32mpageextension 50141 "Posted Purch CrMemo Subf Ext" extends "Posted Purch. Cr. Memo Subform" //141[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedPurchaseCreditMemosPGExtension.al b/PostedPurchaseCreditMemosPGExtension.al[m
+[1mindex 6f04f10..f06569f 100644[m
+[1m--- a/PostedPurchaseCreditMemosPGExtension.al[m
+[1m+++ b/PostedPurchaseCreditMemosPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50147 "Posted Purch CrMemos Ext" extends "Posted Purchase Credit Memos"[m
+[32m+[m[32mpageextension 50147 "Posted Purch CrMemos Ext" extends "Posted Purchase Credit Memos" //147[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedPurchaseInvoicePageExtension.al b/PostedPurchaseInvoicePageExtension.al[m
+[1mindex 38d4f67..2e52c64 100644[m
+[1m--- a/PostedPurchaseInvoicePageExtension.al[m
+[1m+++ b/PostedPurchaseInvoicePageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50138 "Posted Purch Inv Ext" extends "Posted Purchase Invoice"[m
+[32m+[m[32mpageextension 50138 "Posted Purch Inv Ext" extends "Posted Purchase Invoice" //128[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedPurchaseInvoiceSubformpageextension.al b/PostedPurchaseInvoiceSubformpageextension.al[m
+[1mindex 1f29756..bf5181b 100644[m
+[1m--- a/PostedPurchaseInvoiceSubformpageextension.al[m
+[1m+++ b/PostedPurchaseInvoiceSubformpageextension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50139 "Posted Purch Inv Subf Ext" extends "Posted Purch. Invoice Subform"[m
+[32m+[m[32mpageextension 50139 "Posted Purch Inv Subf Ext" extends "Posted Purch. Invoice Subform" //139[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedPurchaseInvoicesPGextension.al b/PostedPurchaseInvoicesPGextension.al[m
+[1mindex a5ff4c9..bcc097b 100644[m
+[1m--- a/PostedPurchaseInvoicesPGextension.al[m
+[1m+++ b/PostedPurchaseInvoicesPGextension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50146 "Posted Purch Invoices Ext" extends "Posted Purchase Invoices"[m
+[32m+[m[32mpageextension 50146 "Posted Purch Invoices Ext" extends "Posted Purchase Invoices" //146[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedPurchaseRcptSubform.al b/PostedPurchaseRcptSubform.al[m
+[1mindex d9905a0..7ec9c74 100644[m
+[1m--- a/PostedPurchaseRcptSubform.al[m
+[1m+++ b/PostedPurchaseRcptSubform.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50137 "Posted Purch Rcpt Sub Ext" extends "Posted Purchase Rcpt. Subform"[m
+[32m+[m[32mpageextension 50137 "Posted Purch Rcpt Sub Ext" extends "Posted Purchase Rcpt. Subform" //137[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedPurchaseReceiptPageExtension.al b/PostedPurchaseReceiptPageExtension.al[m
+[1mindex 35d45f5..be3e96e 100644[m
+[1m--- a/PostedPurchaseReceiptPageExtension.al[m
+[1m+++ b/PostedPurchaseReceiptPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50136 "Posted Purch Rcpt Ext" extends "Posted Purchase Receipt"[m
+[32m+[m[32mpageextension 50136 "Posted Purch Rcpt Ext" extends "Posted Purchase Receipt" //136[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedPurchaseRecieptsPageExtension.al b/PostedPurchaseRecieptsPageExtension.al[m
+[1mindex e0e652a..3c7d370 100644[m
+[1m--- a/PostedPurchaseRecieptsPageExtension.al[m
+[1m+++ b/PostedPurchaseRecieptsPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50145 "Posted Purch Receipts Ext" extends "Posted Purchase Receipts"[m
+[32m+[m[32mpageextension 50145 "Posted Purch Receipts Ext" extends "Posted Purchase Receipts" //145[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesCrMemoSubFormPageExtension.al b/PostedSalesCrMemoSubFormPageExtension.al[m
+[1mindex f18c90c..27d99a7 100644[m
+[1m--- a/PostedSalesCrMemoSubFormPageExtension.al[m
+[1m+++ b/PostedSalesCrMemoSubFormPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50135 "Posted Sales CrMemo Sub Ext" extends "Posted Sales Cr. Memo Subform"[m
+[32m+[m[32mpageextension 50135 "Posted Sales CrMemo Sub Ext" extends "Posted Sales Cr. Memo Subform" //135[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesCreditMemoLinesPGExtension.al b/PostedSalesCreditMemoLinesPGExtension.al[m
+[1mindex babda0a..8042141 100644[m
+[1m--- a/PostedSalesCreditMemoLinesPGExtension.al[m
+[1m+++ b/PostedSalesCreditMemoLinesPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50182 "PstdSalesCrMemoLines Ext" extends "Posted Sales Credit Memo Lines"[m
+[32m+[m[32mpageextension 50182 "PstdSalesCrMemoLines Ext" extends "Posted Sales Credit Memo Lines" //182[m
+ {[m
+     Caption = 'Posted Sales Credit Memo Lines (Ext)';[m
+ [m
+[1mdiff --git a/PostedSalesCreditMemoPageExtension.al b/PostedSalesCreditMemoPageExtension.al[m
+[1mindex d1d8d2a..451d8b8 100644[m
+[1m--- a/PostedSalesCreditMemoPageExtension.al[m
+[1m+++ b/PostedSalesCreditMemoPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50134 "Posted Sales CrMemo Ext" extends "Posted Sales Credit Memo"[m
+[32m+[m[32mpageextension 50134 "Posted Sales CrMemo Ext" extends "Posted Sales Credit Memo" //134[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesCreditMemosPageExtension.al b/PostedSalesCreditMemosPageExtension.al[m
+[1mindex 693bf49..58cfe9e 100644[m
+[1m--- a/PostedSalesCreditMemosPageExtension.al[m
+[1m+++ b/PostedSalesCreditMemosPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50144 "Posted Sales Cr. Memos Ext" extends "Posted Sales Credit Memos"[m
+[32m+[m[32mpageextension 50144 "Posted Sales Cr. Memos Ext" extends "Posted Sales Credit Memos" //144[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesInvoicePGExtension.al b/PostedSalesInvoicePGExtension.al[m
+[1mindex 7b92f2e..bf79070 100644[m
+[1m--- a/PostedSalesInvoicePGExtension.al[m
+[1m+++ b/PostedSalesInvoicePGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50181 "PstdSalesInvLines Ext" extends "Posted Sales Invoice Lines"[m
+[32m+[m[32mpageextension 50181 "PstdSalesInvLines Ext" extends "Posted Sales Invoice Lines" //181[m
+ {[m
+     Caption = 'Posted Sales Invoice Lines (Ext)';[m
+ [m
+[1mdiff --git a/PostedSalesInvoicePageExtension.al b/PostedSalesInvoicePageExtension.al[m
+[1mindex fe4bda0..8b63169 100644[m
+[1m--- a/PostedSalesInvoicePageExtension.al[m
+[1m+++ b/PostedSalesInvoicePageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50132 "Posted Sales Invoice Ext" extends "Posted Sales Invoice"[m
+[32m+[m[32mpageextension 50132 "Posted Sales Invoice Ext" extends "Posted Sales Invoice" //132[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesInvoiceSubFormPageExtension.al b/PostedSalesInvoiceSubFormPageExtension.al[m
+[1mindex 3437b97..277c93d 100644[m
+[1m--- a/PostedSalesInvoiceSubFormPageExtension.al[m
+[1m+++ b/PostedSalesInvoiceSubFormPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50133 "Posted Sales Inv Subform Ext" extends "Posted Sales Invoice Subform"[m
+[32m+[m[32mpageextension 50133 "Posted Sales Inv Subform Ext" extends "Posted Sales Invoice Subform" //133[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesInvoicesPageExtension.al b/PostedSalesInvoicesPageExtension.al[m
+[1mindex bd73a1e..6390d23 100644[m
+[1m--- a/PostedSalesInvoicesPageExtension.al[m
+[1m+++ b/PostedSalesInvoicesPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50143 "Posted Sales Invoices Ext" extends "Posted Sales Invoices"[m
+[32m+[m[32mpageextension 50143 "Posted Sales Invoices Ext" extends "Posted Sales Invoices" //143[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesShipmentLinesPGExtension.al b/PostedSalesShipmentLinesPGExtension.al[m
+[1mindex df08705..0f859fe 100644[m
+[1m--- a/PostedSalesShipmentLinesPGExtension.al[m
+[1m+++ b/PostedSalesShipmentLinesPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50180 "PstdSalesShptLines Ext" extends "Posted Sales Shipment Lines"[m
+[32m+[m[32mpageextension 50180 "PstdSalesShptLines Ext" extends "Posted Sales Shipment Lines" //525[m
+ {[m
+     Caption = 'Posted Sales Shipment Lines (Ext)';[m
+ [m
+[1mdiff --git a/PostedSalesShipmentPageExtension.al b/PostedSalesShipmentPageExtension.al[m
+[1mindex 3ff1277..99bf722 100644[m
+[1m--- a/PostedSalesShipmentPageExtension.al[m
+[1m+++ b/PostedSalesShipmentPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50130 "Posted Sales Shipment Ext" extends "Posted Sales Shipment"[m
+[32m+[m[32mpageextension 50130 "Posted Sales Shipment Ext" extends "Posted Sales Shipment" //130[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesShipmentsPageExtension.al b/PostedSalesShipmentsPageExtension.al[m
+[1mindex efba532..0825fd3 100644[m
+[1m--- a/PostedSalesShipmentsPageExtension.al[m
+[1m+++ b/PostedSalesShipmentsPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50142 "Posted Sales Shipments Ext" extends "Posted Sales Shipments"[m
+[32m+[m[32mpageextension 50142 "Posted Sales Shipments Ext" extends "Posted Sales Shipments" //142[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PostedSalesShptSubformPageExtension.al b/PostedSalesShptSubformPageExtension.al[m
+[1mindex 20b47f6..6e06207 100644[m
+[1m--- a/PostedSalesShptSubformPageExtension.al[m
+[1m+++ b/PostedSalesShptSubformPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50131 "Posted Sales Shpt Subform Ext" extends "Posted Sales Shpt. Subform"[m
+[32m+[m[32mpageextension 50131 "Posted Sales Shpt Subform Ext" extends "Posted Sales Shpt. Subform" //131[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/Promo Code LookupPGExtension.al b/Promo Code LookupPGExtension.al[m
+[1mindex 10d289f..b133d6f 100644[m
+[1m--- a/Promo Code LookupPGExtension.al[m	
+[1m+++ b/Promo Code LookupPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50166 "Promo Code Lookup Ext" extends "Promo Code Lookup"[m
+[32m+[m[32mpageextension 50166 "Promo Code Lookup Ext" extends "Promo Code Lookup" //50166[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/Promo ItemsPGExtension.al b/Promo ItemsPGExtension.al[m
+[1mindex 12a3b67..6859560 100644[m
+[1m--- a/Promo ItemsPGExtension.al[m	
+[1m+++ b/Promo ItemsPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50168 "Promo Items Ext" extends "Promo Items"[m
+[32m+[m[32mpageextension 50168 "Promo Items Ext" extends "Promo Items" //50161[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PromoCodePGExtension.al b/PromoCodePGExtension.al[m
+[1mindex 9d38b4c..7919fed 100644[m
+[1m--- a/PromoCodePGExtension.al[m
+[1m+++ b/PromoCodePGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50160 "Promo Code Ext" extends "Promo Code"[m
+[32m+[m[32mpageextension 50160 "Promo Code Ext" extends "Promo Code" //50160[m
+ {[m
+     // If your base page name is different (e.g., 50160 "promo code"),[m
+     // change the extends target string accordingly.[m
+[1mdiff --git a/PromoCodes.al b/PromoCodes.al[m
+[1mindex a291a38..7819c59 100644[m
+[1m--- a/PromoCodes.al[m
+[1m+++ b/PromoCodes.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50162 "Promo Codes Ext" extends "Promo Codes"[m
+[32m+[m[32mpageextension 50162 "Promo Codes Ext" extends "Promo Codes" //50160[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/PromoItemsSubPage.al b/PromoItemsSubPage.al[m
+[1mindex aaf2bc6..c880318 100644[m
+[1m--- a/PromoItemsSubPage.al[m
+[1m+++ b/PromoItemsSubPage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50165 "Promo Items SubPage Ext" extends "Promo Items SubPage"[m
+[32m+[m[32mpageextension 50165 "Promo Items SubPage Ext" extends "Promo Items SubPage" //50161[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/Purchase Order ListPGExtension.al b/Purchase Order ListPGExtension.al[m
+[1mindex 748be88..6cf1669 100644[m
+[1m--- a/Purchase Order ListPGExtension.al[m	
+[1m+++ b/Purchase Order ListPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50262 "PurchaseOrderList Ext" extends "Purchase Order List"[m
+[32m+[m[32mpageextension 50262 "PurchaseOrderList Ext" extends "Purchase Order List" //9307[m
+ {[m
+     Caption = 'Purchase Order List (Ext)';[m
+ [m
+[1mdiff --git a/PurchaseHeader.EDIExt.al b/PurchaseHeader.EDIExt.al[m
+[1mindex 85ffc62..e1ebea5 100644[m
+[1m--- a/PurchaseHeader.EDIExt.al[m
+[1m+++ b/PurchaseHeader.EDIExt.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50651 "Purchase Header EDI Ext" extends "Purchase Header"[m
+[32m+[m[32mtableextension 50651 "Purchase Header EDI Ext" extends "Purchase Header" //50[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/PurchaseLinePGExtension.al b/PurchaseLinePGExtension.al[m
+[1mindex 441a345..28dd2a4 100644[m
+[1m--- a/PurchaseLinePGExtension.al[m
+[1m+++ b/PurchaseLinePGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50172 "Purchase Lines Ext" extends "Purchase Lines"[m
+[32m+[m[32mpageextension 50172 "Purchase Lines Ext" extends "Purchase Lines" //518[m
+ {[m
+     Caption = 'Purchase Lines (Ext)';[m
+ [m
+[1mdiff --git a/PurchaseListPageExtension.al b/PurchaseListPageExtension.al[m
+[1mindex ed8b7ee..1ccff3b 100644[m
+[1m--- a/PurchaseListPageExtension.al[m
+[1m+++ b/PurchaseListPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50101 "Purchase List Ext" extends "Purchase List"[m
+[32m+[m[32mpageextension 50101 "Purchase List Ext" extends "Purchase List" //53[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/PurchaseOrderPageExtension.al b/PurchaseOrderPageExtension.al[m
+[1mindex a94d0af..79437ae 100644[m
+[1m--- a/PurchaseOrderPageExtension.al[m
+[1m+++ b/PurchaseOrderPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50233 "Purchase Order Ext" extends "Purchase Order"[m
+[32m+[m[32mpageextension 50233 "Purchase Order Ext" extends "Purchase Order" //50[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/PurchaseOrderSubFormPageExtension.al b/PurchaseOrderSubFormPageExtension.al[m
+[1mindex 0174a09..836484d 100644[m
+[1m--- a/PurchaseOrderSubFormPageExtension.al[m
+[1m+++ b/PurchaseOrderSubFormPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50102 "Purchase Order Subform Ext" extends "Purchase Order Subform"[m
+[32m+[m[32mpageextension 50102 "Purchase Order Subform Ext" extends "Purchase Order Subform"  //54[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/RegionPGExtension.al b/RegionPGExtension.al[m
+[1mindex 06da611..096d78a 100644[m
+[1m--- a/RegionPGExtension.al[m
+[1m+++ b/RegionPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50037 "RegionExt" extends 500[m
+[32m+[m[32mpageextension 50037 "RegionExt" extends 500 //50036[m
+ {[m
+     // No layout changes — the base page already has:[m
+     // Fields: Code, Description[m
+[1mdiff --git a/ReportCountryReg.al b/ReportCountryReg.al[m
+[1mindex be6dff8..cb7f915 100644[m
+[1m--- a/ReportCountryReg.al[m
+[1m+++ b/ReportCountryReg.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50007 "Create Country Registration"[m
+[32m+[m[32mreport 50007 "Create Country Registration" //50007[m
+ {[m
+     Caption = 'Create Country Registration';[m
+     UsageCategory = Tasks;[m
+[1mdiff --git a/Report_AMSCertificate.al b/Report_AMSCertificate.al[m
+[1mindex f6fdc0e..49eede2 100644[m
+[1m--- a/Report_AMSCertificate.al[m
+[1m+++ b/Report_AMSCertificate.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50970 "AMS Certificate (Word)"[m
+[32m+[m[32mreport 50970 "AMS Certificate (Word)" //50045[m
+ {[m
+     Caption = 'AMS Certificate';[m
+     UsageCategory = ReportsAndAnalysis;[m
+[1mdiff --git a/ReqWorksheetPageExtension.al b/ReqWorksheetPageExtension.al[m
+[1mindex e2e9302..8df7200 100644[m
+[1m--- a/ReqWorksheetPageExtension.al[m
+[1m+++ b/ReqWorksheetPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50991 "ReqWorksheet Ext_50991" extends "Req. Worksheet"[m
+[32m+[m[32mpageextension 50991 "ReqWorksheet Ext_50991" extends "Req. Worksheet" //291[m
+ {[m
+     actions[m
+     {[m
+[1mdiff --git a/Required Customer ResourcesPGExtension.al b/Required Customer ResourcesPGExtension.al[m
+[1mindex c4436d3..f70f866 100644[m
+[1m--- a/Required Customer ResourcesPGExtension.al[m	
+[1m+++ b/Required Customer ResourcesPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50040 "Required CustomerResourcesExt" extends "Required Customer Resources"[m
+[32m+[m[32mpageextension 50040 "Required CustomerResourcesExt" extends "Required Customer Resources" //50004[m
+ {[m
+     // No layout changes to avoid "control already defined" errors.[m
+ [m
+[1mdiff --git a/ReservationEntriesPGExtension.al b/ReservationEntriesPGExtension.al[m
+[1mindex e2c6d70..3396d52 100644[m
+[1m--- a/ReservationEntriesPGExtension.al[m
+[1m+++ b/ReservationEntriesPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50170 "Reservation Entries Ext" extends "Reservation Entries"[m
+[32m+[m[32mpageextension 50170 "Reservation Entries Ext" extends "Reservation Entries" //497[m
+ {[m
+     Caption = 'Reservation Entries (Ext)';[m
+ [m
+[1mdiff --git a/SLHPage.al b/SLHPage.al[m
+[1mindex f8d4232..3d728da 100644[m
+[1m--- a/SLHPage.al[m
+[1m+++ b/SLHPage.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50113 "Sales Line History"[m
+[32m+[m[32mpage 50113 "Sales Line History" //50113[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Sales Line History";[m
+[1mdiff --git a/SOSubformPageExtension.al b/SOSubformPageExtension.al[m
+[1mindex eb645ba..ec06f3c 100644[m
+[1m--- a/SOSubformPageExtension.al[m
+[1m+++ b/SOSubformPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50122 "SalesOrderSubformExt" extends "Sales Order Subform"[m
+[32m+[m[32mpageextension 50122 "SalesOrderSubformExt" extends "Sales Order Subform" //46[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Sales Line HistoryPGExtension.al b/Sales Line HistoryPGExtension.al[m
+[1mindex ab6af7c..d069422 100644[m
+[1m--- a/Sales Line HistoryPGExtension.al[m	
+[1m+++ b/Sales Line HistoryPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50114 "Sales Line History Ext" extends "Sales Line History"[m
+[32m+[m[32mpageextension 50114 "Sales Line History Ext" extends "Sales Line History" //50113[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Sales Order ListPGExtension.al b/Sales Order ListPGExtension.al[m
+[1mindex bd4a8cd..4484bf3 100644[m
+[1m--- a/Sales Order ListPGExtension.al[m	
+[1m+++ b/Sales Order ListPGExtension.al[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50261 "SalesOrderList Ext" extends "Sales Order List"[m
+[32m+[m[32mpageextension 50261 "SalesOrderList Ext" extends "Sales Order List" //9305[m
+ {[m
+     Caption = 'Sales Order List (Ext)';[m
+ [m
+[1mdiff --git a/SalesCrMemoSubformPageExtension.al b/SalesCrMemoSubformPageExtension.al[m
+[1mindex 0f88911..c49e43f 100644[m
+[1m--- a/SalesCrMemoSubformPageExtension.al[m
+[1m+++ b/SalesCrMemoSubformPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50104 "Sales CrMemo Subform Ext" extends "Sales Cr. Memo Subform"[m
+[32m+[m[32mpageextension 50104 "Sales CrMemo Subform Ext" extends "Sales Cr. Memo Subform" //96[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/SalesCreditMemoPageExtension.al b/SalesCreditMemoPageExtension.al[m
+[1mindex b4cec52..a68610c 100644[m
+[1m--- a/SalesCreditMemoPageExtension.al[m
+[1m+++ b/SalesCreditMemoPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50744 "Sales Credit Memo Ext" extends "Sales Credit Memo"[m
+[32m+[m[32mpageextension 50744 "Sales Credit Memo Ext" extends "Sales Credit Memo" //44[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/SalesInvoicePageExtension.al b/SalesInvoicePageExtension.al[m
+[1mindex cd8c4e5..38701d6 100644[m
+[1m--- a/SalesInvoicePageExtension.al[m
+[1m+++ b/SalesInvoicePageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50743 "Sales Invoice Ext" extends "Sales Invoice"[m
+[32m+[m[32mpageextension 50743 "Sales Invoice Ext" extends "Sales Invoice" //43[m
+ {[m
+     // No layout changes included to avoid duplicate-field conflicts.[m
+ [m
+[1mdiff --git a/SalesLinePageExtension.al b/SalesLinePageExtension.al[m
+[1mindex 22e7d5f..95e1a6d 100644[m
+[1m--- a/SalesLinePageExtension.al[m
+[1m+++ b/SalesLinePageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50171 "Sales Lines Ext" extends "Sales Lines"[m
+[32m+[m[32mpageextension 50171 "Sales Lines Ext" extends "Sales Lines" //516[m
+ {[m
+     Caption = 'Sales Lines (Ext)';[m
+ [m
+[1mdiff --git a/SalesOrderAMsReport.al b/SalesOrderAMsReport.al[m
+[1mindex 78816bf..9088e45 100644[m
+[1m--- a/SalesOrderAMsReport.al[m
+[1m+++ b/SalesOrderAMsReport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-report 50045 "Sales Order AMS Certificate"[m
+[32m+[m[32mreport 50045 "Sales Order AMS Certificate" //50045[m
+ {[m
+     Caption = 'Sales Order AMS Certificate';[m
+     ApplicationArea = All;[m
+[1mdiff --git a/SalesOrderPageExtension.al b/SalesOrderPageExtension.al[m
+[1mindex 869c8cc..6bcbfef 100644[m
+[1m--- a/SalesOrderPageExtension.al[m
+[1m+++ b/SalesOrderPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50742 "Sales Order Ext" extends "Sales Order"[m
+[32m+[m[32mpageextension 50742 "Sales Order Ext" extends "Sales Order" //42[m
+ {[m
+     // No layout changes included here.[m
+ [m
+[1mdiff --git a/SalesOrderStatisticsPGExtension.al b/SalesOrderStatisticsPGExtension.al[m
+[1mindex c92e4e7..c423d6b 100644[m
+[1m--- a/SalesOrderStatisticsPGExtension.al[m
+[1m+++ b/SalesOrderStatisticsPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50042 "SO Stats Caption Ext" extends "Sales Order Statistics"[m
+[32m+[m[32mpageextension 50042 "SO Stats Caption Ext" extends "Sales Order Statistics" //402[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/SalesReceivablesSetupPGExtension.al b/SalesReceivablesSetupPGExtension.al[m
+[1mindex 78f286c..d887e42 100644[m
+[1m--- a/SalesReceivablesSetupPGExtension.al[m
+[1m+++ b/SalesReceivablesSetupPGExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50059 "S&R Setup Ext" extends "Sales & Receivables Setup"[m
+[32m+[m[32mpageextension 50059 "S&R Setup Ext" extends "Sales & Receivables Setup" //459[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/SendEDIPO.al b/SendEDIPO.al[m
+[1mindex 1fa517d..c16c8ab 100644[m
+[1m--- a/SendEDIPO.al[m
+[1m+++ b/SendEDIPO.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-codeunit 53745 "Send EDI PO"[m
+[32m+[m[32mcodeunit 53745 "Send EDI PO" //7030[m
+ {[m
+     // Minimal stub used by the Purchase Order page action.[m
+     // No dependencies beyond standard "Purchase Header".[m
+[1mdiff --git a/ShipToAddressPageExtension.al b/ShipToAddressPageExtension.al[m
+[1mindex 27758de..027937b 100644[m
+[1m--- a/ShipToAddressPageExtension.al[m
+[1m+++ b/ShipToAddressPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50192 "ShipToAddress Ext" extends "Ship-to Address"[m
+[32m+[m[32mpageextension 50192 "ShipToAddress Ext" extends "Ship-to Address" //300[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Table50001.al b/Table50001.al[m
+[1mindex ddae361..4434a98 100644[m
+[1m--- a/Table50001.al[m
+[1m+++ b/Table50001.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50001 "Brand Category"[m
+[32m+[m[32mtable 50001 "Brand Category" //50001[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50002.al b/Table50002.al[m
+[1mindex e394577..cb13ad7 100644[m
+[1m--- a/Table50002.al[m
+[1m+++ b/Table50002.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50002 "Required Customer Resource"[m
+[32m+[m[32mtable 50002 "Required Customer Resource" //50002[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50003.al b/Table50003.al[m
+[1mindex df5dc66..0c6cebe 100644[m
+[1m--- a/Table50003.al[m
+[1m+++ b/Table50003.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50003 "Country Registration"[m
+[32m+[m[32mtable 50003 "Country Registration" //50003[m
+ {[m
+     Caption = 'Country Registration';[m
+     DataClassification = ToBeClassified;[m
+[1mdiff --git a/Table50004.al b/Table50004.al[m
+[1mindex 6602bcf..5c08fbb 100644[m
+[1m--- a/Table50004.al[m
+[1m+++ b/Table50004.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50004 "Sales Line Brand Factbox"[m
+[32m+[m[32mtable 50004 "Sales Line Brand Factbox" //50004[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50005.al b/Table50005.al[m
+[1mindex 9133288..07b5cf2 100644[m
+[1m--- a/Table50005.al[m
+[1m+++ b/Table50005.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50005 "Sales Invoice Brand FactBox"[m
+[32m+[m[32mtable 50005 "Sales Invoice Brand FactBox" //50005[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50006.al b/Table50006.al[m
+[1mindex ea9f4f1..a86247c 100644[m
+[1m--- a/Table50006.al[m
+[1m+++ b/Table50006.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50006 "Sales Shipment Part"[m
+[32m+[m[32mtable 50006 "Sales Shipment Part" //50006[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50007.al b/Table50007.al[m
+[1mindex 21ed9f0..0954529 100644[m
+[1m--- a/Table50007.al[m
+[1m+++ b/Table50007.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50007 "Sales Shipment Totals"[m
+[32m+[m[32mtable 50007 "Sales Shipment Totals" //50007[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50008.al b/Table50008.al[m
+[1mindex 82cfd0f..afa2136 100644[m
+[1m--- a/Table50008.al[m
+[1m+++ b/Table50008.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50008 "Aged AR Part"[m
+[32m+[m[32mtable 50008 "Aged AR Part" //50008[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50009.al b/Table50009.al[m
+[1mindex 6c5c260..e6f15dd 100644[m
+[1m--- a/Table50009.al[m
+[1m+++ b/Table50009.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50009 "Aged AR Totals Enabled"[m
+[32m+[m[32mtable 50009 "Aged AR Totals Enabled" //50009[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50010.al b/Table50010.al[m
+[1mindex 2156861..34fc7cc 100644[m
+[1m--- a/Table50010.al[m
+[1m+++ b/Table50010.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50010 "Brand Shipment Part"[m
+[32m+[m[32mtable 50010 "Brand Shipment Part" //50010[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50011.al b/Table50011.al[m
+[1mindex 8c6b718..c781d47 100644[m
+[1m--- a/Table50011.al[m
+[1m+++ b/Table50011.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50011 "Brand Shipment Totals Part"[m
+[32m+[m[32mtable 50011 "Brand Shipment Totals Part" //50011[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50012.al b/Table50012.al[m
+[1mindex ceb0eeb..3d429b7 100644[m
+[1m--- a/Table50012.al[m
+[1m+++ b/Table50012.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50012 "Aged AP Part"[m
+[32m+[m[32mtable 50012 "Aged AP Part" //50012[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50013.al b/Table50013.al[m
+[1mindex 6fbec52..7495333 100644[m
+[1m--- a/Table50013.al[m
+[1m+++ b/Table50013.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50013 "Aged AP Totals"[m
+[32m+[m[32mtable 50013 "Aged AP Totals" //50013[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50014.al b/Table50014.al[m
+[1mindex 4d1ec5c..18e0b8b 100644[m
+[1m--- a/Table50014.al[m
+[1m+++ b/Table50014.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50014 "Lot Availability"[m
+[32m+[m[32mtable 50014 "Lot Availability" //50014[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50015.al b/Table50015.al[m
+[1mindex 7008c1e..c0cf13e 100644[m
+[1m--- a/Table50015.al[m
+[1m+++ b/Table50015.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50015 "Credit Returns Part"[m
+[32m+[m[32mtable 50015 "Credit Returns Part" //50015[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50016.al b/Table50016.al[m
+[1mindex 9bc5115..96e422b 100644[m
+[1m--- a/Table50016.al[m
+[1m+++ b/Table50016.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50016 "Customer Statistics Part"[m
+[32m+[m[32mtable 50016 "Customer Statistics Part" //50016[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50017.al b/Table50017.al[m
+[1mindex 394379b..f55c686 100644[m
+[1m--- a/Table50017.al[m
+[1m+++ b/Table50017.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50017 "Customer Sales Part"[m
+[32m+[m[32mtable 50017 "Customer Sales Part" //50017[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50018.al b/Table50018.al[m
+[1mindex 903b3b6..ca1c7fb 100644[m
+[1m--- a/Table50018.al[m
+[1m+++ b/Table50018.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50018 "Customer Sales Summary Buffer"[m
+[32m+[m[32mtable 50018 "Customer Sales Summary Buffer" //50018[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50019.al b/Table50019.al[m
+[1mindex 7478fd5..f5233f7 100644[m
+[1m--- a/Table50019.al[m
+[1m+++ b/Table50019.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50019 "Item Cost Part"[m
+[32m+[m[32mtable 50019 "Item Cost Part" //50019[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50020.al b/Table50020.al[m
+[1mindex fc99e39..8937cd6 100644[m
+[1m--- a/Table50020.al[m
+[1m+++ b/Table50020.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50020 "Brand by SO"[m
+[32m+[m[32mtable 50020 "Brand by SO" //50020[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50021.al b/Table50021.al[m
+[1mindex 3fa5d2c..c98ad6f 100644[m
+[1m--- a/Table50021.al[m
+[1m+++ b/Table50021.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50021 "Case Sales by Customer Part"[m
+[32m+[m[32mtable 50021 "Case Sales by Customer Part" //50021[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50022.al b/Table50022.al[m
+[1mindex 44338fe..e01c20f 100644[m
+[1m--- a/Table50022.al[m
+[1m+++ b/Table50022.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50022 "Brand Case Sales by Cust Part"[m
+[32m+[m[32mtable 50022 "Brand Case Sales by Cust Part" //50022[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50023.al b/Table50023.al[m
+[1mindex 0fdfb02..c205470 100644[m
+[1m--- a/Table50023.al[m
+[1m+++ b/Table50023.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50023 "Regions"[m
+[32m+[m[32mtable 50023 "Regions" //50023[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50024.al b/Table50024.al[m
+[1mindex 4093f47..3c65c36 100644[m
+[1m--- a/Table50024.al[m
+[1m+++ b/Table50024.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50024 "Export Document Header Enabled"[m
+[32m+[m[32mtable 50024 "Export Document Header Enabled" //50024[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50025.al b/Table50025.al[m
+[1mindex 9e83972..13c0661 100644[m
+[1m--- a/Table50025.al[m
+[1m+++ b/Table50025.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50025 "Export Document Lines"[m
+[32m+[m[32mtable 50025 "Export Document Lines" //50025[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50026.al b/Table50026.al[m
+[1mindex 6279e97..e0bd576 100644[m
+[1m--- a/Table50026.al[m
+[1m+++ b/Table50026.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50026 "Brand Item Part"[m
+[32m+[m[32mtable 50026 "Brand Item Part" //50026[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50027.al b/Table50027.al[m
+[1mindex 77e598b..666bafa 100644[m
+[1m--- a/Table50027.al[m
+[1m+++ b/Table50027.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50027 "Case Sales by Cust Part Totals"[m
+[32m+[m[32mtable 50027 "Case Sales by Cust Part Totals" //50027[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50028.al b/Table50028.al[m
+[1mindex c0da706..aa60b01 100644[m
+[1m--- a/Table50028.al[m
+[1m+++ b/Table50028.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50028 "Item Sales MOQ"[m
+[32m+[m[32mtable 50028 "Item Sales MOQ" //50028[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50029.al b/Table50029.al[m
+[1mindex ca9433b..70e20d4 100644[m
+[1m--- a/Table50029.al[m
+[1m+++ b/Table50029.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50029 "Country Registration Detail"[m
+[32m+[m[32mtable 50029 "Country Registration Detail" //50029[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50031.al b/Table50031.al[m
+[1mindex c8c897a..53ddf32 100644[m
+[1m--- a/Table50031.al[m
+[1m+++ b/Table50031.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50031 "Purchase & Sales Order"[m
+[32m+[m[32mtable 50031 "Purchase & Sales Order" //50031[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50032.al b/Table50032.al[m
+[1mindex 751c166..1a8215d 100644[m
+[1m--- a/Table50032.al[m
+[1m+++ b/Table50032.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50032 "Promo Line Filter"[m
+[32m+[m[32mtable 50032 "Promo Line Filter" //50032[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50033.al b/Table50033.al[m
+[1mindex 1ce7c4c..17df56b 100644[m
+[1m--- a/Table50033.al[m
+[1m+++ b/Table50033.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50033 "Arbiac Labels"[m
+[32m+[m[32mtable 50033 "Arbiac Labels" //50033[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50034.al b/Table50034.al[m
+[1mindex 75f16cf..4e5de74 100644[m
+[1m--- a/Table50034.al[m
+[1m+++ b/Table50034.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50034 "Salesperson by Date"[m
+[32m+[m[32mtable 50034 "Salesperson by Date" //50034[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50035.al b/Table50035.al[m
+[1mindex a2918af..03008e9 100644[m
+[1m--- a/Table50035.al[m
+[1m+++ b/Table50035.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50035 "Promo Code"[m
+[32m+[m[32mtable 50035 "Promo Code" //50035[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50036.al b/Table50036.al[m
+[1mindex cd1ca09..fc62dcf 100644[m
+[1m--- a/Table50036.al[m
+[1m+++ b/Table50036.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50036 "Promo Line"[m
+[32m+[m[32mtable 50036 "Promo Line" //50036[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50037.al b/Table50037.al[m
+[1mindex 0124212..d87850d 100644[m
+[1m--- a/Table50037.al[m
+[1m+++ b/Table50037.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50037 "EDI Transaction Header"[m
+[32m+[m[32mtable 50037 "EDI Transaction Header" //50037[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50038.al b/Table50038.al[m
+[1mindex fa6f869..7a0bec3 100644[m
+[1m--- a/Table50038.al[m
+[1m+++ b/Table50038.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50038 "EDI Transaction Line"[m
+[32m+[m[32mtable 50038 "EDI Transaction Line" //50038[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50039.al b/Table50039.al[m
+[1mindex d22e252..ddd7506 100644[m
+[1m--- a/Table50039.al[m
+[1m+++ b/Table50039.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50039 "Sales Line History"[m
+[32m+[m[32mtable 50039 "Sales Line History" //50039[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50040.al b/Table50040.al[m
+[1mindex ac3aa4b..2a7f294 100644[m
+[1m--- a/Table50040.al[m
+[1m+++ b/Table50040.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50040 "Sales Line History Lot Enabled"[m
+[32m+[m[32mtable 50040 "Sales Line History Lot Enabled" //50040[m
+ {[m
+     DataClassification = ToBeClassified;[m
+ [m
+[1mdiff --git a/Table50374.al b/Table50374.al[m
+[1mindex b5cfd2f..a808c51 100644[m
+[1m--- a/Table50374.al[m
+[1m+++ b/Table50374.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50374 "Order Off Invoice Allowance"[m
+[32m+[m[32mtable 50374 "Order Off Invoice Allowance" //50374[m
+ {[m
+     DataClassification = CustomerContent;[m
+ [m
+[1mdiff --git a/TableExt50061_PurchPayablesSetup.al b/TableExt50061_PurchPayablesSetup.al[m
+[1mindex c60e82f..2b60738 100644[m
+[1m--- a/TableExt50061_PurchPayablesSetup.al[m
+[1m+++ b/TableExt50061_PurchPayablesSetup.al[m
+[36m@@ -1,16 +1,16 @@[m
+[31m-tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables Setup"[m
+[32m+[m[32mtableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables Setup" //50061[m
+ {[m
+     fields[m
+     {[m
+         // --- POBO toggles & info ---[m
+         field(50000; "POBO Company"; Boolean)[m
+         {[m
+[31m-            Caption = 'POBO Company';[m
+[32m+[m[32m            Caption = 'Pay on Behalf Of Company';[m
+             DataClassification = CustomerContent;[m
+         }[m
+         field(50001; "POBO Corporate Company Name"; Text[100])[m
+         {[m
+[31m-            Caption = 'POBO Corporate Company Name';[m
+[32m+[m[32m            Caption = 'Pay on Behalf Of Corporate Company Name';[m
+             DataClassification = CustomerContent;[m
+ [m
+             // Lookup from the Company table[m
+[36m@@ -20,7 +20,7 @@[m [mtableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables[m
+         // --- POBO Purchase Journal selection ---[m
+         field(50010; "POBO Purchase Journal Template"; Code[10])[m
+         {[m
+[31m-            Caption = 'POBO Purchase Journal Template';[m
+[32m+[m[32m            Caption = 'Pay on Behalf Of Purchase Journal Template';[m
+             DataClassification = SystemMetadata;[m
+             TableRelation = "Gen. Journal Template".Name WHERE(Type = CONST(Purchases));[m
+ [m
+[36m@@ -33,7 +33,7 @@[m [mtableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables[m
+         }[m
+         field(50011; "POBO Purchase Journal Batch"; Code[10])[m
+         {[m
+[31m-            Caption = 'POBO Purchase Journal Batch';[m
+[32m+[m[32m            Caption = 'Pay on Behalf Of Purchase Journal Batch';[m
+             DataClassification = SystemMetadata;[m
+             TableRelation = "Gen. Journal Batch".Name[m
+                 WHERE("Journal Template Name" = FIELD("POBO Purchase Journal Template"));[m
+[36m@@ -42,7 +42,7 @@[m [mtableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables[m
+         // --- POBO Payment Journal selection ---[m
+         field(50020; "POBO Payment Journal Template"; Code[10])[m
+         {[m
+[31m-            Caption = 'POBO Payment Journal Template';[m
+[32m+[m[32m            Caption = 'Pay on Behalf Of Payment Journal Template';[m
+             DataClassification = SystemMetadata;[m
+             TableRelation = "Gen. Journal Template".Name WHERE(Type = CONST(Payments));[m
+ [m
+[36m@@ -54,7 +54,7 @@[m [mtableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables[m
+         }[m
+         field(50021; "POBO Payment Journal Batch"; Code[10])[m
+         {[m
+[31m-            Caption = 'POBO Payment Journal Batch';[m
+[32m+[m[32m            Caption = 'Pay on Behalf Of Payment Journal Batch';[m
+             DataClassification = SystemMetadata;[m
+             TableRelation = "Gen. Journal Batch".Name[m
+                 WHERE("Journal Template Name" = FIELD("POBO Payment Journal Template"));[m
+[36m@@ -63,7 +63,7 @@[m [mtableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables[m
+         // --- POBO Due To/From Account ---[m
+         field(50030; "POBO Due To/From G/L Account"; Code[20])[m
+         {[m
+[31m-            Caption = 'POBO Due To/From G/L Account';[m
+[32m+[m[32m            Caption = 'Pay on Behalf Of Due To/From G/L Account';[m
+             DataClassification = CustomerContent;[m
+             TableRelation = "G/L Account"."No." WHERE(Blocked = CONST(false));[m
+         }[m
+[1mdiff --git a/TableItemCrossRef.al b/TableItemCrossRef.al[m
+[1mindex f41306a..660f721 100644[m
+[1m--- a/TableItemCrossRef.al[m
+[1m+++ b/TableItemCrossRef.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50050 "Item Cross Reference (Custom)"[m
+[32m+[m[32mtable 50050 "Item Cross Reference (Custom)" //50050[m
+ {[m
+     Caption = 'Item Cross Reference (Custom)';[m
+     DataClassification = CustomerContent;[m
+[1mdiff --git a/UserSetupPageExtension.al b/UserSetupPageExtension.al[m
+[1mindex 4a02ac9..0783087 100644[m
+[1m--- a/UserSetupPageExtension.al[m
+[1m+++ b/UserSetupPageExtension.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-pageextension 50119 "User Setup Ext" extends "User Setup"[m
+[32m+[m[32mpageextension 50119 "User Setup Ext" extends "User Setup" //119[m
+ {[m
+     layout[m
+     {[m
+[1mdiff --git a/Xmlport50003_PurchasePriceImport.al b/Xmlport50003_PurchasePriceImport.al[m
+[1mindex 82600f2..ca00d62 100644[m
+[1m--- a/Xmlport50003_PurchasePriceImport.al[m
+[1m+++ b/Xmlport50003_PurchasePriceImport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50003 "Purchase Price  (Price Lists)"[m
+[32m+[m[32mxmlport 50003 "Purchase Price  (Price Lists)" //50003[m
+ {[m
+     Caption = 'Purchase Price Import (Price Lists)';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50004_PurchasePriceExport_PriceLists.al b/Xmlport50004_PurchasePriceExport_PriceLists.al[m
+[1mindex 0849ab3..8008788 100644[m
+[1m--- a/Xmlport50004_PurchasePriceExport_PriceLists.al[m
+[1m+++ b/Xmlport50004_PurchasePriceExport_PriceLists.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50004 "Purchase Export (Price Lists)"[m
+[32m+[m[32mxmlport 50004 "Purchase Export (Price Lists)" //50004[m
+ {[m
+     Caption = 'Purchase Price Export (Price Lists)';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50006_ImportEdiSoPst.al b/Xmlport50006_ImportEdiSoPst.al[m
+[1mindex 8a57b44..bdab72e 100644[m
+[1m--- a/Xmlport50006_ImportEdiSoPst.al[m
+[1m+++ b/Xmlport50006_ImportEdiSoPst.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50006 "Import EDI Sales Order PST"[m
+[32m+[m[32mxmlport 50006 "Import EDI Sales Order PST" //50006[m
+ {[m
+     Caption = 'Import EDI Sales Order PST';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50007_EDI850PurchaseOrder.al b/Xmlport50007_EDI850PurchaseOrder.al[m
+[1mindex a0521f7..5c83a3d 100644[m
+[1m--- a/Xmlport50007_EDI850PurchaseOrder.al[m
+[1m+++ b/Xmlport50007_EDI850PurchaseOrder.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50007 "EDI 850 Purchase Order"[m
+[32m+[m[32mxmlport 50007 "EDI 850 Purchase Order" //50007[m
+ {[m
+     Caption = 'EDI 850 Purchase Order';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50008_SalesInvoiceExport.al b/Xmlport50008_SalesInvoiceExport.al[m
+[1mindex 7aa2dad..09dee7c 100644[m
+[1m--- a/Xmlport50008_SalesInvoiceExport.al[m
+[1m+++ b/Xmlport50008_SalesInvoiceExport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50008 "Sales Invoice Export"[m
+[32m+[m[32mxmlport 50008 "Sales Invoice Export" //50008[m
+ {[m
+     Caption = 'Sales Invoice Export';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50009_ImportEdiSalesOrder.al b/Xmlport50009_ImportEdiSalesOrder.al[m
+[1mindex 28a653e..345e4d7 100644[m
+[1m--- a/Xmlport50009_ImportEdiSalesOrder.al[m
+[1m+++ b/Xmlport50009_ImportEdiSalesOrder.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50009 "Import EDI Sales Order"[m
+[32m+[m[32mxmlport 50009 "Import EDI Sales Order" //50009[m
+ {[m
+     Caption = 'Import EDI Sales Order';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50010_ImportEdiSalesOrderDed.al b/Xmlport50010_ImportEdiSalesOrderDed.al[m
+[1mindex b0c01f8..dde6715 100644[m
+[1m--- a/Xmlport50010_ImportEdiSalesOrderDed.al[m
+[1m+++ b/Xmlport50010_ImportEdiSalesOrderDed.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50010 "Import EDI Sales Order Ded"[m
+[32m+[m[32mxmlport 50010 "Import EDI Sales Order Ded" //50010[m
+ {[m
+     Caption = 'Import EDI Sales Order Ded';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50014_EDI856_ShipNotice.al b/Xmlport50014_EDI856_ShipNotice.al[m
+[1mindex ab6f419..3e666d0 100644[m
+[1m--- a/Xmlport50014_EDI856_ShipNotice.al[m
+[1m+++ b/Xmlport50014_EDI856_ShipNotice.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50014 "EDI 856 Ship Notice/Manifest"[m
+[32m+[m[32mxmlport 50014 "EDI 856 Ship Notice/Manifest" //50014[m
+ {[m
+     Caption = 'EDI 856 Ship Notice/Manifest';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50015_Edi855Acknowledgement.al b/Xmlport50015_Edi855Acknowledgement.al[m
+[1mindex f317fed..36a30be 100644[m
+[1m--- a/Xmlport50015_Edi855Acknowledgement.al[m
+[1m+++ b/Xmlport50015_Edi855Acknowledgement.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50015 "EDI 855 Acknowledgement"[m
+[32m+[m[32mxmlport 50015 "EDI 855 Acknowledgement" //50015[m
+ {[m
+     Caption = 'EDI 855 Acknowledgement';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50016_Edi850_PurchaseOrder_101Y.al b/Xmlport50016_Edi850_PurchaseOrder_101Y.al[m
+[1mindex d019e4b..36984cc 100644[m
+[1m--- a/Xmlport50016_Edi850_PurchaseOrder_101Y.al[m
+[1m+++ b/Xmlport50016_Edi850_PurchaseOrder_101Y.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50016 "EDI 850 Purchase Order v 1.01Y"[m
+[32m+[m[32mxmlport 50016 "EDI 850 Purchase Order v 1.01Y" //50016[m
+ {[m
+     Caption = 'EDI 850 Purchase Order v 1.01Y';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50017_EDI855_Ack_101Y.al b/Xmlport50017_EDI855_Ack_101Y.al[m
+[1mindex 5f01cc2..f158b9e 100644[m
+[1m--- a/Xmlport50017_EDI855_Ack_101Y.al[m
+[1m+++ b/Xmlport50017_EDI855_Ack_101Y.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50117 "EDI 855 Ack. v 1.01Y"[m
+[32m+[m[32mxmlport 50117 "EDI 855 Ack. v 1.01Y" //50017[m
+ {[m
+     Caption = 'EDI 855 Ack. v 1.01Y';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50018_EDI856_ShipNotice_101Y.al b/Xmlport50018_EDI856_ShipNotice_101Y.al[m
+[1mindex 51f4e9c..ea86011 100644[m
+[1m--- a/Xmlport50018_EDI856_ShipNotice_101Y.al[m
+[1m+++ b/Xmlport50018_EDI856_ShipNotice_101Y.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50118 "EDI 856 Ship Not./Man. v.1.01Y"[m
+[32m+[m[32mxmlport 50118 "EDI 856 Ship Not./Man. v.1.01Y" //50018[m
+ {[m
+     Caption = 'EDI 856 Ship Not./Man. v.1.01Y';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50018_Edi856ShipNotice.al b/Xmlport50018_Edi856ShipNotice.al[m
+[1mindex 130a85d..79f1905 100644[m
+[1m--- a/Xmlport50018_Edi856ShipNotice.al[m
+[1m+++ b/Xmlport50018_Edi856ShipNotice.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50018 "EDI 856 Ship Notice"[m
+[32m+[m[32mxmlport 50018 "EDI 856 Ship Notice" //50014[m
+ {[m
+     Caption = 'EDI 856 Ship Notice';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50019_ImportEdiSalesOrderNW.al b/Xmlport50019_ImportEdiSalesOrderNW.al[m
+[1mindex 79f6c85..6a9be59 100644[m
+[1m--- a/Xmlport50019_ImportEdiSalesOrderNW.al[m
+[1m+++ b/Xmlport50019_ImportEdiSalesOrderNW.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50019 "Import EDI Sales Order NW"[m
+[32m+[m[32mxmlport 50019 "Import EDI Sales Order NW" //50019[m
+ {[m
+     Caption = 'Import EDI Sales Order NW';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50021_ImportEdiSalesOrderOFU.al b/Xmlport50021_ImportEdiSalesOrderOFU.al[m
+[1mindex 6446db3..1eb24c4 100644[m
+[1m--- a/Xmlport50021_ImportEdiSalesOrderOFU.al[m
+[1m+++ b/Xmlport50021_ImportEdiSalesOrderOFU.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50021 "Import EDI Sales Order OFU"[m
+[32m+[m[32mxmlport 50021 "Import EDI Sales Order OFU" //50021[m
+ {[m
+     Caption = 'Import EDI Sales Order OFU';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50022_ImportSalesOrderFile.al b/Xmlport50022_ImportSalesOrderFile.al[m
+[1mindex 8267c08..d15e68f 100644[m
+[1m--- a/Xmlport50022_ImportSalesOrderFile.al[m
+[1m+++ b/Xmlport50022_ImportSalesOrderFile.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50022 "Import Sales Order File"[m
+[32m+[m[32mxmlport 50022 "Import Sales Order File" //50022[m
+ {[m
+     Caption = 'Import Sales Order File';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50023_SalesInvoiceExportCUL.al b/Xmlport50023_SalesInvoiceExportCUL.al[m
+[1mindex bfc9fd1..dca5ba6 100644[m
+[1m--- a/Xmlport50023_SalesInvoiceExportCUL.al[m
+[1m+++ b/Xmlport50023_SalesInvoiceExportCUL.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50023 "Sales Invoice Export CUL_"[m
+[32m+[m[32mxmlport 50023 "Sales Invoice Export CUL_" //50023[m
+ {[m
+     Caption = 'Sales Invoice Export CUL_';[m
+     Direction = Export;[m
+[1mdiff --git a/Xmlport50024_ImportPO810.al b/Xmlport50024_ImportPO810.al[m
+[1mindex 3e643f1..7d8cee6 100644[m
+[1m--- a/Xmlport50024_ImportPO810.al[m
+[1m+++ b/Xmlport50024_ImportPO810.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50024 "Import PO810"[m
+[32m+[m[32mxmlport 50024 "Import PO810" //50024[m
+ {[m
+     Caption = 'Import PO810';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50025_MicroStepsImport.al b/Xmlport50025_MicroStepsImport.al[m
+[1mindex 74d5fdb..31f3c9b 100644[m
+[1m--- a/Xmlport50025_MicroStepsImport.al[m
+[1m+++ b/Xmlport50025_MicroStepsImport.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50025 "Micro Steps Import"[m
+[32m+[m[32mxmlport 50025 "Micro Steps Import" //50025[m
+ {[m
+     Caption = 'Micro Steps Import';[m
+     Direction = Import;[m
+[1mdiff --git a/Xmlport50026_ImportPO810_AllowPerCS.al b/Xmlport50026_ImportPO810_AllowPerCS.al[m
+[1mindex 5baae78..7f04dc6 100644[m
+[1m--- a/Xmlport50026_ImportPO810_AllowPerCS.al[m
+[1m+++ b/Xmlport50026_ImportPO810_AllowPerCS.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-xmlport 50026 "Import PO810 W/ Allow. Per CS"[m
+[32m+[m[32mxmlport 50026 "Import PO810 W/ Allow. Per CS" //50026[m
+ {[m
+     Caption = 'Import PO810 W/ Allow. Per CS';[m
+     Direction = Import;[m
+[1mdiff --git a/app.json b/app.json[m
+[1mindex 6008bc9..fd4b575 100644[m
+[1m--- a/app.json[m
+[1m+++ b/app.json[m
+[36m@@ -2,7 +2,7 @@[m
+   "id": "f1deaf6b-765f-4324-9681-8a7bcf1a3c08",[m
+   "name": "GeneratedProject3",[m
+   "publisher": "Default Publisher",[m
+[31m-  "version": "1.0.0.7",[m
+[32m+[m[32m  "version": "1.0.0.8",[m
+   "brief": "",[m
+   "description": "",[m
+   "privacyStatement": "",[m
+[36m@@ -17,7 +17,7 @@[m
+   "idRanges": [[m
+     {[m
+       "from": 50000,[m
+[31m-      "to": 57500[m
+[32m+[m[32m      "to": 59000[m
+     }[m
+   ],[m
+   "resourceExposurePolicy": {[m
+[1mdiff --git a/extension110.al b/extension110.al[m
+[1mindex f746e25..5bcb9dc 100644[m
+[1m--- a/extension110.al[m
+[1m+++ b/extension110.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50110 "Sales Shipment Header Ext" extends "Sales Shipment Header"[m
+[32m+[m[32mtableextension 50110 "Sales Shipment Header Ext" extends "Sales Shipment Header" //110[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/extension111.al b/extension111.al[m
+[1mindex cde3071..27e6be1 100644[m
+[1m--- a/extension111.al[m
+[1m+++ b/extension111.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50111 "Sales Shipment Line Ext" extends "Sales Shipment Line"[m
+[32m+[m[32mtableextension 50111 "Sales Shipment Line Ext" extends "Sales Shipment Line" //111[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/extension113.al b/extension113.al[m
+[1mindex 2c62839..194c1b6 100644[m
+[1m--- a/extension113.al[m
+[1m+++ b/extension113.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50113 "Sales Invoice Line Ext" extends "Sales Invoice Line"[m
+[32m+[m[32mtableextension 50113 "Sales Invoice Line Ext" extends "Sales Invoice Line" //113[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/extension18.al b/extension18.al[m
+[1mindex b4e0ef9..27bfe0e 100644[m
+[1m--- a/extension18.al[m
+[1m+++ b/extension18.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50018 "Customer Ext" extends Customer[m
+[32m+[m[32mtableextension 50018 "Customer Ext" extends Customer //18[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/extension25.al b/extension25.al[m
+[1mindex 8953363..e63a204 100644[m
+[1m--- a/extension25.al[m
+[1m+++ b/extension25.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50025 "Vendor Ledger Entry Ext" extends "Vendor Ledger Entry"[m
+[32m+[m[32mtableextension 50025 "Vendor Ledger Entry Ext" extends "Vendor Ledger Entry" //25[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/extension37.al b/extension37.al[m
+[1mindex 3b74b74..4e9e52e 100644[m
+[1m--- a/extension37.al[m
+[1m+++ b/extension37.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50037 "Sales Line Ext" extends "Sales Line"[m
+[32m+[m[32mtableextension 50037 "Sales Line Ext" extends "Sales Line" //37[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/extension79.al b/extension79.al[m
+[1mindex a1f12d0..108c176 100644[m
+[1m--- a/extension79.al[m
+[1m+++ b/extension79.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50079 "Company Information Ext" extends "Company Information"[m
+[32m+[m[32mtableextension 50079 "Company Information Ext" extends "Company Information" //79[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/extension91.al b/extension91.al[m
+[1mindex 61a500b..1b5e0e7 100644[m
+[1m--- a/extension91.al[m
+[1m+++ b/extension91.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-tableextension 50091 "User Setup Ext" extends "User Setup"[m
+[32m+[m[32mtableextension 50091 "User Setup Ext" extends "User Setup" //91[m
+ {[m
+     fields[m
+     {[m
+[1mdiff --git a/page50036.al b/page50036.al[m
+[1mindex 0cc830e..ab73966 100644[m
+[1m--- a/page50036.al[m
+[1m+++ b/page50036.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50071 "Region List"[m
+[32m+[m[32mpage 50371 "Region List" //50036[m
+ {[m
+     PageType = List;[m
+     SourceTable = "Regions"; // table 50023[m
+[1mdiff --git a/promocodelist.al b/promocodelist.al[m
+[1mindex 8505d7d..4b45fe0 100644[m
+[1m--- a/promocodelist.al[m
+[1m+++ b/promocodelist.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50080 "Promo Code List"[m
+[32m+[m[32mpage 50080 "Promo Code List" //50160[m
+ {[m
+     Caption = 'Promo Codes';[m
+     PageType = List;[m
+[1mdiff --git a/regioncard.al b/regioncard.al[m
+[1mindex a7fe1ef..ebe1bf2 100644[m
+[1m--- a/regioncard.al[m
+[1m+++ b/regioncard.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-page 50037 "Region Card"[m
+[32m+[m[32mpage 50037 "Region Card" //50036[m
+ {[m
+     PageType = Card;[m
+     SourceTable = "Region";[m
+[1mdiff --git a/regiontable.al b/regiontable.al[m
+[1mindex 2fced36..e60826c 100644[m
+[1m--- a/regiontable.al[m
+[1m+++ b/regiontable.al[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-table 50045 "Region"[m
+[32m+[m[32mtable 50045 "Region" //50023[m
+ {[m
+     Caption = 'Region';[m
+     DataClassification = CustomerContent;[m

@@ -1,4 +1,4 @@
-tableextension 50539 "Sales Line History Ext" extends "Sales Line History"
+tableextension 50539 "Sales Line History Ext" extends "Sales Line History" //50016
 {
     fields
     {

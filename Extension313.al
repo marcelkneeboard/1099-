@@ -1,4 +1,4 @@
-tableextension 50313 "Inventory Setup Ext" extends "Inventory Setup"
+tableextension 50313 "Inventory Setup Ext" extends "Inventory Setup" //313
 {
     fields
     {

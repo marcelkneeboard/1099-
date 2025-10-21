@@ -1,4 +1,4 @@
-page 50113 "Sales Line History"
+page 50113 "Sales Line History" //50113
 {
     PageType = List;
     SourceTable = "Sales Line History";

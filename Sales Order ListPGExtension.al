@@ -1,4 +1,4 @@
-pageextension 50261 "SalesOrderList Ext" extends "Sales Order List"
+pageextension 50261 "SalesOrderList Ext" extends "Sales Order List" //9305
 {
     Caption = 'Sales Order List (Ext)';
 

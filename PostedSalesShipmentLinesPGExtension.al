@@ -1,4 +1,4 @@
-pageextension 50180 "PstdSalesShptLines Ext" extends "Posted Sales Shipment Lines"
+pageextension 50180 "PstdSalesShptLines Ext" extends "Posted Sales Shipment Lines" //525
 {
     Caption = 'Posted Sales Shipment Lines (Ext)';
 

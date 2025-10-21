@@ -1,4 +1,4 @@
-table 50024 "Export Document Header Enabled"
+table 50024 "Export Document Header Enabled" //50024
 {
     DataClassification = ToBeClassified;
 

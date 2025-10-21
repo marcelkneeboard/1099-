@@ -1,4 +1,4 @@
-xmlport 50015 "EDI 855 Acknowledgement"
+xmlport 50015 "EDI 855 Acknowledgement" //50015
 {
     Caption = 'EDI 855 Acknowledgement';
     Direction = Import;

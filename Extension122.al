@@ -1,4 +1,4 @@
-tableextension 50122 "PurchInvHeader Ext" extends "Purch. Inv. Header"
+tableextension 50122 "PurchInvHeader Ext" extends "Purch. Inv. Header" //122
 {
     fields
     {

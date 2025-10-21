@@ -1,4 +1,4 @@
-tableextension 50115 "Sales Cr. Memo Line Ext" extends "Sales Cr.Memo Line"
+tableextension 50115 "Sales Cr. Memo Line Ext" extends "Sales Cr.Memo Line" //115
 {
     fields
     {

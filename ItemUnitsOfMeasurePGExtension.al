@@ -1,4 +1,4 @@
-pageextension 50240 "ItemUOM Ext" extends "Item Units of Measure"
+pageextension 50240 "ItemUOM Ext" extends "Item Units of Measure" //5404
 {
     Caption = 'Item Units of Measure (Ext)';
 

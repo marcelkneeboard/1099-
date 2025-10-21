@@ -1,4 +1,4 @@
-xmlport 50025 "Micro Steps Import"
+xmlport 50025 "Micro Steps Import" //50025
 {
     Caption = 'Micro Steps Import';
     Direction = Import;

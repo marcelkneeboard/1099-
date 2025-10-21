@@ -1,4 +1,4 @@
-page 50151 "Country Reg. Item Detail"
+page 50151 "Country Reg. Item Detail" //50151
 {
     PageType = ListPart;
     ApplicationArea = All;

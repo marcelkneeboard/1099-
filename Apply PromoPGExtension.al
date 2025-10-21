@@ -1,4 +1,4 @@
-pageextension 50015 "Apply Promo Ext" extends "Apply Promo"
+pageextension 50015 "Apply Promo Ext" extends "Apply Promo" //50014
 {
     layout
     {

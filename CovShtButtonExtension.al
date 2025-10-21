@@ -1,4 +1,4 @@
-pageextension 50961 "Sales Order Ext.CoverSheets" extends "Sales Order"
+pageextension 50961 "Sales Order Ext.CoverSheets" extends "Sales Order" //42
 {
     actions
     {

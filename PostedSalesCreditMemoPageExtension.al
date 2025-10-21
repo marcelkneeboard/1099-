@@ -1,4 +1,4 @@
-pageextension 50134 "Posted Sales CrMemo Ext" extends "Posted Sales Credit Memo"
+pageextension 50134 "Posted Sales CrMemo Ext" extends "Posted Sales Credit Memo" //134
 {
     actions
     {

@@ -1,4 +1,4 @@
-table 50346 "Pickup Location"
+table 50346 "Pickup Location" //37002064
 {
     Caption = 'Pickup Location';
     DataClassification = CustomerContent;

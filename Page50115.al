@@ -1,4 +1,4 @@
-page 50072 "Purchase Order Allocation List"
+page 50872 "Purchase Order Allocation List" //50115
 {
     PageType = List;
     SourceTable = "Sales Line History"; // table 50039

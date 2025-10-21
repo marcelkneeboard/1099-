@@ -1,4 +1,4 @@
-tableextension 50222 "W01 Ship-to Address Ext" extends "Ship-to Address"
+tableextension 50222 "W01 Ship-to Address Ext" extends "Ship-to Address" //222
 {
     fields
     {

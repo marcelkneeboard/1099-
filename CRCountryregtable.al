@@ -1,4 +1,4 @@
-table 50565 "CR Country Registration"
+table 50565 "CR Country Registration" //50005
 {
     DataClassification = ToBeClassified;
 

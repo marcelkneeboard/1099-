@@ -1,4 +1,4 @@
-pageextension 50117 "Item Registers Ext" extends "Item Registers"
+pageextension 50117 "Item Registers Ext" extends "Item Registers" //117
 {
     actions
     {

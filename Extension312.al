@@ -1,4 +1,4 @@
-tableextension 50312 "Purchases & Payables Setup Ext" extends "Purchases & Payables Setup"
+tableextension 50312 "Purchases & Payables Setup Ext" extends "Purchases & Payables Setup" //312
 {
     fields
     {

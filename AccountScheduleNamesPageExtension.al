@@ -1,4 +1,4 @@
-pageextension 50105 "Acc. Sched. Names Ext" extends "Account Schedule Names"
+pageextension 50105 "Acc. Sched. Names Ext" extends "Account Schedule Names" //103
 {
     actions
     {

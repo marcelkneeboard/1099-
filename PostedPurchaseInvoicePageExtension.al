@@ -1,4 +1,4 @@
-pageextension 50138 "Posted Purch Inv Ext" extends "Posted Purchase Invoice"
+pageextension 50138 "Posted Purch Inv Ext" extends "Posted Purchase Invoice" //128
 {
     actions
     {

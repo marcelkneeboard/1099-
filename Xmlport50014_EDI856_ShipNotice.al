@@ -1,4 +1,4 @@
-xmlport 50014 "EDI 856 Ship Notice/Manifest"
+xmlport 50014 "EDI 856 Ship Notice/Manifest" //50014
 {
     Caption = 'EDI 856 Ship Notice/Manifest';
     Direction = Export;

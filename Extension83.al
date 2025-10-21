@@ -1,4 +1,4 @@
-tableextension 50083 "Item Journal Line Ext" extends "Item Journal Line"
+tableextension 50083 "Item Journal Line Ext" extends "Item Journal Line" //83
 {
     fields
     {

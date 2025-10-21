@@ -1,16 +1,16 @@
-tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables Setup"
+tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables Setup" //50061
 {
     fields
     {
         // --- POBO toggles & info ---
         field(50000; "POBO Company"; Boolean)
         {
-            Caption = 'POBO Company';
+            Caption = 'Pay on Behalf Of Company';
             DataClassification = CustomerContent;
         }
         field(50001; "POBO Corporate Company Name"; Text[100])
         {
-            Caption = 'POBO Corporate Company Name';
+            Caption = 'Pay on Behalf Of Corporate Company Name';
             DataClassification = CustomerContent;
 
             // Lookup from the Company table
@@ -20,7 +20,7 @@ tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables 
         // --- POBO Purchase Journal selection ---
         field(50010; "POBO Purchase Journal Template"; Code[10])
         {
-            Caption = 'POBO Purchase Journal Template';
+            Caption = 'Pay on Behalf Of Purchase Journal Template';
             DataClassification = SystemMetadata;
             TableRelation = "Gen. Journal Template".Name WHERE(Type = CONST(Purchases));
 
@@ -33,7 +33,7 @@ tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables 
         }
         field(50011; "POBO Purchase Journal Batch"; Code[10])
         {
-            Caption = 'POBO Purchase Journal Batch';
+            Caption = 'Pay on Behalf Of Purchase Journal Batch';
             DataClassification = SystemMetadata;
             TableRelation = "Gen. Journal Batch".Name
                 WHERE("Journal Template Name" = FIELD("POBO Purchase Journal Template"));
@@ -42,7 +42,7 @@ tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables 
         // --- POBO Payment Journal selection ---
         field(50020; "POBO Payment Journal Template"; Code[10])
         {
-            Caption = 'POBO Payment Journal Template';
+            Caption = 'Pay on Behalf Of Payment Journal Template';
             DataClassification = SystemMetadata;
             TableRelation = "Gen. Journal Template".Name WHERE(Type = CONST(Payments));
 
@@ -54,7 +54,7 @@ tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables 
         }
         field(50021; "POBO Payment Journal Batch"; Code[10])
         {
-            Caption = 'POBO Payment Journal Batch';
+            Caption = 'Pay on Behalf Of Payment Journal Batch';
             DataClassification = SystemMetadata;
             TableRelation = "Gen. Journal Batch".Name
                 WHERE("Journal Template Name" = FIELD("POBO Payment Journal Template"));
@@ -63,7 +63,7 @@ tableextension 50061 "Purch & Payables Setup Ext" extends "Purchases & Payables 
         // --- POBO Due To/From Account ---
         field(50030; "POBO Due To/From G/L Account"; Code[20])
         {
-            Caption = 'POBO Due To/From G/L Account';
+            Caption = 'Pay on Behalf Of Due To/From G/L Account';
             DataClassification = CustomerContent;
             TableRelation = "G/L Account"."No." WHERE(Blocked = CONST(false));
         }

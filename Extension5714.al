@@ -1,4 +1,4 @@
-tableextension 50714 "Responsibility Center Ext" extends "Responsibility Center"
+tableextension 50714 "Responsibility Center Ext" extends "Responsibility Center" //5714
 {
     fields
     {

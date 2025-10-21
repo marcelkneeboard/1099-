@@ -1,4 +1,4 @@
-tableextension 50337 "Reservation Entry Ext" extends "Reservation Entry"
+tableextension 50337 "Reservation Entry Ext" extends "Reservation Entry" //337
 {
     fields
     {

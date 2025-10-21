@@ -1,4 +1,4 @@
-page 50053 "Country Registration Detail"
+page 50055 "Country Registration Detail" //50021
 {
     PageType = List;
     SourceTable = "Country Registration Detail";

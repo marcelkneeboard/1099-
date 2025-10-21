@@ -1,4 +1,4 @@
-table 50005 "Sales Invoice Brand FactBox"
+table 50005 "Sales Invoice Brand FactBox" //50005
 {
     DataClassification = ToBeClassified;
 

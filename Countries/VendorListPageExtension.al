@@ -1,4 +1,4 @@
-pageextension 50787 "Vendor List Ext" extends "Vendor List"
+pageextension 50787 "Vendor List Ext" extends "Vendor List" //27
 {
     layout
     {

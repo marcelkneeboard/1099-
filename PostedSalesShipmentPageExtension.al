@@ -1,4 +1,4 @@
-pageextension 50130 "Posted Sales Shipment Ext" extends "Posted Sales Shipment"
+pageextension 50130 "Posted Sales Shipment Ext" extends "Posted Sales Shipment" //130
 {
     actions
     {

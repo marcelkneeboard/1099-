@@ -1,4 +1,4 @@
-page 50037 "Region Card"
+page 50037 "Region Card" //50036
 {
     PageType = Card;
     SourceTable = "Region";

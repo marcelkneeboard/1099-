@@ -1,4 +1,4 @@
-tableextension 50802 "Value Entry Ext" extends "Value Entry"
+tableextension 50802 "Value Entry Ext" extends "Value Entry" //5802
 {
     fields
     {

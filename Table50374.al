@@ -1,4 +1,4 @@
-table 50374 "Order Off Invoice Allowance"
+table 50374 "Order Off Invoice Allowance" //50374
 {
     DataClassification = CustomerContent;
 

@@ -1,4 +1,4 @@
-pageextension 50133 "Posted Sales Inv Subform Ext" extends "Posted Sales Invoice Subform"
+pageextension 50133 "Posted Sales Inv Subform Ext" extends "Posted Sales Invoice Subform" //133
 {
     actions
     {

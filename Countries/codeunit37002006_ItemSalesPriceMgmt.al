@@ -1,4 +1,9 @@
-codeunit 50489 "Item Sales Price Mgmt."
+codeunit 50489
+
+
+
+
+ "Item Sales Price Mgmt." //37002006
 {
     procedure SetCustItemPriceGroup(var CustomerPriceGroup: Code[10]; CustomerNo: Code[20]; ItemCategoryCode: Code[10]; ProductGroupCode: Code[10])
     var

@@ -1,4 +1,4 @@
-table 50003 "Country Registration"
+table 50003 "Country Registration" //50003
 {
     Caption = 'Country Registration';
     DataClassification = ToBeClassified;

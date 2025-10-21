@@ -1,4 +1,4 @@
-table 50017 "Customer Sales Part"
+table 50017 "Customer Sales Part" //50017
 {
     DataClassification = ToBeClassified;
 

@@ -1,4 +1,4 @@
-tableextension 50037 "Sales Line Ext" extends "Sales Line"
+tableextension 50037 "Sales Line Ext" extends "Sales Line" //37
 {
     fields
     {

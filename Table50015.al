@@ -1,4 +1,4 @@
-table 50015 "Credit Returns Part"
+table 50015 "Credit Returns Part" //50015
 {
     DataClassification = ToBeClassified;
 

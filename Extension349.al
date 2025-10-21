@@ -1,4 +1,4 @@
-tableextension 50349 "Dimension Value Ext" extends "Dimension Value"
+tableextension 50349 "Dimension Value Ext" extends "Dimension Value" //349
 {
     fields
     {

@@ -1,4 +1,4 @@
-table 50029 "Country Registration Detail"
+table 50029 "Country Registration Detail" //50029
 {
     DataClassification = ToBeClassified;
 

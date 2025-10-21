@@ -1,4 +1,4 @@
-tableextension 50732 "Item Budget Name Ext" extends "Item Budget Name"
+tableextension 50732 "Item Budget Name Ext" extends "Item Budget Name" //7132
 {
     fields
     {

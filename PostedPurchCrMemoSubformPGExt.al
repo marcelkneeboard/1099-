@@ -1,4 +1,4 @@
-pageextension 50141 "Posted Purch CrMemo Subf Ext" extends "Posted Purch. Cr. Memo Subform"
+pageextension 50141 "Posted Purch CrMemo Subf Ext" extends "Posted Purch. Cr. Memo Subform" //141
 {
     actions
     {

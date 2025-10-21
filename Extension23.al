@@ -1,4 +1,4 @@
-tableextension 50023 "Vendor Ext" extends Vendor
+tableextension 50023 "Vendor Ext" extends Vendor //23
 {
     fields
     {

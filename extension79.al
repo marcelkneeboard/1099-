@@ -1,4 +1,4 @@
-tableextension 50079 "Company Information Ext" extends "Company Information"
+tableextension 50079 "Company Information Ext" extends "Company Information" //79
 {
     fields
     {

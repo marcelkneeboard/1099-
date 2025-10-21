@@ -1,4 +1,4 @@
-page 50121 "Country Reg. Item List"
+page 50121 "Country Reg. Item List" //50151
 {
     PageType = List;
     SourceTable = "Country Registration"; // point to your table

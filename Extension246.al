@@ -1,4 +1,4 @@
-tableextension 50246 "W01 Requisition Line Ext" extends "Requisition Line"
+tableextension 50246 "W01 Requisition Line Ext" extends "Requisition Line" //Requisition Line
 {
     fields
     {

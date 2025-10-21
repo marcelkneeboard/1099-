@@ -1,4 +1,4 @@
-pageextension 50770 "G/L Entries Ext" extends "General Ledger Entries"
+pageextension 50770 "G/L Entries Ext" extends "General Ledger Entries" //20
 {
     layout
     {

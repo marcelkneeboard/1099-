@@ -1,4 +1,4 @@
-report 50035 "Cover Sheets"
+report 50035 "Cover Sheets" //50035
 {
     Caption = 'Cover Sheets';
     ApplicationArea = All;

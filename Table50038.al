@@ -1,4 +1,4 @@
-table 50038 "EDI Transaction Line"
+table 50038 "EDI Transaction Line" //50038
 {
     DataClassification = ToBeClassified;
 

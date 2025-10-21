@@ -1,4 +1,4 @@
-tableextension 50767 "Warehouse Activity Line Ext" extends "Warehouse Activity Line"
+tableextension 50767 "Warehouse Activity Line Ext" extends "Warehouse Activity Line" //5767
 {
     fields
     {

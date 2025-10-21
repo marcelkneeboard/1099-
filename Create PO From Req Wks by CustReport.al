@@ -1,4 +1,4 @@
-report 50049 "Create PO From Req Wks by Cust"
+report 50049 "Create PO From Req Wks by Cust" //50049
 {
     Caption = 'Create PO From Req Wks by Cust';
     UsageCategory = Tasks;

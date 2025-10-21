@@ -1,4 +1,4 @@
-pageextension 50761 "Payment Terms Ext" extends "Payment Terms"
+pageextension 50761 "Payment Terms Ext" extends "Payment Terms" //4
 {
     layout
     {

@@ -1,4 +1,4 @@
-pageextension 50166 "Promo Code Lookup Ext" extends "Promo Code Lookup"
+pageextension 50166 "Promo Code Lookup Ext" extends "Promo Code Lookup" //50166
 {
     actions
     {

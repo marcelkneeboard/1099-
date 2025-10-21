@@ -2,7 +2,7 @@
   "id": "f1deaf6b-765f-4324-9681-8a7bcf1a3c08",
   "name": "GeneratedProject3",
   "publisher": "Default Publisher",
-  "version": "1.0.0.7",
+  "version": "1.0.0.8",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -17,7 +17,7 @@
   "idRanges": [
     {
       "from": 50000,
-      "to": 57500
+      "to": 59000
     }
   ],
   "resourceExposurePolicy": {

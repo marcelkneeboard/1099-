@@ -1,4 +1,4 @@
-tableextension 50525 "Export Document Lines Ext" extends "Export Document Lines"
+tableextension 50525 "Export Document Lines Ext" extends "Export Document Lines" //50015
 {
     fields
     {

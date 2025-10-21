@@ -1,4 +1,4 @@
-tableextension 50003 "Payment Terms Ext" extends "Payment Terms"
+tableextension 50003 "Payment Terms Ext" extends "Payment Terms" //3
 {
     fields
     {

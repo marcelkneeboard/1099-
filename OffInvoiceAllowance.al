@@ -1,4 +1,4 @@
-page 50376 "Order Off-Invoice Allowances"
+page 50376 "Order Off-Invoice Allowances" //37002052
 {
     PageType = List;
     ApplicationArea = All;

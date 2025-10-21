@@ -1,4 +1,4 @@
-tableextension 50341 "Item Discount Group Ext" extends "Item Discount Group"
+tableextension 50341 "Item Discount Group Ext" extends "Item Discount Group" //341
 {
     fields
     {

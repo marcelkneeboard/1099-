@@ -1,4 +1,4 @@
-tableextension 50380 "Detailed Vendor Ledg. Entry" extends "Detailed Vendor Ledg. Entry"
+tableextension 50380 "Detailed Vendor Ledg. Entry" extends "Detailed Vendor Ledg. Entry" //380
 {
     fields
     {

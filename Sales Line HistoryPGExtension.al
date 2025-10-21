@@ -1,4 +1,4 @@
-pageextension 50114 "Sales Line History Ext" extends "Sales Line History"
+pageextension 50114 "Sales Line History Ext" extends "Sales Line History" //50113
 {
     layout
     {

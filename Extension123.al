@@ -1,4 +1,4 @@
-tableextension 50123 "W01 Purch Inv Line Ext" extends "Purch. Inv. Line"
+tableextension 50123 "W01 Purch Inv Line Ext" extends "Purch. Inv. Line" //123
 {
     fields
     {

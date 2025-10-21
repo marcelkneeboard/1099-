@@ -1,4 +1,4 @@
-pageextension 50870 "OrderProcRC EDI Actions" extends "Order Processor Role Center"
+pageextension 50870 "OrderProcRC EDI Actions" extends "Order Processor Role Center" //9006
 {
     actions
     {

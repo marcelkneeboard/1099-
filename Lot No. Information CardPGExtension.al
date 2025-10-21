@@ -1,4 +1,4 @@
-pageextension 50251 "LotNoInfoCard Ext" extends "Lot No. Information Card"
+pageextension 50251 "LotNoInfoCard Ext" extends "Lot No. Information Card" //6505
 {
     Caption = 'Lot No. Information Card (Ext)';
 

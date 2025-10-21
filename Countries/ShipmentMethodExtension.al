@@ -1,4 +1,4 @@
-pageextension 50763 "Shipment Methods Ext" extends "Shipment Methods"
+pageextension 50763 "Shipment Methods Ext" extends "Shipment Methods" //11
 {
     layout
     {

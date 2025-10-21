@@ -1,4 +1,4 @@
-page 50080 "Promo Code List"
+page 50080 "Promo Code List" //50160
 {
     Caption = 'Promo Codes';
     PageType = List;

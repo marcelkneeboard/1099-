@@ -1,4 +1,4 @@
-pageextension 50170 "Reservation Entries Ext" extends "Reservation Entries"
+pageextension 50170 "Reservation Entries Ext" extends "Reservation Entries" //497
 {
     Caption = 'Reservation Entries (Ext)';
 

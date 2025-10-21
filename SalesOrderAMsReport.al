@@ -1,4 +1,4 @@
-report 50045 "Sales Order AMS Certificate"
+report 50045 "Sales Order AMS Certificate" //50045
 {
     Caption = 'Sales Order AMS Certificate';
     ApplicationArea = All;

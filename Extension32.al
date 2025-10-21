@@ -1,4 +1,4 @@
-tableextension 50032 "Item Ledger Entry Ext" extends "Item Ledger Entry"
+tableextension 50032 "Item Ledger Entry Ext" extends "Item Ledger Entry" //32
 {
     fields
     {

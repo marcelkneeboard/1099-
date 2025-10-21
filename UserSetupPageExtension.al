@@ -1,4 +1,4 @@
-pageextension 50119 "User Setup Ext" extends "User Setup"
+pageextension 50119 "User Setup Ext" extends "User Setup" //119
 {
     layout
     {

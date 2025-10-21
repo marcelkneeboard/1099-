@@ -1,4 +1,4 @@
-pageextension 50102 "Purchase Order Subform Ext" extends "Purchase Order Subform"
+pageextension 50102 "Purchase Order Subform Ext" extends "Purchase Order Subform"  //54
 {
     layout
     {

@@ -1,4 +1,4 @@
-page 50074 "Off Invoice Allowance Lines"
+page 50874 "Off Invoice Allowance Lines" //50031
 {
     PageType = List;
     SourceTable = "Off Invoice Allowance Line";

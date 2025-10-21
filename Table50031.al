@@ -1,4 +1,4 @@
-table 50031 "Purchase & Sales Order"
+table 50031 "Purchase & Sales Order" //50031
 {
     DataClassification = ToBeClassified;
 

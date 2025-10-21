@@ -1,4 +1,4 @@
-pageextension 50153 "CountryRegCustDetailExt" extends 50152
+pageextension 50153 "CountryRegCustDetailExt" extends 50152 //50152
 {
     actions
     {
