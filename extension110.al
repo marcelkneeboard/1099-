@@ -1,4 +1,4 @@
-tableextension 50110 "Sales Shipment Header Ext" extends "Sales Shipment Header" //110
+tableextension 50234 "Sales Shipment Header Ext" extends "Sales Shipment Header" //110
 {
     fields
     {

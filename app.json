@@ -1,32 +1,24 @@
 {
   "id": "f1deaf6b-765f-4324-9681-8a7bcf1a3c08",
   "name": "GeneratedProject3",
-  "publisher": "Default Publisher",
+  "publisher": "Marcel",
   "version": "1.0.0.8",
-  "brief": "",
-  "description": "",
-  "privacyStatement": "",
-  "EULA": "",
-  "help": "",
-  "url": "",
-  "logo": "",
+
+  
+  "platform": "27.0.0.0",
+  "application": "27.0.0.0",
+  "runtime": "16.0",
+
   "dependencies": [],
+  "brief": "Test project",
+  "description": "Test project for BC 27",
+  "showMyCode": true,
   "screenshots": [],
-  "platform": "1.0.0.0",
-  "application": "26.0.0.0",
   "idRanges": [
     {
       "from": 50000,
-      "to": 59000
+      "to": 59999
     }
   ],
-  "resourceExposurePolicy": {
-    "allowDebugging": true,
-    "allowDownloadingSource": true,
-    "includeSourceInSymbolFile": true
-  },
-  "runtime": "15.0",
-  "features": [
-    "NoImplicitWith"
-  ]
+  "target": "Cloud"
 }

@@ -1,28 +1,69 @@
 {
+
     "configurations": [
+
         {
-            "name": "AL: Generated Snapshot request",
-            "request": "snapshotInitialize",
+
+            "name": "AL: Generated Attach request",
+
+            "request": "attach",
+
             "type": "al",
+
             "environmentType": "Sandbox",
+
             "environmentName": "Sandbox1",
-            "sessionId": 147650,
+
+            "sessionId": 132427,
+
             "breakOnNext": "WebClient",
-            "executionContext": "DebugAndProfile",
+
+            "breakOnError": "ExcludeTry",
+
             "tenant": "8f2e61f9-478c-4ef1-b4c2-e624d1ffd992"
+
         },
+
         {
-            "name": "Microsoft cloud sandbox",
-            "request": "launch",
+
+            "name": "AL: Generated Snapshot request",
+
+            "request": "snapshotInitialize",
+
             "type": "al",
+
             "environmentType": "Sandbox",
+
             "environmentName": "Sandbox1",
-            "startupObjectId": 22,
-            "startupObjectType": "Page",
-            "breakOnError": "All",
-            "launchBrowser": true,
-            "enableLongRunningSqlStatements": true,
-            "enableSqlInformationDebugger": true
+
+            "sessionId": 132427,
+
+            "breakOnNext": "WebClient",
+
+            "executionContext": "DebugAndProfile",
+
+            "tenant": "8f2e61f9-478c-4ef1-b4c2-e624d1ffd992"
+
+        },
+
+        {
+
+            "name": "AL: Generated Download Symbols request",
+
+            "request": "launch",
+
+            "type": "al",
+
+            "environmentType": "Sandbox",
+
+            "environmentName": "Sandbox1",
+
+            "tenant": "8f2e61f9-478c-4ef1-b4c2-e624d1ffd992"
+
         }
+
     ]
+
 }
+
+ 

@@ -269,7 +269,25 @@ pageextension 50742 "Sales Order Ext" extends "Sales Order" //42
                 {
                     Caption = '&Order Confirmation';
                     action(SO_EmailConfExt) { Caption = 'Email Confirmation'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Email Confirmation'); end; }
-                    action(SO_PrintConfExt) { Caption = 'Print Confirmation'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Print Confirmation'); end; }
+                    action(SO_PrintConfExt)
+                    {
+                        Caption = 'Print Confirmation';
+                        ApplicationArea = All;
+
+                        trigger OnAction()
+                        var
+                            SalesHeaderFilter: Record "Sales Header";
+                        begin
+                            // Start from the current record
+                            SalesHeaderFilter.Reset();
+                            SalesHeaderFilter.SetRange("Document Type", Rec."Document Type");
+                            SalesHeaderFilter.SetRange("No.", Rec."No.");
+                            SalesHeaderFilter.SetRange("Sell-to Customer No.", Rec."Sell-to Customer No.");
+
+                            // Run report 50000 with these preset filters
+                            Report.RunModal(50000, true, true, SalesHeaderFilter);
+                        end;
+                    }
                     action(SO_SalesOrderAsiaExt) { Caption = 'Sales Order Asia'; ApplicationArea = All; trigger OnAction() begin Message('TODO: Sales Order Asia'); end; }
                 }
             }
