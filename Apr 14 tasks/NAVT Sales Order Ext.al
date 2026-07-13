@@ -1,4 +1,4 @@
-pageextension 50120 "NAVT Sales Order Ext" extends "Sales Order"
+pageextension 50922 "NAVT Sales Order Ext" extends "Sales Order"
 {
     actions
     {

@@ -1,4 +1,4 @@
-tableextension 50100 "Purchase Header Ext" extends "Purchase Header" //38
+tableextension 50766 "Purchase Header Ext" extends "Purchase Header" //38
 {
     fields
     {

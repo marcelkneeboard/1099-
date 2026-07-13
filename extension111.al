@@ -239,18 +239,15 @@ tableextension 50111 "Sales Shipment Line Ext" extends "Sales Shipment Line" //1
         {
             DataClassification = ToBeClassified;
         }
-        field(52140; "Salesperson Code"; Code[10])
-        {
-            DataClassification = ToBeClassified;
-        }
-        field(52150; "External Document No."; Code[35])
-        {
-            DataClassification = ToBeClassified;
-        }
-        field(52170; "Salesperson by Date"; Code[20])
-        {
-            DataClassification = ToBeClassified;
-        }
+field(52140; "Salesperson Code"; Code[10])
+{
+    DataClassification = ToBeClassified;
+}
+
+field(52170; "Salesperson by Date"; Code[20])
+{
+    DataClassification = ToBeClassified;
+}
         field(58000; "Lot No."; Code[50])
         {
             DataClassification = ToBeClassified;

@@ -1,4 +1,4 @@
-codeunit 50100 "NAVT Pick Management"
+codeunit 50438 "NAVT Pick Management"
 {
     procedure CreatePickFromSalesOrder(SalesHeader: Record "Sales Header"): Record "NAVT Pick Header"
     var

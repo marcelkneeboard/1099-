@@ -1,4 +1,4 @@
-enum 50100 "NAVT Pick Status"
+enum 50229 "NAVT Pick Status"
 {
     Extensible = true;
 

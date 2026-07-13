@@ -1,4 +1,4 @@
-table 50120 "NAVT PO Receive Header"
+table 50811 "NAVT PO Receive Header"
 {
     Caption = 'NAVT PO Receive Header';
     DataClassification = CustomerContent;

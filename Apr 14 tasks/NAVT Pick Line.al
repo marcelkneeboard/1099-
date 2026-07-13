@@ -1,4 +1,4 @@
-table 50101 "NAVT Pick Line"
+table 50697 "NAVT Pick Line"
 {
     Caption = 'NAVT Pick Line';
     DataClassification = CustomerContent;

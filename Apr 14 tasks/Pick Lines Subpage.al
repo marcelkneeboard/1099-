@@ -1,4 +1,4 @@
-page 50101 "NAVT Pick Lines Subpage"
+page 50549 "NAVT Pick Lines Subpage"
 {
     PageType = ListPart;
     SourceTable = "NAVT Pick Line";

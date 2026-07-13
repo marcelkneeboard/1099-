@@ -1,4 +1,4 @@
-pageextension 50145 "Posted Purch Receipts Ext" extends "Posted Purchase Receipts" //145
+pageextension 50378 "Posted Purch Receipts Ext" extends "Posted Purchase Receipts" //145
 {
     actions
     {

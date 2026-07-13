@@ -1,4 +1,4 @@
-page 50100 "NAVT Pick Card"
+page 50773 "NAVT Pick Card"
 {
     PageType = Document;
     SourceTable = "NAVT Pick Header";

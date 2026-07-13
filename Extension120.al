@@ -1,4 +1,4 @@
-tableextension 50120 "Purch Rcpt Header Ext" extends "Purch. Rcpt. Header" //120
+tableextension 50189 "Purch Rcpt Header Ext" extends "Purch. Rcpt. Header" //120
 {
     fields
     {

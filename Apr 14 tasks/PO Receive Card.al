@@ -1,4 +1,4 @@
-page 50120 "NAVT PO Receive Card"
+page 50722 "NAVT PO Receive Card"
 {
     PageType = Document;
     SourceTable = "NAVT PO Receive Header";

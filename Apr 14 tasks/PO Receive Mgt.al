@@ -1,4 +1,4 @@
-codeunit 50120 "NAVT PO Receive Mgt"
+codeunit 50495 "NAVT PO Receive Mgt"
 {
     procedure CreateReceiveFromPurchaseOrder(PurchHeader: Record "Purchase Header"): Record "NAVT PO Receive Header"
     var

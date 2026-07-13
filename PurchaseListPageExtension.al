@@ -1,4 +1,4 @@
-pageextension 50101 "Purchase List Ext" extends "Purchase List" //53
+pageextension 50454 "Purchase List Ext" extends "Purchase List" //53
 {
     layout
     {
